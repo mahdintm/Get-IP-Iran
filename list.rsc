@@ -1,4 +1,4 @@
-#Last update: Tue Dec  8 12:08:23 UTC 2026
+#Last update: Tue Dec  8 23:32:27 UTC 2026
 /ip firewall address-list remove [/ip firewall address-list find list=Iran]
 /ip firewall address-list
 :do { add address=2.57.3.0/24 list=Iran} on-error={}
@@ -1977,7 +1977,7 @@
 :do { add address=217.174.16.0/20 list=Iran} on-error={}
 :do { add address=217.198.190.0/24 list=Iran} on-error={}
 :do { add address=217.218.0.0/15 list=Iran} on-error={}
-#Last update: Tue Dec  8 12:08:23 UTC 2026
+#Last update: Tue Dec  8 23:32:28 UTC 2026
 /ipv6 firewall address-list remove [/ipv6 firewall address-list find list=Iran]
 /ipv6 firewall address-list
 :do { add address=2001:678:b0::/46 list=Iran} on-error={}

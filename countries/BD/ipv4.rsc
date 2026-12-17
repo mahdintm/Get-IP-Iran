@@ -1720,6 +1720,7 @@ add list="bd_ipv4" address=141.229.146.0/23
 add list="bd_ipv4" address=141.229.158.0/23
 add list="bd_ipv4" address=141.229.162.0/23
 add list="bd_ipv4" address=141.229.202.0/23
+add list="bd_ipv4" address=141.229.210.0/23
 add list="bd_ipv4" address=144.48.84.0/22
 add list="bd_ipv4" address=144.48.96.0/22
 add list="bd_ipv4" address=144.48.108.0/22
@@ -2052,6 +2053,7 @@ add list="bd_ipv4" address=192.144.80.0/22
 add list="bd_ipv4" address=192.144.86.0/23
 add list="bd_ipv4" address=192.144.88.0/22
 add list="bd_ipv4" address=192.152.197.0/24
+add list="bd_ipv4" address=192.160.155.0/24
 add list="bd_ipv4" address=192.232.58.0/23
 add list="bd_ipv4" address=192.232.60.0/22
 add list="bd_ipv4" address=198.15.27.0/24

@@ -96,6 +96,7 @@ add id_ipv6 2001:df0:ae0::/48 -exist
 add id_ipv6 2001:df0:b00::/48 -exist
 add id_ipv6 2001:df0:b20::/48 -exist
 add id_ipv6 2001:df0:b60::/48 -exist
+add id_ipv6 2001:df0:be0::/48 -exist
 add id_ipv6 2001:df0:c80::/48 -exist
 add id_ipv6 2001:df0:e00::/48 -exist
 add id_ipv6 2001:df0:e80::/48 -exist
@@ -2321,6 +2322,7 @@ add id_ipv6 2402:8600::/32 -exist
 add id_ipv6 2402:86e0::/32 -exist
 add id_ipv6 2402:8780::/32 -exist
 add id_ipv6 2402:8820::/32 -exist
+add id_ipv6 2402:8920::/32 -exist
 add id_ipv6 2402:8ac0::/32 -exist
 add id_ipv6 2402:8b00::/32 -exist
 add id_ipv6 2402:9080::/32 -exist

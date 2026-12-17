@@ -12,6 +12,7 @@ add list="bd_ipv6" address=2001:df0:740::/48
 add list="bd_ipv6" address=2001:df0:7c0::/48
 add list="bd_ipv6" address=2001:df0:8a0::/48
 add list="bd_ipv6" address=2001:df0:b40::/48
+add list="bd_ipv6" address=2001:df0:ba0::/48
 add list="bd_ipv6" address=2001:df0:c40::/48
 add list="bd_ipv6" address=2001:df0:f80::/48
 add list="bd_ipv6" address=2001:df0:1640::/48

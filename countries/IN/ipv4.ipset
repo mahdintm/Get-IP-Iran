@@ -5708,6 +5708,7 @@ add in_ipv4 141.229.136.0/23 -exist
 add in_ipv4 141.229.144.0/23 -exist
 add in_ipv4 141.229.148.0/22 -exist
 add in_ipv4 141.229.188.0/23 -exist
+add in_ipv4 141.229.214.0/23 -exist
 add in_ipv4 142.79.224.0/19 -exist
 add in_ipv4 144.16.0.0/16 -exist
 add in_ipv4 144.36.70.0/23 -exist

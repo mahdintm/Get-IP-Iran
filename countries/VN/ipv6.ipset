@@ -956,7 +956,6 @@ add vn_ipv6 2407:f1c0::/32 -exist
 add vn_ipv6 2407:f540::/32 -exist
 add vn_ipv6 2602:f579::/36 -exist
 add vn_ipv6 2602:f5ea::/36 -exist
-add vn_ipv6 2602:f740::/36 -exist
 add vn_ipv6 2602:f78e::/36 -exist
 add vn_ipv6 2602:f791::/36 -exist
 add vn_ipv6 2602:f7b7::/36 -exist

@@ -97,6 +97,7 @@ add list="id_ipv6" address=2001:df0:ae0::/48
 add list="id_ipv6" address=2001:df0:b00::/48
 add list="id_ipv6" address=2001:df0:b20::/48
 add list="id_ipv6" address=2001:df0:b60::/48
+add list="id_ipv6" address=2001:df0:be0::/48
 add list="id_ipv6" address=2001:df0:c80::/48
 add list="id_ipv6" address=2001:df0:e00::/48
 add list="id_ipv6" address=2001:df0:e80::/48
@@ -2322,6 +2323,7 @@ add list="id_ipv6" address=2402:8600::/32
 add list="id_ipv6" address=2402:86e0::/32
 add list="id_ipv6" address=2402:8780::/32
 add list="id_ipv6" address=2402:8820::/32
+add list="id_ipv6" address=2402:8920::/32
 add list="id_ipv6" address=2402:8ac0::/32
 add list="id_ipv6" address=2402:8b00::/32
 add list="id_ipv6" address=2402:9080::/32

@@ -826,7 +826,6 @@ add list="jp_ipv4" address=103.163.0.0/23
 add list="jp_ipv4" address=103.163.152.0/23
 add list="jp_ipv4" address=103.163.250.0/23
 add list="jp_ipv4" address=103.164.72.0/22
-add list="jp_ipv4" address=103.164.96.0/24
 add list="jp_ipv4" address=103.164.166.0/23
 add list="jp_ipv4" address=103.164.168.0/23
 add list="jp_ipv4" address=103.164.236.0/23

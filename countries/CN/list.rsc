@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/cn
 # Data: https://netatlas.negincloud.com/json_lists/cn.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 5516 | IPv6 prefixes: 2038
+# IPv4 prefixes: 5515 | IPv6 prefixes: 2037
 /ip firewall address-list remove [/ip firewall address-list find list=CN]
 /ip firewall address-list
 :do { add address=1.0.1.0/24 list=CN} on-error={}
@@ -2424,7 +2424,6 @@
 :do { add address=103.205.116.0/22 list=CN} on-error={}
 :do { add address=103.205.120.0/22 list=CN} on-error={}
 :do { add address=103.205.136.0/22 list=CN} on-error={}
-:do { add address=103.205.162.0/24 list=CN} on-error={}
 :do { add address=103.205.188.0/22 list=CN} on-error={}
 :do { add address=103.205.192.0/21 list=CN} on-error={}
 :do { add address=103.205.200.0/22 list=CN} on-error={}
@@ -5552,7 +5551,6 @@
 :do { add address=2001:df0:9c0::/48 list=CN} on-error={}
 :do { add address=2001:df0:1bc0::/48 list=CN} on-error={}
 :do { add address=2001:df0:25c0::/48 list=CN} on-error={}
-:do { add address=2001:df0:2e00::/48 list=CN} on-error={}
 :do { add address=2001:df0:2e80::/48 list=CN} on-error={}
 :do { add address=2001:df0:59c0::/48 list=CN} on-error={}
 :do { add address=2001:df0:85c0::/48 list=CN} on-error={}

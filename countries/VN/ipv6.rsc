@@ -957,7 +957,6 @@ add list="vn_ipv6" address=2407:f1c0::/32
 add list="vn_ipv6" address=2407:f540::/32
 add list="vn_ipv6" address=2602:f579::/36
 add list="vn_ipv6" address=2602:f5ea::/36
-add list="vn_ipv6" address=2602:f740::/36
 add list="vn_ipv6" address=2602:f78e::/36
 add list="vn_ipv6" address=2602:f791::/36
 add list="vn_ipv6" address=2602:f7b7::/36

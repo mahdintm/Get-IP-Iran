@@ -2348,6 +2348,7 @@ add list="in_ipv6" address=2402:83a0::/32
 add list="in_ipv6" address=2402:8400::/32
 add list="in_ipv6" address=2402:84e0::/32
 add list="in_ipv6" address=2402:8680::/32
+add list="in_ipv6" address=2402:8960::/32
 add list="in_ipv6" address=2402:8a00::/32
 add list="in_ipv6" address=2402:8a80::/32
 add list="in_ipv6" address=2402:8c00::/32

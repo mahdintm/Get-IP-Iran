@@ -2347,6 +2347,7 @@ add in_ipv6 2402:83a0::/32 -exist
 add in_ipv6 2402:8400::/32 -exist
 add in_ipv6 2402:84e0::/32 -exist
 add in_ipv6 2402:8680::/32 -exist
+add in_ipv6 2402:8960::/32 -exist
 add in_ipv6 2402:8a00::/32 -exist
 add in_ipv6 2402:8a80::/32 -exist
 add in_ipv6 2402:8c00::/32 -exist

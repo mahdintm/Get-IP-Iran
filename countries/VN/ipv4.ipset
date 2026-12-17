@@ -7,7 +7,6 @@ add vn_ipv4 14.224.0.0/11 -exist
 add vn_ipv4 23.128.180.0/24 -exist
 add vn_ipv4 23.129.172.0/24 -exist
 add vn_ipv4 23.129.204.0/24 -exist
-add vn_ipv4 23.132.36.0/24 -exist
 add vn_ipv4 23.141.116.0/24 -exist
 add vn_ipv4 23.145.60.0/24 -exist
 add vn_ipv4 27.0.12.0/22 -exist

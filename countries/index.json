@@ -393,8 +393,8 @@
         "ipv6.nft": "countries/BD/ipv6.nft",
         "ipv6.rsc": "countries/BD/ipv6.rsc"
       },
-      "ipv4": 2188,
-      "ipv6": 1688,
+      "ipv4": 2190,
+      "ipv6": 1689,
       "name": "Bangladesh",
       "routeros": "countries/BD/list.rsc",
       "source": "https://netatlas.negincloud.com/downloads/bd"
@@ -960,8 +960,8 @@
         "ipv6.nft": "countries/CN/ipv6.nft",
         "ipv6.rsc": "countries/CN/ipv6.rsc"
       },
-      "ipv4": 5516,
-      "ipv6": 2038,
+      "ipv4": 5515,
+      "ipv6": 2037,
       "name": "China",
       "routeros": "countries/CN/list.rsc",
       "source": "https://netatlas.negincloud.com/downloads/cn"
@@ -2010,8 +2010,8 @@
         "ipv6.nft": "countries/ID/ipv6.nft",
         "ipv6.rsc": "countries/ID/ipv6.rsc"
       },
-      "ipv4": 4888,
-      "ipv6": 2888,
+      "ipv4": 4889,
+      "ipv6": 2890,
       "name": "Indonesia",
       "routeros": "countries/ID/list.rsc",
       "source": "https://netatlas.negincloud.com/downloads/id"
@@ -2094,8 +2094,8 @@
         "ipv6.nft": "countries/IN/ipv6.nft",
         "ipv6.rsc": "countries/IN/ipv6.rsc"
       },
-      "ipv4": 7255,
-      "ipv6": 2904,
+      "ipv4": 7256,
+      "ipv6": 2905,
       "name": "India",
       "routeros": "countries/IN/list.rsc",
       "source": "https://netatlas.negincloud.com/downloads/in"
@@ -2283,7 +2283,7 @@
         "ipv6.nft": "countries/JP/ipv6.nft",
         "ipv6.rsc": "countries/JP/ipv6.rsc"
       },
-      "ipv4": 3208,
+      "ipv4": 3207,
       "ipv6": 669,
       "name": "Japan",
       "routeros": "countries/JP/list.rsc",
@@ -4677,8 +4677,8 @@
         "ipv6.nft": "countries/US/ipv6.nft",
         "ipv6.rsc": "countries/US/ipv6.rsc"
       },
-      "ipv4": 30269,
-      "ipv6": 10827,
+      "ipv4": 30270,
+      "ipv6": 10829,
       "name": "United States",
       "routeros": "countries/US/list.rsc",
       "source": "https://netatlas.negincloud.com/downloads/us"
@@ -4845,8 +4845,8 @@
         "ipv6.nft": "countries/VN/ipv6.nft",
         "ipv6.rsc": "countries/VN/ipv6.rsc"
       },
-      "ipv4": 1275,
-      "ipv6": 961,
+      "ipv4": 1274,
+      "ipv6": 960,
       "name": "Vietnam",
       "routeros": "countries/VN/list.rsc",
       "source": "https://netatlas.negincloud.com/downloads/vn"

@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/jp
 # Data: https://netatlas.negincloud.com/json_lists/jp.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 3208 | IPv6 prefixes: 669
+# IPv4 prefixes: 3207 | IPv6 prefixes: 669
 /ip firewall address-list remove [/ip firewall address-list find list=JP]
 /ip firewall address-list
 :do { add address=1.0.16.0/20 list=JP} on-error={}
@@ -830,7 +830,6 @@
 :do { add address=103.163.152.0/23 list=JP} on-error={}
 :do { add address=103.163.250.0/23 list=JP} on-error={}
 :do { add address=103.164.72.0/22 list=JP} on-error={}
-:do { add address=103.164.96.0/24 list=JP} on-error={}
 :do { add address=103.164.166.0/23 list=JP} on-error={}
 :do { add address=103.164.168.0/23 list=JP} on-error={}
 :do { add address=103.164.236.0/23 list=JP} on-error={}

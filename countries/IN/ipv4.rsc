@@ -5709,6 +5709,7 @@ add list="in_ipv4" address=141.229.136.0/23
 add list="in_ipv4" address=141.229.144.0/23
 add list="in_ipv4" address=141.229.148.0/22
 add list="in_ipv4" address=141.229.188.0/23
+add list="in_ipv4" address=141.229.214.0/23
 add list="in_ipv4" address=142.79.224.0/19
 add list="in_ipv4" address=144.16.0.0/16
 add list="in_ipv4" address=144.36.70.0/23

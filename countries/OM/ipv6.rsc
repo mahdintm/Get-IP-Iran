@@ -1,0 +1,27 @@
+# NetAtlas OM ipv6 | https://netatlas.negincloud.com/downloads/om
+/ipv6 firewall address-list
+remove [find list="om_ipv6"]
+add list="om_ipv6" address=2001:7f8:105::/48
+add list="om_ipv6" address=2001:7f8:12f::/48
+add list="om_ipv6" address=2001:1670::/32
+add list="om_ipv6" address=2001:3340::/29
+add list="om_ipv6" address=2a00:11a8::/29
+add list="om_ipv6" address=2a00:9120::/32
+add list="om_ipv6" address=2a02:2908::/29
+add list="om_ipv6" address=2a03:11a0::/32
+add list="om_ipv6" address=2a04:c400::/29
+add list="om_ipv6" address=2a05:24c0::/29
+add list="om_ipv6" address=2a06:dac0::/29
+add list="om_ipv6" address=2a07:bb00::/29
+add list="om_ipv6" address=2a09:1540::/32
+add list="om_ipv6" address=2a09:5580::/32
+add list="om_ipv6" address=2a0a:c740::/29
+add list="om_ipv6" address=2a0b:d580::/29
+add list="om_ipv6" address=2a0c:1e40::/29
+add list="om_ipv6" address=2a0c:6640::/29
+add list="om_ipv6" address=2a10:21c0::/29
+add list="om_ipv6" address=2a10:6cc0::/29
+add list="om_ipv6" address=2a10:e800::/32
+add list="om_ipv6" address=2a11:96c0::/29
+add list="om_ipv6" address=2a11:b400::/29
+add list="om_ipv6" address=2a12:5ac0::/32

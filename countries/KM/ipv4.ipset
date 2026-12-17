@@ -1,0 +1,8 @@
+# NetAtlas KM ipv4 | https://netatlas.negincloud.com/downloads/km
+create km_ipv4 hash:net family inet hashsize 1024 maxelem 262144 -exist
+add km_ipv4 102.202.32.0/22 -exist
+add km_ipv4 102.204.47.0/24 -exist
+add km_ipv4 102.207.176.0/22 -exist
+add km_ipv4 102.223.120.0/22 -exist
+add km_ipv4 164.160.136.0/22 -exist
+add km_ipv4 197.255.224.0/20 -exist

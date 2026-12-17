@@ -1,0 +1,3 @@
+# NetAtlas IO ipv6 | https://netatlas.negincloud.com/downloads/io
+create io_ipv6 hash:net family inet6 hashsize 1024 maxelem 262144 -exist
+add io_ipv6 2401:a440::/32 -exist

@@ -1,0 +1,2 @@
+# NetAtlas PM ipv6 | https://netatlas.negincloud.com/downloads/pm
+define pm_ipv6 = { 2604:ca40::/32 }

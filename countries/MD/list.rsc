@@ -1,7 +1,7 @@
 # NetAtlas country list: MD
 # Source: https://netatlas.negincloud.com/downloads/md
 # Data: https://netatlas.negincloud.com/json_lists/md.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 346 | IPv6 prefixes: 197
 /ip firewall address-list remove [/ip firewall address-list find list=MD]
 /ip firewall address-list

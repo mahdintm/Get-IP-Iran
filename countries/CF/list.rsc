@@ -1,7 +1,7 @@
 # NetAtlas country list: CF
 # Source: https://netatlas.negincloud.com/downloads/cf
 # Data: https://netatlas.negincloud.com/json_lists/cf.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 6 | IPv6 prefixes: 0
 /ip firewall address-list remove [/ip firewall address-list find list=CF]
 /ip firewall address-list

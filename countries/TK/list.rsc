@@ -1,7 +1,7 @@
 # NetAtlas country list: TK
 # Source: https://netatlas.negincloud.com/downloads/tk
 # Data: https://netatlas.negincloud.com/json_lists/tk.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 3 | IPv6 prefixes: 5
 /ip firewall address-list remove [/ip firewall address-list find list=TK]
 /ip firewall address-list

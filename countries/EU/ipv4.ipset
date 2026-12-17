@@ -1,0 +1,10 @@
+# NetAtlas EU ipv4 | https://netatlas.negincloud.com/downloads/eu
+create eu_ipv4 hash:net family inet hashsize 1024 maxelem 262144 -exist
+add eu_ipv4 138.199.64.0/20 -exist
+add eu_ipv4 139.191.0.0/16 -exist
+add eu_ipv4 145.218.0.0/16 -exist
+add eu_ipv4 151.175.0.0/16 -exist
+add eu_ipv4 192.84.203.0/24 -exist
+add eu_ipv4 192.108.27.0/24 -exist
+add eu_ipv4 192.108.28.0/23 -exist
+add eu_ipv4 192.108.30.0/24 -exist

@@ -1,7 +1,7 @@
 # NetAtlas country list: PK
 # Source: https://netatlas.negincloud.com/downloads/pk
 # Data: https://netatlas.negincloud.com/json_lists/pk.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 783 | IPv6 prefixes: 358
 /ip firewall address-list remove [/ip firewall address-list find list=PK]
 /ip firewall address-list

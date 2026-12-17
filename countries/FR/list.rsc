@@ -1,7 +1,7 @@
 # NetAtlas country list: FR
 # Source: https://netatlas.negincloud.com/downloads/fr
 # Data: https://netatlas.negincloud.com/json_lists/fr.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 4196 | IPv6 prefixes: 1402
 /ip firewall address-list remove [/ip firewall address-list find list=FR]
 /ip firewall address-list

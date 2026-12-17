@@ -1,0 +1,2 @@
+# NetAtlas AD ipv6 | https://netatlas.negincloud.com/downloads/ad
+define ad_ipv6 = { 2a01:fb00::/29, 2a02:8060::/31 }

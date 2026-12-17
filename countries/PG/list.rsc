@@ -1,7 +1,7 @@
 # NetAtlas country list: PG
 # Source: https://netatlas.negincloud.com/downloads/pg
 # Data: https://netatlas.negincloud.com/json_lists/pg.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 65 | IPv6 prefixes: 26
 /ip firewall address-list remove [/ip firewall address-list find list=PG]
 /ip firewall address-list

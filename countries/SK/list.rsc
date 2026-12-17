@@ -1,7 +1,7 @@
 # NetAtlas country list: SK
 # Source: https://netatlas.negincloud.com/downloads/sk
 # Data: https://netatlas.negincloud.com/json_lists/sk.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 413 | IPv6 prefixes: 146
 /ip firewall address-list remove [/ip firewall address-list find list=SK]
 /ip firewall address-list

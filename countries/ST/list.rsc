@@ -1,7 +1,7 @@
 # NetAtlas country list: ST
 # Source: https://netatlas.negincloud.com/downloads/st
 # Data: https://netatlas.negincloud.com/json_lists/st.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 5 | IPv6 prefixes: 1
 /ip firewall address-list remove [/ip firewall address-list find list=ST]
 /ip firewall address-list

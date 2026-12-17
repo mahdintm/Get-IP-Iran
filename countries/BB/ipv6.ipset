@@ -1,0 +1,6 @@
+# NetAtlas BB ipv6 | https://netatlas.negincloud.com/downloads/bb
+create bb_ipv6 hash:net family inet6 hashsize 1024 maxelem 262144 -exist
+add bb_ipv6 2600:8400::/28 -exist
+add bb_ipv6 2602:fe45::/36 -exist
+add bb_ipv6 2604:a180::/32 -exist
+add bb_ipv6 2620:11c:1000::/40 -exist

@@ -1,0 +1,4 @@
+# NetAtlas NR ipv6 | https://netatlas.negincloud.com/downloads/nr
+create nr_ipv6 hash:net family inet6 hashsize 1024 maxelem 262144 -exist
+add nr_ipv6 2403:ae80::/32 -exist
+add nr_ipv6 2403:f600::/32 -exist

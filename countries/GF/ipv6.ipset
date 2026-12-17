@@ -1,0 +1,8 @@
+# NetAtlas GF ipv6 | https://netatlas.negincloud.com/downloads/gf
+create gf_ipv6 hash:net family inet6 hashsize 1024 maxelem 262144 -exist
+add gf_ipv6 2803:3a0::/32 -exist
+add gf_ipv6 2803:1680::/32 -exist
+add gf_ipv6 2803:1740::/32 -exist
+add gf_ipv6 2803:53c0::/32 -exist
+add gf_ipv6 2803:5900::/32 -exist
+add gf_ipv6 2803:c700::/32 -exist

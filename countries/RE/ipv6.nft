@@ -1,0 +1,2 @@
+# NetAtlas RE ipv6 | https://netatlas.negincloud.com/downloads/re
+define re_ipv6 = { 2a00:a080::/32, 2a0b:dc00::/29, 2c0f:3780::/28, 2c0f:6c00::/32, 2c0f:f608::/32, 2c0f:f918::/32 }

@@ -1,7 +1,7 @@
 # NetAtlas country list: FK
 # Source: https://netatlas.negincloud.com/downloads/fk
 # Data: https://netatlas.negincloud.com/json_lists/fk.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 7 | IPv6 prefixes: 0
 /ip firewall address-list remove [/ip firewall address-list find list=FK]
 /ip firewall address-list

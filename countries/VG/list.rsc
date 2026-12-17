@@ -1,7 +1,7 @@
 # NetAtlas country list: VG
 # Source: https://netatlas.negincloud.com/downloads/vg
 # Data: https://netatlas.negincloud.com/json_lists/vg.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 202 | IPv6 prefixes: 48
 /ip firewall address-list remove [/ip firewall address-list find list=VG]
 /ip firewall address-list

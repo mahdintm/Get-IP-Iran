@@ -1,0 +1,19 @@
+# NetAtlas GP ipv4 | https://netatlas.negincloud.com/downloads/gp
+/ip firewall address-list
+remove [find list="gp_ipv4"]
+add list="gp_ipv4" address=5.187.96.0/19
+add list="gp_ipv4" address=46.238.128.0/18
+add list="gp_ipv4" address=93.121.128.0/17
+add list="gp_ipv4" address=95.138.0.0/17
+add list="gp_ipv4" address=104.250.0.0/19
+add list="gp_ipv4" address=107.191.208.0/20
+add list="gp_ipv4" address=162.12.217.0/24
+add list="gp_ipv4" address=185.29.48.0/22
+add list="gp_ipv4" address=193.218.114.0/24
+add list="gp_ipv4" address=199.91.160.0/22
+add list="gp_ipv4" address=207.90.254.0/23
+add list="gp_ipv4" address=208.72.228.0/22
+add list="gp_ipv4" address=208.79.96.0/22
+add list="gp_ipv4" address=208.94.168.0/22
+add list="gp_ipv4" address=213.16.0.0/19
+add list="gp_ipv4" address=213.188.160.0/19

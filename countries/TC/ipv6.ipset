@@ -1,0 +1,3 @@
+# NetAtlas TC ipv6 | https://netatlas.negincloud.com/downloads/tc
+create tc_ipv6 hash:net family inet6 hashsize 1024 maxelem 262144 -exist
+add tc_ipv6 2602:ff48::/36 -exist

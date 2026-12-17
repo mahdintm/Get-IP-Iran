@@ -1,0 +1,21 @@
+# NetAtlas PF ipv4 | https://netatlas.negincloud.com/downloads/pf
+create pf_ipv4 hash:net family inet hashsize 1024 maxelem 262144 -exist
+add pf_ipv4 43.249.176.0/22 -exist
+add pf_ipv4 50.21.80.0/20 -exist
+add pf_ipv4 64.140.144.0/20 -exist
+add pf_ipv4 103.4.72.0/22 -exist
+add pf_ipv4 103.46.216.0/22 -exist
+add pf_ipv4 103.129.120.0/22 -exist
+add pf_ipv4 103.166.70.0/23 -exist
+add pf_ipv4 103.254.224.0/22 -exist
+add pf_ipv4 103.254.232.0/22 -exist
+add pf_ipv4 113.197.68.0/22 -exist
+add pf_ipv4 114.141.112.0/21 -exist
+add pf_ipv4 123.50.64.0/18 -exist
+add pf_ipv4 148.66.64.0/18 -exist
+add pf_ipv4 192.171.104.0/21 -exist
+add pf_ipv4 202.3.224.0/19 -exist
+add pf_ipv4 202.90.64.0/19 -exist
+add pf_ipv4 203.185.160.0/20 -exist
+add pf_ipv4 203.185.176.0/21 -exist
+add pf_ipv4 218.100.77.0/24 -exist

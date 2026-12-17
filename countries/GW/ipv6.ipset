@@ -1,0 +1,5 @@
+# NetAtlas GW ipv6 | https://netatlas.negincloud.com/downloads/gw
+create gw_ipv6 hash:net family inet6 hashsize 1024 maxelem 262144 -exist
+add gw_ipv6 2001:43f8:1a50::/47 -exist
+add gw_ipv6 2c0f:ec50::/32 -exist
+add gw_ipv6 2c0f:f928::/32 -exist

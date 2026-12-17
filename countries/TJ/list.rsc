@@ -1,7 +1,7 @@
 # NetAtlas country list: TJ
 # Source: https://netatlas.negincloud.com/downloads/tj
 # Data: https://netatlas.negincloud.com/json_lists/tj.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 62 | IPv6 prefixes: 25
 /ip firewall address-list remove [/ip firewall address-list find list=TJ]
 /ip firewall address-list

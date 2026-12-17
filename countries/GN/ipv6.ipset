@@ -1,0 +1,14 @@
+# NetAtlas GN ipv6 | https://netatlas.negincloud.com/downloads/gn
+create gn_ipv6 hash:net family inet6 hashsize 1024 maxelem 262144 -exist
+add gn_ipv6 2001:43f8:c60::/47 -exist
+add gn_ipv6 2c0f:1e20::/32 -exist
+add gn_ipv6 2c0f:2dc0::/32 -exist
+add gn_ipv6 2c0f:3e00::/32 -exist
+add gn_ipv6 2c0f:5300::/32 -exist
+add gn_ipv6 2c0f:5b80::/32 -exist
+add gn_ipv6 2c0f:6c40::/32 -exist
+add gn_ipv6 2c0f:7100::/32 -exist
+add gn_ipv6 2c0f:ee38::/32 -exist
+add gn_ipv6 2c0f:f600::/32 -exist
+add gn_ipv6 2c0f:f990::/32 -exist
+add gn_ipv6 2c0f:fbd0::/32 -exist

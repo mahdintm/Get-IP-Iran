@@ -1,7 +1,7 @@
 # NetAtlas country list: CD
 # Source: https://netatlas.negincloud.com/downloads/cd
 # Data: https://netatlas.negincloud.com/json_lists/cd.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 81 | IPv6 prefixes: 23
 /ip firewall address-list remove [/ip firewall address-list find list=CD]
 /ip firewall address-list

@@ -1,0 +1,22 @@
+# NetAtlas ME ipv6 | https://netatlas.negincloud.com/downloads/me
+/ipv6 firewall address-list
+remove [find list="me_ipv6"]
+add list="me_ipv6" address=2001:678:408::/48
+add list="me_ipv6" address=2001:67c:f94::/48
+add list="me_ipv6" address=2001:7f8:22::/48
+add list="me_ipv6" address=2a00:8700::/29
+add list="me_ipv6" address=2a00:fe80::/29
+add list="me_ipv6" address=2a01:5160::/32
+add list="me_ipv6" address=2a01:5da0::/32
+add list="me_ipv6" address=2a02:4280::/29
+add list="me_ipv6" address=2a03:7a0::/29
+add list="me_ipv6" address=2a03:16a0::/32
+add list="me_ipv6" address=2a03:2920::/32
+add list="me_ipv6" address=2a04:7400::/29
+add list="me_ipv6" address=2a05:7b40::/29
+add list="me_ipv6" address=2a06:e340::/29
+add list="me_ipv6" address=2a0c:60c0::/29
+add list="me_ipv6" address=2a0d:aa40::/29
+add list="me_ipv6" address=2a0f:3bc0::/29
+add list="me_ipv6" address=2a10:100::/30
+add list="me_ipv6" address=2a13:2640::/29

@@ -1,7 +1,7 @@
 # NetAtlas country list: GB
 # Source: https://netatlas.negincloud.com/downloads/gb
 # Data: https://netatlas.negincloud.com/json_lists/gb.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 8287 | IPv6 prefixes: 2022
 /ip firewall address-list remove [/ip firewall address-list find list=GB]
 /ip firewall address-list

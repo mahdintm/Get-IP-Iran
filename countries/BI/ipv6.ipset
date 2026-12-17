@@ -1,0 +1,8 @@
+# NetAtlas BI ipv6 | https://netatlas.negincloud.com/downloads/bi
+create bi_ipv6 hash:net family inet6 hashsize 1024 maxelem 262144 -exist
+add bi_ipv6 2001:43f8:990::/47 -exist
+add bi_ipv6 2c0f:ef70::/32 -exist
+add bi_ipv6 2c0f:f6a8::/32 -exist
+add bi_ipv6 2c0f:f788::/32 -exist
+add bi_ipv6 2c0f:f908::/32 -exist
+add bi_ipv6 2c0f:fd78::/32 -exist

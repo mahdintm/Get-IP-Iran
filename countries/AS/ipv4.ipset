@@ -1,0 +1,4 @@
+# NetAtlas AS ipv4 | https://netatlas.negincloud.com/downloads/as
+create as_ipv4 hash:net family inet hashsize 1024 maxelem 262144 -exist
+add as_ipv4 103.117.168.0/22 -exist
+add as_ipv4 202.70.112.0/20 -exist

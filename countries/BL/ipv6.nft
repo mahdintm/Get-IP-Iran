@@ -1,0 +1,2 @@
+# NetAtlas BL ipv6 | https://netatlas.negincloud.com/downloads/bl
+define bl_ipv6 = { 2001:504:111::/48, 2602:fb77::/48, 2602:fc69::/36 }

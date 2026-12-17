@@ -1,0 +1,2 @@
+# NetAtlas WF ipv6 | https://netatlas.negincloud.com/downloads/wf
+define wf_ipv6 = { 2406:2540::/32 }

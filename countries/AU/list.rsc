@@ -1,7 +1,7 @@
 # NetAtlas country list: AU
 # Source: https://netatlas.negincloud.com/downloads/au
 # Data: https://netatlas.negincloud.com/json_lists/au.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 5678 | IPv6 prefixes: 1669
 /ip firewall address-list remove [/ip firewall address-list find list=AU]
 /ip firewall address-list

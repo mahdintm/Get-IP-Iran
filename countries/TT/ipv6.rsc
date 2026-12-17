@@ -1,0 +1,19 @@
+# NetAtlas TT ipv6 | https://netatlas.negincloud.com/downloads/tt
+/ipv6 firewall address-list
+remove [find list="tt_ipv6"]
+add list="tt_ipv6" address=2800:70::/32
+add list="tt_ipv6" address=2800:180::/32
+add list="tt_ipv6" address=2800:420::/30
+add list="tt_ipv6" address=2800:e00::/28
+add list="tt_ipv6" address=2801:0:40::/48
+add list="tt_ipv6" address=2801:1d:4000::/48
+add list="tt_ipv6" address=2803:1500::/32
+add list="tt_ipv6" address=2803:1b80::/32
+add list="tt_ipv6" address=2803:35e0::/32
+add list="tt_ipv6" address=2803:4680::/32
+add list="tt_ipv6" address=2803:5030::/32
+add list="tt_ipv6" address=2803:90a0::/32
+add list="tt_ipv6" address=2803:9360::/32
+add list="tt_ipv6" address=2803:c0d0::/32
+add list="tt_ipv6" address=2803:c1d0::/32
+add list="tt_ipv6" address=2803:cd80::/32

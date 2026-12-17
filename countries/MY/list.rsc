@@ -1,7 +1,7 @@
 # NetAtlas country list: MY
 # Source: https://netatlas.negincloud.com/downloads/my
 # Data: https://netatlas.negincloud.com/json_lists/my.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 793 | IPv6 prefixes: 339
 /ip firewall address-list remove [/ip firewall address-list find list=MY]
 /ip firewall address-list

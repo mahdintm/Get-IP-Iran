@@ -1,0 +1,23 @@
+# NetAtlas CI ipv6 | https://netatlas.negincloud.com/downloads/ci
+/ipv6 firewall address-list
+remove [find list="ci_ipv6"]
+add list="ci_ipv6" address=2001:42d8::/32
+add list="ci_ipv6" address=2001:43f8:940::/47
+add list="ci_ipv6" address=2001:43f8:b20::/48
+add list="ci_ipv6" address=2001:43f8:b70::/48
+add list="ci_ipv6" address=2001:43f8:14a0::/48
+add list="ci_ipv6" address=2001:43f8:1630::/48
+add list="ci_ipv6" address=2001:43fe:9800::/48
+add list="ci_ipv6" address=2001:43ff:a000::/48
+add list="ci_ipv6" address=2c0e:7f80::/27
+add list="ci_ipv6" address=2c0f:1120::/32
+add list="ci_ipv6" address=2c0f:4c40::/32
+add list="ci_ipv6" address=2c0f:5620::/32
+add list="ci_ipv6" address=2c0f:7c00::/32
+add list="ci_ipv6" address=2c0f:e800::/32
+add list="ci_ipv6" address=2c0f:ec60::/32
+add list="ci_ipv6" address=2c0f:ecf0::/32
+add list="ci_ipv6" address=2c0f:ef80::/32
+add list="ci_ipv6" address=2c0f:f230::/32
+add list="ci_ipv6" address=2c0f:f4d0::/32
+add list="ci_ipv6" address=2c0f:f5d8::/32

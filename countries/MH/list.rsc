@@ -1,7 +1,7 @@
 # NetAtlas country list: MH
 # Source: https://netatlas.negincloud.com/downloads/mh
 # Data: https://netatlas.negincloud.com/json_lists/mh.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 8 | IPv6 prefixes: 4
 /ip firewall address-list remove [/ip firewall address-list find list=MH]
 /ip firewall address-list

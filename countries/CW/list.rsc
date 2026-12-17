@@ -1,7 +1,7 @@
 # NetAtlas country list: CW
 # Source: https://netatlas.negincloud.com/downloads/cw
 # Data: https://netatlas.negincloud.com/json_lists/cw.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 44 | IPv6 prefixes: 21
 /ip firewall address-list remove [/ip firewall address-list find list=CW]
 /ip firewall address-list

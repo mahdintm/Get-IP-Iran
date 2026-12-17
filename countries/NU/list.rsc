@@ -1,7 +1,7 @@
 # NetAtlas country list: NU
 # Source: https://netatlas.negincloud.com/downloads/nu
 # Data: https://netatlas.negincloud.com/json_lists/nu.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 2 | IPv6 prefixes: 2
 /ip firewall address-list remove [/ip firewall address-list find list=NU]
 /ip firewall address-list

@@ -1,7 +1,7 @@
 # NetAtlas country list: TW
 # Source: https://netatlas.negincloud.com/downloads/tw
 # Data: https://netatlas.negincloud.com/json_lists/tw.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 739 | IPv6 prefixes: 321
 /ip firewall address-list remove [/ip firewall address-list find list=TW]
 /ip firewall address-list

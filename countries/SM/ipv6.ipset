@@ -1,0 +1,16 @@
+# NetAtlas SM ipv6 | https://netatlas.negincloud.com/downloads/sm
+create sm_ipv6 hash:net family inet6 hashsize 1024 maxelem 262144 -exist
+add sm_ipv6 2001:678:28::/48 -exist
+add sm_ipv6 2001:67c:174::/48 -exist
+add sm_ipv6 2001:67c:15b8::/48 -exist
+add sm_ipv6 2001:67c:28d8::/48 -exist
+add sm_ipv6 2a00:55e0::/32 -exist
+add sm_ipv6 2a01:f600::/32 -exist
+add sm_ipv6 2a02:7f60::/32 -exist
+add sm_ipv6 2a03:8b00::/32 -exist
+add sm_ipv6 2a04:a340::/29 -exist
+add sm_ipv6 2a07:50c0::/29 -exist
+add sm_ipv6 2a09:2100::/29 -exist
+add sm_ipv6 2a0c:1e00::/29 -exist
+add sm_ipv6 2a0e:d340::/32 -exist
+add sm_ipv6 2a13:9840::/29 -exist

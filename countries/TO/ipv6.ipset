@@ -1,0 +1,7 @@
+# NetAtlas TO ipv6 | https://netatlas.negincloud.com/downloads/to
+create to_ipv6 hash:net family inet6 hashsize 1024 maxelem 262144 -exist
+add to_ipv6 2001:df4:7480::/48 -exist
+add to_ipv6 2400:6400::/32 -exist
+add to_ipv6 2400:80e0::/32 -exist
+add to_ipv6 2402:1940::/32 -exist
+add to_ipv6 2406:1500::/32 -exist

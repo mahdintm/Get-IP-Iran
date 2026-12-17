@@ -1,7 +1,7 @@
 # NetAtlas country list: LK
 # Source: https://netatlas.negincloud.com/downloads/lk
 # Data: https://netatlas.negincloud.com/json_lists/lk.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 69 | IPv6 prefixes: 25
 /ip firewall address-list remove [/ip firewall address-list find list=LK]
 /ip firewall address-list

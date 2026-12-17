@@ -1,0 +1,15 @@
+# NetAtlas BI ipv4 | https://netatlas.negincloud.com/downloads/bi
+create bi_ipv4 hash:net family inet hashsize 1024 maxelem 262144 -exist
+add bi_ipv4 41.79.44.0/22 -exist
+add bi_ipv4 41.79.224.0/22 -exist
+add bi_ipv4 102.134.96.0/20 -exist
+add bi_ipv4 102.201.28.0/24 -exist
+add bi_ipv4 154.73.40.0/22 -exist
+add bi_ipv4 154.73.104.0/22 -exist
+add bi_ipv4 154.117.192.0/18 -exist
+add bi_ipv4 154.119.0.0/19 -exist
+add bi_ipv4 196.2.8.0/21 -exist
+add bi_ipv4 196.13.223.0/24 -exist
+add bi_ipv4 196.49.3.0/24 -exist
+add bi_ipv4 196.223.36.0/24 -exist
+add bi_ipv4 197.157.192.0/22 -exist

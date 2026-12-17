@@ -1,0 +1,2 @@
+# NetAtlas KP ipv4 | https://netatlas.negincloud.com/downloads/kp
+define kp_ipv4 = { 175.45.176.0/22 }

@@ -1,0 +1,2 @@
+# NetAtlas GQ ipv6 | https://netatlas.negincloud.com/downloads/gq
+define gq_ipv6 = { 2c0f:f180::/32, 2c0f:f840::/32, 2c0f:f8c0::/32 }

@@ -1,7 +1,7 @@
 # NetAtlas country list: CY
 # Source: https://netatlas.negincloud.com/downloads/cy
 # Data: https://netatlas.negincloud.com/json_lists/cy.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 516 | IPv6 prefixes: 387
 /ip firewall address-list remove [/ip firewall address-list find list=CY]
 /ip firewall address-list

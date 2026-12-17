@@ -1,0 +1,13 @@
+# NetAtlas GU ipv6 | https://netatlas.negincloud.com/downloads/gu
+create gu_ipv6 hash:net family inet6 hashsize 1024 maxelem 262144 -exist
+add gu_ipv6 2001:de9:4000::/48 -exist
+add gu_ipv6 2001:def:c000::/47 -exist
+add gu_ipv6 2001:df7:df80::/48 -exist
+add gu_ipv6 2401:58c0::/32 -exist
+add gu_ipv6 2402:6200::/32 -exist
+add gu_ipv6 2404:380::/32 -exist
+add gu_ipv6 2404:8c00::/32 -exist
+add gu_ipv6 2404:9a00::/32 -exist
+add gu_ipv6 2405:7400::/32 -exist
+add gu_ipv6 2405:8d00::/32 -exist
+add gu_ipv6 2604:49c0::/32 -exist

@@ -1,0 +1,2 @@
+# NetAtlas NU ipv6 | https://netatlas.negincloud.com/downloads/nu
+define nu_ipv6 = { 2001:df0:8c::/48, 2402:1220::/32 }

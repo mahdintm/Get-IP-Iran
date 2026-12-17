@@ -1,0 +1,12 @@
+# NetAtlas JM ipv6 | https://netatlas.negincloud.com/downloads/jm
+create jm_ipv6 hash:net family inet6 hashsize 1024 maxelem 262144 -exist
+add jm_ipv6 2001:504:3e::/48 -exist
+add jm_ipv6 2600:1b00::/24 -exist
+add jm_ipv6 2602:81d:5000::/44 -exist
+add jm_ipv6 2602:fc86::/36 -exist
+add jm_ipv6 2604:c9c0::/32 -exist
+add jm_ipv6 2605:5900::/32 -exist
+add jm_ipv6 2605:a200::/32 -exist
+add jm_ipv6 2606:c500::/32 -exist
+add jm_ipv6 2607:fe00::/32 -exist
+add jm_ipv6 2620:59:6000::/48 -exist

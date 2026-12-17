@@ -1,0 +1,13 @@
+# NetAtlas GQ ipv4 | https://netatlas.negincloud.com/downloads/gq
+create gq_ipv4 hash:net family inet hashsize 1024 maxelem 262144 -exist
+add gq_ipv4 41.79.48.0/22 -exist
+add gq_ipv4 102.164.248.0/21 -exist
+add gq_ipv4 102.213.52.0/23 -exist
+add gq_ipv4 102.223.24.0/22 -exist
+add gq_ipv4 105.235.224.0/20 -exist
+add gq_ipv4 154.73.56.0/22 -exist
+add gq_ipv4 164.160.84.0/22 -exist
+add gq_ipv4 169.239.112.0/22 -exist
+add gq_ipv4 196.251.240.0/22 -exist
+add gq_ipv4 197.149.168.0/22 -exist
+add gq_ipv4 197.214.64.0/20 -exist

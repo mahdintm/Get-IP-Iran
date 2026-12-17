@@ -1,7 +1,7 @@
 # NetAtlas country list: PY
 # Source: https://netatlas.negincloud.com/downloads/py
 # Data: https://netatlas.negincloud.com/json_lists/py.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 142 | IPv6 prefixes: 109
 /ip firewall address-list remove [/ip firewall address-list find list=PY]
 /ip firewall address-list

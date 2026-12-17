@@ -1,7 +1,7 @@
 # NetAtlas country list: NG
 # Source: https://netatlas.negincloud.com/downloads/ng
 # Data: https://netatlas.negincloud.com/json_lists/ng.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 402 | IPv6 prefixes: 135
 /ip firewall address-list remove [/ip firewall address-list find list=NG]
 /ip firewall address-list

@@ -1,7 +1,7 @@
 # NetAtlas country list: TM
 # Source: https://netatlas.negincloud.com/downloads/tm
 # Data: https://netatlas.negincloud.com/json_lists/tm.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 11 | IPv6 prefixes: 3
 /ip firewall address-list remove [/ip firewall address-list find list=TM]
 /ip firewall address-list

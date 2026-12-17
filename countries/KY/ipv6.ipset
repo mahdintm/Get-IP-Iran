@@ -1,0 +1,7 @@
+# NetAtlas KY ipv6 | https://netatlas.negincloud.com/downloads/ky
+create ky_ipv6 hash:net family inet6 hashsize 1024 maxelem 262144 -exist
+add ky_ipv6 2602:fb4d::/36 -exist
+add ky_ipv6 2604:1780::/32 -exist
+add ky_ipv6 2606:600::/32 -exist
+add ky_ipv6 2606:b200::/32 -exist
+add ky_ipv6 2606:f580::/32 -exist

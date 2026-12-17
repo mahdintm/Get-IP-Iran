@@ -1,0 +1,2 @@
+# NetAtlas NU ipv4 | https://netatlas.negincloud.com/downloads/nu
+define nu_ipv4 = { 49.156.48.0/22, 202.59.4.0/22 }

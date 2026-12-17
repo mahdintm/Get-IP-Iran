@@ -1,7 +1,7 @@
 # NetAtlas country list: US
 # Source: https://netatlas.negincloud.com/downloads/us
 # Data: https://netatlas.negincloud.com/json_lists/us.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 30269 | IPv6 prefixes: 10827
 /ip firewall address-list remove [/ip firewall address-list find list=US]
 /ip firewall address-list

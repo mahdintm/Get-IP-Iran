@@ -1,0 +1,5 @@
+# NetAtlas VC ipv6 | https://netatlas.negincloud.com/downloads/vc
+create vc_ipv6 hash:net family inet6 hashsize 1024 maxelem 262144 -exist
+add vc_ipv6 2001:505:141::/48 -exist
+add vc_ipv6 2600:1e00::/28 -exist
+add vc_ipv6 2602:fce4::/36 -exist

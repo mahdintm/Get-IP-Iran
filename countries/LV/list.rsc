@@ -1,7 +1,7 @@
 # NetAtlas country list: LV
 # Source: https://netatlas.negincloud.com/downloads/lv
 # Data: https://netatlas.negincloud.com/json_lists/lv.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 435 | IPv6 prefixes: 92
 /ip firewall address-list remove [/ip firewall address-list find list=LV]
 /ip firewall address-list

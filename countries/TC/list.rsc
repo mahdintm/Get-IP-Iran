@@ -1,7 +1,7 @@
 # NetAtlas country list: TC
 # Source: https://netatlas.negincloud.com/downloads/tc
 # Data: https://netatlas.negincloud.com/json_lists/tc.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 7 | IPv6 prefixes: 1
 /ip firewall address-list remove [/ip firewall address-list find list=TC]
 /ip firewall address-list

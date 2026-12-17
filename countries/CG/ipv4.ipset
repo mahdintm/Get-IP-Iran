@@ -1,0 +1,24 @@
+# NetAtlas CG ipv4 | https://netatlas.negincloud.com/downloads/cg
+create cg_ipv4 hash:net family inet hashsize 1024 maxelem 262144 -exist
+add cg_ipv4 41.75.64.0/20 -exist
+add cg_ipv4 102.64.116.0/22 -exist
+add cg_ipv4 102.129.64.0/19 -exist
+add cg_ipv4 102.141.0.0/18 -exist
+add cg_ipv4 102.204.124.0/24 -exist
+add cg_ipv4 102.209.72.0/22 -exist
+add cg_ipv4 102.213.232.0/22 -exist
+add cg_ipv4 102.220.244.0/22 -exist
+add cg_ipv4 102.223.220.0/22 -exist
+add cg_ipv4 160.113.0.0/16 -exist
+add cg_ipv4 164.160.16.0/22 -exist
+add cg_ipv4 169.255.72.0/22 -exist
+add cg_ipv4 169.255.120.0/22 -exist
+add cg_ipv4 196.43.240.0/24 -exist
+add cg_ipv4 196.49.56.0/24 -exist
+add cg_ipv4 196.49.60.0/24 -exist
+add cg_ipv4 196.60.56.0/24 -exist
+add cg_ipv4 196.223.32.0/24 -exist
+add cg_ipv4 197.149.136.0/22 -exist
+add cg_ipv4 197.157.252.0/22 -exist
+add cg_ipv4 197.214.128.0/17 -exist
+add cg_ipv4 197.255.176.0/20 -exist

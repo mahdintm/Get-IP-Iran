@@ -1,0 +1,8 @@
+# NetAtlas MQ ipv6 | https://netatlas.negincloud.com/downloads/mq
+create mq_ipv6 hash:net family inet6 hashsize 1024 maxelem 262144 -exist
+add mq_ipv6 2a02:7460::/32 -exist
+add mq_ipv6 2a02:ccc0::/29 -exist
+add mq_ipv6 2a03:5b20::/32 -exist
+add mq_ipv6 2a03:e200::/32 -exist
+add mq_ipv6 2a04:11c0::/29 -exist
+add mq_ipv6 2a07:4c40::/29 -exist

@@ -1,0 +1,26 @@
+# NetAtlas NI ipv6 | https://netatlas.negincloud.com/downloads/ni
+create ni_ipv6 hash:net family inet6 hashsize 1024 maxelem 262144 -exist
+add ni_ipv6 2800:10::/32 -exist
+add ni_ipv6 2800:8c0::/32 -exist
+add ni_ipv6 2801:14:5000::/48 -exist
+add ni_ipv6 2801:15:8800::/48 -exist
+add ni_ipv6 2801:1b:e000::/48 -exist
+add ni_ipv6 2801:1d:6000::/48 -exist
+add ni_ipv6 2803:180::/32 -exist
+add ni_ipv6 2803:800::/32 -exist
+add ni_ipv6 2803:1040::/32 -exist
+add ni_ipv6 2803:14a0::/32 -exist
+add ni_ipv6 2803:14d0::/32 -exist
+add ni_ipv6 2803:1640::/32 -exist
+add ni_ipv6 2803:1c40::/32 -exist
+add ni_ipv6 2803:1e00::/32 -exist
+add ni_ipv6 2803:2410::/32 -exist
+add ni_ipv6 2803:2d60::/32 -exist
+add ni_ipv6 2803:3fd0::/32 -exist
+add ni_ipv6 2803:6a80::/32 -exist
+add ni_ipv6 2803:8610::/32 -exist
+add ni_ipv6 2803:8880::/32 -exist
+add ni_ipv6 2803:9140::/32 -exist
+add ni_ipv6 2803:9840::/32 -exist
+add ni_ipv6 2803:b780::/32 -exist
+add ni_ipv6 2803:dfa0::/32 -exist

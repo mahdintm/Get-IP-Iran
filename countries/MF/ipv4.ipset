@@ -1,0 +1,9 @@
+# NetAtlas MF ipv4 | https://netatlas.negincloud.com/downloads/mf
+create mf_ipv4 hash:net family inet hashsize 1024 maxelem 262144 -exist
+add mf_ipv4 23.138.120.0/24 -exist
+add mf_ipv4 148.64.60.0/23 -exist
+add mf_ipv4 149.112.46.0/23 -exist
+add mf_ipv4 158.222.40.0/23 -exist
+add mf_ipv4 192.96.136.0/23 -exist
+add mf_ipv4 192.139.192.0/24 -exist
+add mf_ipv4 204.27.52.0/22 -exist

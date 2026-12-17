@@ -1,7 +1,7 @@
 # NetAtlas country list: OM
 # Source: https://netatlas.negincloud.com/downloads/om
 # Data: https://netatlas.negincloud.com/json_lists/om.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 78 | IPv6 prefixes: 24
 /ip firewall address-list remove [/ip firewall address-list find list=OM]
 /ip firewall address-list

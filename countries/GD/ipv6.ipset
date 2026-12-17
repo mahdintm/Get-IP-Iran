@@ -1,0 +1,12 @@
+# NetAtlas GD ipv6 | https://netatlas.negincloud.com/downloads/gd
+create gd_ipv6 hash:net family inet6 hashsize 1024 maxelem 262144 -exist
+add gd_ipv6 2001:504:35::/48 -exist
+add gd_ipv6 2001:1808::/32 -exist
+add gd_ipv6 2600:1a00::/28 -exist
+add gd_ipv6 2602:81a:8000::/44 -exist
+add gd_ipv6 2602:f965::/40 -exist
+add gd_ipv6 2602:fb03::/40 -exist
+add gd_ipv6 2602:fc14::/36 -exist
+add gd_ipv6 2605:c080::/32 -exist
+add gd_ipv6 2620:61:e000::/48 -exist
+add gd_ipv6 2620:a2:e000::/48 -exist

@@ -1,0 +1,2 @@
+# NetAtlas MP ipv6 | https://netatlas.negincloud.com/downloads/mp
+define mp_ipv6 = { 2401:4e40::/32 }

@@ -1,0 +1,22 @@
+# NetAtlas LR ipv4 | https://netatlas.negincloud.com/downloads/lr
+create lr_ipv4 hash:net family inet hashsize 1024 maxelem 262144 -exist
+add lr_ipv4 41.57.80.0/20 -exist
+add lr_ipv4 41.86.0.0/19 -exist
+add lr_ipv4 41.191.104.0/22 -exist
+add lr_ipv4 89.207.159.0/24 -exist
+add lr_ipv4 102.22.224.0/21 -exist
+add lr_ipv4 102.36.184.0/22 -exist
+add lr_ipv4 102.206.4.0/22 -exist
+add lr_ipv4 102.207.188.0/23 -exist
+add lr_ipv4 102.210.76.0/22 -exist
+add lr_ipv4 102.214.136.0/22 -exist
+add lr_ipv4 102.215.52.0/22 -exist
+add lr_ipv4 154.65.24.0/22 -exist
+add lr_ipv4 164.160.8.0/22 -exist
+add lr_ipv4 168.253.0.0/19 -exist
+add lr_ipv4 196.49.16.0/24 -exist
+add lr_ipv4 196.223.44.0/24 -exist
+add lr_ipv4 196.250.176.0/20 -exist
+add lr_ipv4 197.215.216.0/22 -exist
+add lr_ipv4 197.231.152.0/21 -exist
+add lr_ipv4 197.231.220.0/22 -exist

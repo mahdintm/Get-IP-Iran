@@ -1,0 +1,23 @@
+# NetAtlas LC ipv4 | https://netatlas.negincloud.com/downloads/lc
+create lc_ipv4 hash:net family inet hashsize 1024 maxelem 262144 -exist
+add lc_ipv4 24.92.144.0/20 -exist
+add lc_ipv4 66.212.62.0/23 -exist
+add lc_ipv4 72.14.98.0/23 -exist
+add lc_ipv4 104.218.216.0/22 -exist
+add lc_ipv4 104.255.252.0/22 -exist
+add lc_ipv4 149.112.194.0/23 -exist
+add lc_ipv4 162.0.155.0/24 -exist
+add lc_ipv4 162.212.208.0/23 -exist
+add lc_ipv4 162.245.76.0/22 -exist
+add lc_ipv4 167.150.204.0/22 -exist
+add lc_ipv4 192.58.142.0/23 -exist
+add lc_ipv4 192.147.231.0/24 -exist
+add lc_ipv4 199.38.192.0/21 -exist
+add lc_ipv4 199.192.226.0/23 -exist
+add lc_ipv4 199.223.248.0/22 -exist
+add lc_ipv4 204.145.147.0/24 -exist
+add lc_ipv4 204.152.80.0/23 -exist
+add lc_ipv4 205.166.35.0/24 -exist
+add lc_ipv4 206.126.120.0/21 -exist
+add lc_ipv4 207.191.248.0/21 -exist
+add lc_ipv4 208.94.176.0/21 -exist

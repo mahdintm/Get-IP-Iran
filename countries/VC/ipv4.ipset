@@ -1,0 +1,14 @@
+# NetAtlas VC ipv4 | https://netatlas.negincloud.com/downloads/vc
+create vc_ipv4 hash:net family inet hashsize 1024 maxelem 262144 -exist
+add vc_ipv4 23.170.80.0/24 -exist
+add vc_ipv4 45.42.232.0/22 -exist
+add vc_ipv4 91.230.190.0/24 -exist
+add vc_ipv4 104.219.24.0/22 -exist
+add vc_ipv4 104.255.232.0/22 -exist
+add vc_ipv4 162.212.210.0/23 -exist
+add vc_ipv4 192.58.140.0/23 -exist
+add vc_ipv4 199.192.224.0/23 -exist
+add vc_ipv4 204.13.240.0/22 -exist
+add vc_ipv4 206.83.47.0/24 -exist
+add vc_ipv4 207.191.240.0/21 -exist
+add vc_ipv4 208.84.200.0/21 -exist

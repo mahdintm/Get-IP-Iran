@@ -1,0 +1,24 @@
+# NetAtlas CW ipv6 | https://netatlas.negincloud.com/downloads/cw
+/ipv6 firewall address-list
+remove [find list="cw_ipv6"]
+add list="cw_ipv6" address=2001:13c7:6004::/47
+add list="cw_ipv6" address=2800:2e0::/32
+add list="cw_ipv6" address=2800:530::/32
+add list="cw_ipv6" address=2800:9e0::/32
+add list="cw_ipv6" address=2800:a20::/32
+add list="cw_ipv6" address=2801:0:310::/48
+add list="cw_ipv6" address=2801:16::/48
+add list="cw_ipv6" address=2801:19:6000::/48
+add list="cw_ipv6" address=2803:1100::/32
+add list="cw_ipv6" address=2803:3040::/32
+add list="cw_ipv6" address=2803:3420::/32
+add list="cw_ipv6" address=2803:4500::/32
+add list="cw_ipv6" address=2803:4d80::/32
+add list="cw_ipv6" address=2803:6d90::/32
+add list="cw_ipv6" address=2803:9600::/32
+add list="cw_ipv6" address=2803:9f20::/32
+add list="cw_ipv6" address=2803:bed0::/32
+add list="cw_ipv6" address=2803:f500::/32
+add list="cw_ipv6" address=2a07:6640::/29
+add list="cw_ipv6" address=2a0b:5f80::/29
+add list="cw_ipv6" address=2a0f:5680::/29

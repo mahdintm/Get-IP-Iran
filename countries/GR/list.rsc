@@ -1,7 +1,7 @@
 # NetAtlas country list: GR
 # Source: https://netatlas.negincloud.com/downloads/gr
 # Data: https://netatlas.negincloud.com/json_lists/gr.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 446 | IPv6 prefixes: 107
 /ip firewall address-list remove [/ip firewall address-list find list=GR]
 /ip firewall address-list

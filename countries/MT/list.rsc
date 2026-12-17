@@ -1,7 +1,7 @@
 # NetAtlas country list: MT
 # Source: https://netatlas.negincloud.com/downloads/mt
 # Data: https://netatlas.negincloud.com/json_lists/mt.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 121 | IPv6 prefixes: 26
 /ip firewall address-list remove [/ip firewall address-list find list=MT]
 /ip firewall address-list

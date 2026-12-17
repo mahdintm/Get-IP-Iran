@@ -1,7 +1,7 @@
 # NetAtlas country list: TR
 # Source: https://netatlas.negincloud.com/downloads/tr
 # Data: https://netatlas.negincloud.com/json_lists/tr.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 1637 | IPv6 prefixes: 670
 /ip firewall address-list remove [/ip firewall address-list find list=TR]
 /ip firewall address-list

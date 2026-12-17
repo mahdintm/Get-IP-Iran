@@ -1,7 +1,7 @@
 # NetAtlas country list: FM
 # Source: https://netatlas.negincloud.com/downloads/fm
 # Data: https://netatlas.negincloud.com/json_lists/fm.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 5 | IPv6 prefixes: 2
 /ip firewall address-list remove [/ip firewall address-list find list=FM]
 /ip firewall address-list

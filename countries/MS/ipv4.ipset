@@ -1,0 +1,4 @@
+# NetAtlas MS ipv4 | https://netatlas.negincloud.com/downloads/ms
+create ms_ipv4 hash:net family inet hashsize 1024 maxelem 262144 -exist
+add ms_ipv4 199.7.90.0/24 -exist
+add ms_ipv4 208.90.112.0/22 -exist

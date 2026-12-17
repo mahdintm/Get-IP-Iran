@@ -1,0 +1,5 @@
+# NetAtlas PW ipv6 | https://netatlas.negincloud.com/downloads/pw
+create pw_ipv6 hash:net family inet6 hashsize 1024 maxelem 262144 -exist
+add pw_ipv6 2001:67c:ec8::/48 -exist
+add pw_ipv6 2401:6e0::/32 -exist
+add pw_ipv6 2404:7800::/32 -exist

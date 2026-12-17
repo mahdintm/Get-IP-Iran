@@ -1,7 +1,7 @@
 # NetAtlas country list: RS
 # Source: https://netatlas.negincloud.com/downloads/rs
 # Data: https://netatlas.negincloud.com/json_lists/rs.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 387 | IPv6 prefixes: 92
 /ip firewall address-list remove [/ip firewall address-list find list=RS]
 /ip firewall address-list

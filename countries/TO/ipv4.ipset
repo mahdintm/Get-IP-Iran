@@ -1,0 +1,13 @@
+# NetAtlas TO ipv4 | https://netatlas.negincloud.com/downloads/to
+create to_ipv4 hash:net family inet hashsize 1024 maxelem 262144 -exist
+add to_ipv4 43.255.148.0/22 -exist
+add to_ipv4 103.54.78.0/23 -exist
+add to_ipv4 103.124.187.0/24 -exist
+add to_ipv4 103.134.118.0/23 -exist
+add to_ipv4 103.154.96.0/23 -exist
+add to_ipv4 103.239.160.0/22 -exist
+add to_ipv4 103.242.126.0/23 -exist
+add to_ipv4 103.245.160.0/22 -exist
+add to_ipv4 175.176.144.0/21 -exist
+add to_ipv4 202.43.8.0/21 -exist
+add to_ipv4 202.134.24.0/21 -exist

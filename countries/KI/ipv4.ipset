@@ -1,0 +1,8 @@
+# NetAtlas KI ipv4 | https://netatlas.negincloud.com/downloads/ki
+create ki_ipv4 hash:net family inet hashsize 1024 maxelem 262144 -exist
+add ki_ipv4 103.73.80.0/23 -exist
+add ki_ipv4 103.250.0.0/22 -exist
+add ki_ipv4 119.160.212.0/24 -exist
+add ki_ipv4 202.1.22.0/23 -exist
+add ki_ipv4 202.6.120.0/22 -exist
+add ki_ipv4 202.58.248.0/22 -exist

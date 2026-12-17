@@ -1,7 +1,7 @@
 # NetAtlas country list: WS
 # Source: https://netatlas.negincloud.com/downloads/ws
 # Data: https://netatlas.negincloud.com/json_lists/ws.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 16 | IPv6 prefixes: 8
 /ip firewall address-list remove [/ip firewall address-list find list=WS]
 /ip firewall address-list

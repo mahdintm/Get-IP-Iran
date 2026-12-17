@@ -1,0 +1,7 @@
+# NetAtlas TK ipv6 | https://netatlas.negincloud.com/downloads/tk
+create tk_ipv6 hash:net family inet6 hashsize 1024 maxelem 262144 -exist
+add tk_ipv6 2001:678:50::/48 -exist
+add tk_ipv6 2001:678:54::/48 -exist
+add tk_ipv6 2001:678:58::/48 -exist
+add tk_ipv6 2001:678:5c::/48 -exist
+add tk_ipv6 2402:7200::/32 -exist

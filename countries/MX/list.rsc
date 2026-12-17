@@ -1,7 +1,7 @@
 # NetAtlas country list: MX
 # Source: https://netatlas.negincloud.com/downloads/mx
 # Data: https://netatlas.negincloud.com/json_lists/mx.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 811 | IPv6 prefixes: 219
 /ip firewall address-list remove [/ip firewall address-list find list=MX]
 /ip firewall address-list

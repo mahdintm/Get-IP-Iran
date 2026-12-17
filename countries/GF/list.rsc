@@ -1,7 +1,7 @@
 # NetAtlas country list: GF
 # Source: https://netatlas.negincloud.com/downloads/gf
 # Data: https://netatlas.negincloud.com/json_lists/gf.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 6 | IPv6 prefixes: 6
 /ip firewall address-list remove [/ip firewall address-list find list=GF]
 /ip firewall address-list

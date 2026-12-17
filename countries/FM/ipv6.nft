@@ -1,0 +1,2 @@
+# NetAtlas FM ipv6 | https://netatlas.negincloud.com/downloads/fm
+define fm_ipv6 = { 2407:4800::/32, 2407:5c40::/32 }

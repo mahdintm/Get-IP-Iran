@@ -1,0 +1,4 @@
+# NetAtlas AX ipv6 | https://netatlas.negincloud.com/downloads/ax
+create ax_ipv6 hash:net family inet6 hashsize 1024 maxelem 262144 -exist
+add ax_ipv6 2a04:e100::/29 -exist
+add ax_ipv6 2a0d:79c0::/32 -exist

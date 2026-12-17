@@ -1,7 +1,7 @@
 # NetAtlas country list: VC
 # Source: https://netatlas.negincloud.com/downloads/vc
 # Data: https://netatlas.negincloud.com/json_lists/vc.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 12 | IPv6 prefixes: 3
 /ip firewall address-list remove [/ip firewall address-list find list=VC]
 /ip firewall address-list

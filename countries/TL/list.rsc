@@ -1,7 +1,7 @@
 # NetAtlas country list: TL
 # Source: https://netatlas.negincloud.com/downloads/tl
 # Data: https://netatlas.negincloud.com/json_lists/tl.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 38 | IPv6 prefixes: 15
 /ip firewall address-list remove [/ip firewall address-list find list=TL]
 /ip firewall address-list

@@ -1,7 +1,7 @@
 # NetAtlas country list: BJ
 # Source: https://netatlas.negincloud.com/downloads/bj
 # Data: https://netatlas.negincloud.com/json_lists/bj.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 39 | IPv6 prefixes: 15
 /ip firewall address-list remove [/ip firewall address-list find list=BJ]
 /ip firewall address-list

@@ -1,0 +1,4 @@
+# NetAtlas KM ipv6 | https://netatlas.negincloud.com/downloads/km
+create km_ipv6 hash:net family inet6 hashsize 1024 maxelem 262144 -exist
+add km_ipv6 2c0f:f2c8::/32 -exist
+add km_ipv6 2c0f:f560::/32 -exist

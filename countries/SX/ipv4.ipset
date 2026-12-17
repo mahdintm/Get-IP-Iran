@@ -1,0 +1,12 @@
+# NetAtlas SX ipv4 | https://netatlas.negincloud.com/downloads/sx
+create sx_ipv4 hash:net family inet hashsize 1024 maxelem 262144 -exist
+add sx_ipv4 131.161.84.0/22 -exist
+add sx_ipv4 168.0.84.0/22 -exist
+add sx_ipv4 168.197.108.0/22 -exist
+add sx_ipv4 170.0.16.0/22 -exist
+add sx_ipv4 190.102.0.0/19 -exist
+add sx_ipv4 190.124.216.0/22 -exist
+add sx_ipv4 190.185.64.0/19 -exist
+add sx_ipv4 200.0.22.0/23 -exist
+add sx_ipv4 200.7.32.0/19 -exist
+add sx_ipv4 201.220.0.0/20 -exist

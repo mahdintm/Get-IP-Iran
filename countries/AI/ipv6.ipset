@@ -1,0 +1,5 @@
+# NetAtlas AI ipv6 | https://netatlas.negincloud.com/downloads/ai
+create ai_ipv6 hash:net family inet6 hashsize 1024 maxelem 262144 -exist
+add ai_ipv6 2602:f871::/40 -exist
+add ai_ipv6 2602:fd72::/36 -exist
+add ai_ipv6 2605:6280::/32 -exist

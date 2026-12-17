@@ -1,0 +1,2 @@
+# NetAtlas IO ipv4 | https://netatlas.negincloud.com/downloads/io
+define io_ipv4 = { 202.44.112.0/22, 203.83.48.0/21 }

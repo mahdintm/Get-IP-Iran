@@ -1,7 +1,7 @@
 # NetAtlas country list: LI
 # Source: https://netatlas.negincloud.com/downloads/li
 # Data: https://netatlas.negincloud.com/json_lists/li.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 61 | IPv6 prefixes: 29
 /ip firewall address-list remove [/ip firewall address-list find list=LI]
 /ip firewall address-list

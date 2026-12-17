@@ -1,0 +1,4 @@
+# NetAtlas NU ipv6 | https://netatlas.negincloud.com/downloads/nu
+create nu_ipv6 hash:net family inet6 hashsize 1024 maxelem 262144 -exist
+add nu_ipv6 2001:df0:8c::/48 -exist
+add nu_ipv6 2402:1220::/32 -exist

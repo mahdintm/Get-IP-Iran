@@ -1,7 +1,7 @@
 # NetAtlas country list: JM
 # Source: https://netatlas.negincloud.com/downloads/jm
 # Data: https://netatlas.negincloud.com/json_lists/jm.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 54 | IPv6 prefixes: 10
 /ip firewall address-list remove [/ip firewall address-list find list=JM]
 /ip firewall address-list

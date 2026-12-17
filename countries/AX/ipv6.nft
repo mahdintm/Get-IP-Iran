@@ -1,0 +1,2 @@
+# NetAtlas AX ipv6 | https://netatlas.negincloud.com/downloads/ax
+define ax_ipv6 = { 2a04:e100::/29, 2a0d:79c0::/32 }

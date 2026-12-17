@@ -1,0 +1,24 @@
+# NetAtlas LC ipv4 | https://netatlas.negincloud.com/downloads/lc
+/ip firewall address-list
+remove [find list="lc_ipv4"]
+add list="lc_ipv4" address=24.92.144.0/20
+add list="lc_ipv4" address=66.212.62.0/23
+add list="lc_ipv4" address=72.14.98.0/23
+add list="lc_ipv4" address=104.218.216.0/22
+add list="lc_ipv4" address=104.255.252.0/22
+add list="lc_ipv4" address=149.112.194.0/23
+add list="lc_ipv4" address=162.0.155.0/24
+add list="lc_ipv4" address=162.212.208.0/23
+add list="lc_ipv4" address=162.245.76.0/22
+add list="lc_ipv4" address=167.150.204.0/22
+add list="lc_ipv4" address=192.58.142.0/23
+add list="lc_ipv4" address=192.147.231.0/24
+add list="lc_ipv4" address=199.38.192.0/21
+add list="lc_ipv4" address=199.192.226.0/23
+add list="lc_ipv4" address=199.223.248.0/22
+add list="lc_ipv4" address=204.145.147.0/24
+add list="lc_ipv4" address=204.152.80.0/23
+add list="lc_ipv4" address=205.166.35.0/24
+add list="lc_ipv4" address=206.126.120.0/21
+add list="lc_ipv4" address=207.191.248.0/21
+add list="lc_ipv4" address=208.94.176.0/21

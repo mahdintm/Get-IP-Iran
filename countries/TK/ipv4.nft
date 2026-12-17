@@ -1,0 +1,2 @@
+# NetAtlas TK ipv4 | https://netatlas.negincloud.com/downloads/tk
+define tk_ipv4 = { 27.96.24.0/21, 194.0.38.0/23, 194.0.40.0/23 }

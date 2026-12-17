@@ -1,7 +1,7 @@
 # NetAtlas country list: NR
 # Source: https://netatlas.negincloud.com/downloads/nr
 # Data: https://netatlas.negincloud.com/json_lists/nr.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 7 | IPv6 prefixes: 2
 /ip firewall address-list remove [/ip firewall address-list find list=NR]
 /ip firewall address-list

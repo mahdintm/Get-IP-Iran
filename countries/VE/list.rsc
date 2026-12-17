@@ -1,7 +1,7 @@
 # NetAtlas country list: VE
 # Source: https://netatlas.negincloud.com/downloads/ve
 # Data: https://netatlas.negincloud.com/json_lists/ve.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 222 | IPv6 prefixes: 246
 /ip firewall address-list remove [/ip firewall address-list find list=VE]
 /ip firewall address-list

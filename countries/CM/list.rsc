@@ -1,7 +1,7 @@
 # NetAtlas country list: CM
 # Source: https://netatlas.negincloud.com/downloads/cm
 # Data: https://netatlas.negincloud.com/json_lists/cm.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 58 | IPv6 prefixes: 22
 /ip firewall address-list remove [/ip firewall address-list find list=CM]
 /ip firewall address-list

@@ -1,7 +1,7 @@
 # NetAtlas country list: PS
 # Source: https://netatlas.negincloud.com/downloads/ps
 # Data: https://netatlas.negincloud.com/json_lists/ps.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 244 | IPv6 prefixes: 46
 /ip firewall address-list remove [/ip firewall address-list find list=PS]
 /ip firewall address-list

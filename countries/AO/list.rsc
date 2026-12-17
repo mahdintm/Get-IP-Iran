@@ -1,7 +1,7 @@
 # NetAtlas country list: AO
 # Source: https://netatlas.negincloud.com/downloads/ao
 # Data: https://netatlas.negincloud.com/json_lists/ao.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 152 | IPv6 prefixes: 43
 /ip firewall address-list remove [/ip firewall address-list find list=AO]
 /ip firewall address-list

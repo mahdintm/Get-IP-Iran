@@ -1,0 +1,2 @@
+# NetAtlas IO ipv6 | https://netatlas.negincloud.com/downloads/io
+define io_ipv6 = { 2401:a440::/32 }

@@ -1,0 +1,2 @@
+# NetAtlas KN ipv6 | https://netatlas.negincloud.com/downloads/kn
+define kn_ipv6 = { 2602:f3fc::/36, 2602:fb78::/40, 2620:18:c000::/48, 2620:6b:2000::/48, 2a0e:ad80::/29 }

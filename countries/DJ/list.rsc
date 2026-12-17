@@ -1,7 +1,7 @@
 # NetAtlas country list: DJ
 # Source: https://netatlas.negincloud.com/downloads/dj
 # Data: https://netatlas.negincloud.com/json_lists/dj.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 8 | IPv6 prefixes: 3
 /ip firewall address-list remove [/ip firewall address-list find list=DJ]
 /ip firewall address-list

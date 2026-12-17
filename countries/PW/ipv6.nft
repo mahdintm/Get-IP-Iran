@@ -1,0 +1,2 @@
+# NetAtlas PW ipv6 | https://netatlas.negincloud.com/downloads/pw
+define pw_ipv6 = { 2001:67c:ec8::/48, 2401:6e0::/32, 2404:7800::/32 }

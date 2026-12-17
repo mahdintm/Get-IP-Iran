@@ -1,0 +1,5 @@
+# NetAtlas WF ipv4 | https://netatlas.negincloud.com/downloads/wf
+create wf_ipv4 hash:net family inet hashsize 1024 maxelem 262144 -exist
+add wf_ipv4 27.125.192.0/22 -exist
+add wf_ipv4 103.235.110.0/23 -exist
+add wf_ipv4 117.20.32.0/21 -exist

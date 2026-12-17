@@ -1,7 +1,7 @@
 # NetAtlas country list: LC
 # Source: https://netatlas.negincloud.com/downloads/lc
 # Data: https://netatlas.negincloud.com/json_lists/lc.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 21 | IPv6 prefixes: 4
 /ip firewall address-list remove [/ip firewall address-list find list=LC]
 /ip firewall address-list

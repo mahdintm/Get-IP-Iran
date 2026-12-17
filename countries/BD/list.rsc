@@ -1,7 +1,7 @@
 # NetAtlas country list: BD
 # Source: https://netatlas.negincloud.com/downloads/bd
 # Data: https://netatlas.negincloud.com/json_lists/bd.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 2188 | IPv6 prefixes: 1688
 /ip firewall address-list remove [/ip firewall address-list find list=BD]
 /ip firewall address-list

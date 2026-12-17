@@ -1,7 +1,7 @@
 # NetAtlas country list: CO
 # Source: https://netatlas.negincloud.com/downloads/co
 # Data: https://netatlas.negincloud.com/json_lists/co.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 525 | IPv6 prefixes: 766
 /ip firewall address-list remove [/ip firewall address-list find list=CO]
 /ip firewall address-list

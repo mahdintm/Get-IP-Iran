@@ -1,7 +1,7 @@
 # NetAtlas country list: KZ
 # Source: https://netatlas.negincloud.com/downloads/kz
 # Data: https://netatlas.negincloud.com/json_lists/kz.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 619 | IPv6 prefixes: 96
 /ip firewall address-list remove [/ip firewall address-list find list=KZ]
 /ip firewall address-list

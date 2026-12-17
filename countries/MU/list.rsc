@@ -1,7 +1,7 @@
 # NetAtlas country list: MU
 # Source: https://netatlas.negincloud.com/downloads/mu
 # Data: https://netatlas.negincloud.com/json_lists/mu.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 118 | IPv6 prefixes: 35
 /ip firewall address-list remove [/ip firewall address-list find list=MU]
 /ip firewall address-list

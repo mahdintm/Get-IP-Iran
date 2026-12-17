@@ -1,7 +1,7 @@
 # NetAtlas country list: MF
 # Source: https://netatlas.negincloud.com/downloads/mf
 # Data: https://netatlas.negincloud.com/json_lists/mf.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 7 | IPv6 prefixes: 4
 /ip firewall address-list remove [/ip firewall address-list find list=MF]
 /ip firewall address-list

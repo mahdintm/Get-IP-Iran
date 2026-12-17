@@ -1,7 +1,7 @@
 # NetAtlas country list: KR
 # Source: https://netatlas.negincloud.com/downloads/kr
 # Data: https://netatlas.negincloud.com/json_lists/kr.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 1001 | IPv6 prefixes: 142
 /ip firewall address-list remove [/ip firewall address-list find list=KR]
 /ip firewall address-list

@@ -1,0 +1,2 @@
+# NetAtlas AQ ipv4 | https://netatlas.negincloud.com/downloads/aq
+define aq_ipv4 = { 23.154.160.0/24, 131.143.220.0/23, 209.127.204.0/24 }

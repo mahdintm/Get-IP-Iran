@@ -1,0 +1,12 @@
+{
+  "country_code": "nu",
+  "source": "https://netatlas.negincloud.com/downloads/nu",
+  "ipv4": [
+    "49.156.48.0/22",
+    "202.59.4.0/22"
+  ],
+  "ipv6": [
+    "2001:df0:8c::/48",
+    "2402:1220::/32"
+  ]
+}

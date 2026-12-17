@@ -1,0 +1,24 @@
+# NetAtlas VU ipv4 | https://netatlas.negincloud.com/downloads/vu
+create vu_ipv4 hash:net family inet hashsize 1024 maxelem 262144 -exist
+add vu_ipv4 103.7.197.0/24 -exist
+add vu_ipv4 103.20.232.0/23 -exist
+add vu_ipv4 103.25.228.0/23 -exist
+add vu_ipv4 103.36.144.0/22 -exist
+add vu_ipv4 103.65.141.0/24 -exist
+add vu_ipv4 103.72.90.0/23 -exist
+add vu_ipv4 103.75.20.0/23 -exist
+add vu_ipv4 103.100.10.0/24 -exist
+add vu_ipv4 103.101.192.0/24 -exist
+add vu_ipv4 103.125.232.0/22 -exist
+add vu_ipv4 103.226.22.0/23 -exist
+add vu_ipv4 113.11.240.0/21 -exist
+add vu_ipv4 160.187.44.0/23 -exist
+add vu_ipv4 163.61.162.64/26 -exist
+add vu_ipv4 163.128.190.0/24 -exist
+add vu_ipv4 180.222.208.0/22 -exist
+add vu_ipv4 192.68.110.0/23 -exist
+add vu_ipv4 194.127.164.0/22 -exist
+add vu_ipv4 202.4.251.0/24 -exist
+add vu_ipv4 202.61.106.0/23 -exist
+add vu_ipv4 202.80.32.0/20 -exist
+add vu_ipv4 203.191.128.0/22 -exist

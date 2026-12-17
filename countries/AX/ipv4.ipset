@@ -1,0 +1,5 @@
+# NetAtlas AX ipv4 | https://netatlas.negincloud.com/downloads/ax
+create ax_ipv4 hash:net family inet hashsize 1024 maxelem 262144 -exist
+add ax_ipv4 91.210.154.0/24 -exist
+add ax_ipv4 185.84.30.0/23 -exist
+add ax_ipv4 217.29.224.0/20 -exist

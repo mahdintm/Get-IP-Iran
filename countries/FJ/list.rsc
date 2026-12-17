@@ -1,7 +1,7 @@
 # NetAtlas country list: FJ
 # Source: https://netatlas.negincloud.com/downloads/fj
 # Data: https://netatlas.negincloud.com/json_lists/fj.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 39 | IPv6 prefixes: 18
 /ip firewall address-list remove [/ip firewall address-list find list=FJ]
 /ip firewall address-list

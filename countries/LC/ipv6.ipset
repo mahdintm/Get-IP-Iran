@@ -1,0 +1,6 @@
+# NetAtlas LC ipv6 | https://netatlas.negincloud.com/downloads/lc
+create lc_ipv6 hash:net family inet6 hashsize 1024 maxelem 262144 -exist
+add lc_ipv6 2001:505:150::/48 -exist
+add lc_ipv6 2600:7c00::/28 -exist
+add lc_ipv6 2606:3c80::/32 -exist
+add lc_ipv6 2606:5dc0::/32 -exist

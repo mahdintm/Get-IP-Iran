@@ -1,7 +1,7 @@
 # NetAtlas country list: GY
 # Source: https://netatlas.negincloud.com/downloads/gy
 # Data: https://netatlas.negincloud.com/json_lists/gy.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 13 | IPv6 prefixes: 8
 /ip firewall address-list remove [/ip firewall address-list find list=GY]
 /ip firewall address-list

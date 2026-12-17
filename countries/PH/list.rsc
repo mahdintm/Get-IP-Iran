@@ -1,7 +1,7 @@
 # NetAtlas country list: PH
 # Source: https://netatlas.negincloud.com/downloads/ph
 # Data: https://netatlas.negincloud.com/json_lists/ph.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 847 | IPv6 prefixes: 386
 /ip firewall address-list remove [/ip firewall address-list find list=PH]
 /ip firewall address-list

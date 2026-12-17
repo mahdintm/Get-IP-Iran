@@ -1,0 +1,2 @@
+# NetAtlas BQ ipv6 | https://netatlas.negincloud.com/downloads/bq
+define bq_ipv6 = { 2800:b00::/32, 2803:1600::/32, 2803:4900::/32, 2803:a000::/32, 2803:f640::/32, 2a10:cdc0::/29 }

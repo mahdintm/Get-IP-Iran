@@ -1,0 +1,4 @@
+# NetAtlas IO ipv4 | https://netatlas.negincloud.com/downloads/io
+create io_ipv4 hash:net family inet hashsize 1024 maxelem 262144 -exist
+add io_ipv4 202.44.112.0/22 -exist
+add io_ipv4 203.83.48.0/21 -exist

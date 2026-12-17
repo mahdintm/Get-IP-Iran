@@ -1,7 +1,7 @@
 # NetAtlas country list: NA
 # Source: https://netatlas.negincloud.com/downloads/na
 # Data: https://netatlas.negincloud.com/json_lists/na.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 38 | IPv6 prefixes: 9
 /ip firewall address-list remove [/ip firewall address-list find list=NA]
 /ip firewall address-list

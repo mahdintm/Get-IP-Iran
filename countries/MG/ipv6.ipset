@@ -1,0 +1,10 @@
+# NetAtlas MG ipv6 | https://netatlas.negincloud.com/downloads/mg
+create mg_ipv6 hash:net family inet6 hashsize 1024 maxelem 262144 -exist
+add mg_ipv6 2001:4398::/32 -exist
+add mg_ipv6 2001:43f8:290::/48 -exist
+add mg_ipv6 2001:43f8:a10::/47 -exist
+add mg_ipv6 2001:43fc:e000::/48 -exist
+add mg_ipv6 2c0f:1740::/32 -exist
+add mg_ipv6 2c0f:f1c8::/32 -exist
+add mg_ipv6 2c0f:f9f0::/32 -exist
+add mg_ipv6 2c0f:fa28::/32 -exist

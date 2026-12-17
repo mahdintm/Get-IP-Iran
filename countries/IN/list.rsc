@@ -1,7 +1,7 @@
 # NetAtlas country list: IN
 # Source: https://netatlas.negincloud.com/downloads/in
 # Data: https://netatlas.negincloud.com/json_lists/in.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 7255 | IPv6 prefixes: 2904
 /ip firewall address-list remove [/ip firewall address-list find list=IN]
 /ip firewall address-list

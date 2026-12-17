@@ -1,0 +1,8 @@
+# NetAtlas BS ipv6 | https://netatlas.negincloud.com/downloads/bs
+create bs_ipv6 hash:net family inet6 hashsize 1024 maxelem 262144 -exist
+add bs_ipv6 2602:80a:5000::/40 -exist
+add bs_ipv6 2602:fc27::/36 -exist
+add bs_ipv6 2607:300::/32 -exist
+add bs_ipv6 2607:fe68::/32 -exist
+add bs_ipv6 2610:180::/32 -exist
+add bs_ipv6 2620:cf:2000::/48 -exist

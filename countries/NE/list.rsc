@@ -1,7 +1,7 @@
 # NetAtlas country list: NE
 # Source: https://netatlas.negincloud.com/downloads/ne
 # Data: https://netatlas.negincloud.com/json_lists/ne.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 15 | IPv6 prefixes: 8
 /ip firewall address-list remove [/ip firewall address-list find list=NE]
 /ip firewall address-list

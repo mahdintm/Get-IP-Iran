@@ -1,0 +1,5 @@
+# NetAtlas TM ipv6 | https://netatlas.negincloud.com/downloads/tm
+create tm_ipv6 hash:net family inet6 hashsize 1024 maxelem 262144 -exist
+add tm_ipv6 2001:7f8:165::/48 -exist
+add tm_ipv6 2a05:2180::/29 -exist
+add tm_ipv6 2a14:340::/29 -exist

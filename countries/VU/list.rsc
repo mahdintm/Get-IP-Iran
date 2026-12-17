@@ -1,7 +1,7 @@
 # NetAtlas country list: VU
 # Source: https://netatlas.negincloud.com/downloads/vu
 # Data: https://netatlas.negincloud.com/json_lists/vu.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 22 | IPv6 prefixes: 12
 /ip firewall address-list remove [/ip firewall address-list find list=VU]
 /ip firewall address-list

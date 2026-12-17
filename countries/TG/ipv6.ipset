@@ -1,0 +1,10 @@
+# NetAtlas TG ipv6 | https://netatlas.negincloud.com/downloads/tg
+create tg_ipv6 hash:net family inet6 hashsize 1024 maxelem 262144 -exist
+add tg_ipv6 2001:43f8:d10::/47 -exist
+add tg_ipv6 2001:43f8:1110::/48 -exist
+add tg_ipv6 2c0f:4080::/32 -exist
+add tg_ipv6 2c0f:4320::/32 -exist
+add tg_ipv6 2c0f:58c0::/32 -exist
+add tg_ipv6 2c0f:7e00::/32 -exist
+add tg_ipv6 2c0f:f0f8::/32 -exist
+add tg_ipv6 2c0f:f578::/32 -exist

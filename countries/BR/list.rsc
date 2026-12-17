@@ -1,7 +1,7 @@
 # NetAtlas country list: BR
 # Source: https://netatlas.negincloud.com/downloads/br
 # Data: https://netatlas.negincloud.com/json_lists/br.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 5246 | IPv6 prefixes: 8965
 /ip firewall address-list remove [/ip firewall address-list find list=BR]
 /ip firewall address-list

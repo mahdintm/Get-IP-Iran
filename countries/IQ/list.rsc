@@ -1,7 +1,7 @@
 # NetAtlas country list: IQ
 # Source: https://netatlas.negincloud.com/downloads/iq
 # Data: https://netatlas.negincloud.com/json_lists/iq.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 288 | IPv6 prefixes: 121
 /ip firewall address-list remove [/ip firewall address-list find list=IQ]
 /ip firewall address-list

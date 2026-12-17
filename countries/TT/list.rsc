@@ -1,7 +1,7 @@
 # NetAtlas country list: TT
 # Source: https://netatlas.negincloud.com/downloads/tt
 # Data: https://netatlas.negincloud.com/json_lists/tt.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 53 | IPv6 prefixes: 16
 /ip firewall address-list remove [/ip firewall address-list find list=TT]
 /ip firewall address-list

@@ -1,0 +1,2 @@
+# NetAtlas NF ipv4 | https://netatlas.negincloud.com/downloads/nf
+define nf_ipv4 = { 103.43.204.0/23, 203.142.221.0/24 }

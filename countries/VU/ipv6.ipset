@@ -1,0 +1,14 @@
+# NetAtlas VU ipv6 | https://netatlas.negincloud.com/downloads/vu
+create vu_ipv6 hash:net family inet6 hashsize 1024 maxelem 262144 -exist
+add vu_ipv6 2001:de9:2000::/48 -exist
+add vu_ipv6 2001:dec::/48 -exist
+add vu_ipv6 2001:df0:410::/48 -exist
+add vu_ipv6 2001:df2:a700::/48 -exist
+add vu_ipv6 2001:df5:6d40::/44 -exist
+add vu_ipv6 2001:dfc::/32 -exist
+add vu_ipv6 2400:3100::/32 -exist
+add vu_ipv6 2400:3400::/32 -exist
+add vu_ipv6 2400:c0c0::/32 -exist
+add vu_ipv6 2401:7a40::/32 -exist
+add vu_ipv6 2403:fbc0::/32 -exist
+add vu_ipv6 2a07:d880::/29 -exist

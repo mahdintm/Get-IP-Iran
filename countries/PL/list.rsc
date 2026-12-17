@@ -1,7 +1,7 @@
 # NetAtlas country list: PL
 # Source: https://netatlas.negincloud.com/downloads/pl
 # Data: https://netatlas.negincloud.com/json_lists/pl.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 3964 | IPv6 prefixes: 985
 /ip firewall address-list remove [/ip firewall address-list find list=PL]
 /ip firewall address-list

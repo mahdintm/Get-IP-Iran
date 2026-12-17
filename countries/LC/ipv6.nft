@@ -1,0 +1,2 @@
+# NetAtlas LC ipv6 | https://netatlas.negincloud.com/downloads/lc
+define lc_ipv6 = { 2001:505:150::/48, 2600:7c00::/28, 2606:3c80::/32, 2606:5dc0::/32 }

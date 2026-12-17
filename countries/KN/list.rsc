@@ -1,7 +1,7 @@
 # NetAtlas country list: KN
 # Source: https://netatlas.negincloud.com/downloads/kn
 # Data: https://netatlas.negincloud.com/json_lists/kn.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 23 | IPv6 prefixes: 5
 /ip firewall address-list remove [/ip firewall address-list find list=KN]
 /ip firewall address-list

@@ -1,0 +1,2 @@
+# NetAtlas AS ipv6 | https://netatlas.negincloud.com/downloads/as
+define as_ipv6 = { 2403:1e00::/32, 2403:2140::/32 }

@@ -1,0 +1,10 @@
+# NetAtlas GA ipv6 | https://netatlas.negincloud.com/downloads/ga
+create ga_ipv6 hash:net family inet6 hashsize 1024 maxelem 262144 -exist
+add ga_ipv6 2001:43f8:1160::/47 -exist
+add ga_ipv6 2c0f:3800::/32 -exist
+add ga_ipv6 2c0f:5c80::/32 -exist
+add ga_ipv6 2c0f:f038::/32 -exist
+add ga_ipv6 2c0f:f3e0::/32 -exist
+add ga_ipv6 2c0f:f640::/32 -exist
+add ga_ipv6 2c0f:f948::/32 -exist
+add ga_ipv6 2c0f:f9b0::/32 -exist

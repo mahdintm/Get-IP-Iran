@@ -1,0 +1,11 @@
+{
+  "country_code": "tv",
+  "source": "https://netatlas.negincloud.com/downloads/tv",
+  "ipv4": [
+    "202.2.96.0/19"
+  ],
+  "ipv6": [
+    "2400:3500::/32",
+    "2401:c720::/32"
+  ]
+}

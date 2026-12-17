@@ -1,7 +1,7 @@
 # NetAtlas country list: SN
 # Source: https://netatlas.negincloud.com/downloads/sn
 # Data: https://netatlas.negincloud.com/json_lists/sn.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 35 | IPv6 prefixes: 12
 /ip firewall address-list remove [/ip firewall address-list find list=SN]
 /ip firewall address-list

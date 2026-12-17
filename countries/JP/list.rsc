@@ -1,7 +1,7 @@
 # NetAtlas country list: JP
 # Source: https://netatlas.negincloud.com/downloads/jp
 # Data: https://netatlas.negincloud.com/json_lists/jp.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 3208 | IPv6 prefixes: 669
 /ip firewall address-list remove [/ip firewall address-list find list=JP]
 /ip firewall address-list

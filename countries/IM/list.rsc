@@ -1,7 +1,7 @@
 # NetAtlas country list: IM
 # Source: https://netatlas.negincloud.com/downloads/im
 # Data: https://netatlas.negincloud.com/json_lists/im.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 75 | IPv6 prefixes: 17
 /ip firewall address-list remove [/ip firewall address-list find list=IM]
 /ip firewall address-list

@@ -1,7 +1,7 @@
 # NetAtlas country list: WF
 # Source: https://netatlas.negincloud.com/downloads/wf
 # Data: https://netatlas.negincloud.com/json_lists/wf.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 3 | IPv6 prefixes: 1
 /ip firewall address-list remove [/ip firewall address-list find list=WF]
 /ip firewall address-list

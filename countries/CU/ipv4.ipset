@@ -1,0 +1,19 @@
+# NetAtlas CU ipv4 | https://netatlas.negincloud.com/downloads/cu
+create cu_ipv4 hash:net family inet hashsize 1024 maxelem 262144 -exist
+add cu_ipv4 152.206.0.0/15 -exist
+add cu_ipv4 169.158.0.0/16 -exist
+add cu_ipv4 181.225.224.0/19 -exist
+add cu_ipv4 190.6.64.0/19 -exist
+add cu_ipv4 190.15.144.0/20 -exist
+add cu_ipv4 190.92.112.0/20 -exist
+add cu_ipv4 190.107.0.0/20 -exist
+add cu_ipv4 196.1.112.0/24 -exist
+add cu_ipv4 196.1.135.0/24 -exist
+add cu_ipv4 196.3.152.0/24 -exist
+add cu_ipv4 200.0.16.0/24 -exist
+add cu_ipv4 200.0.24.0/22 -exist
+add cu_ipv4 200.5.12.0/22 -exist
+add cu_ipv4 200.13.144.0/21 -exist
+add cu_ipv4 200.14.48.0/21 -exist
+add cu_ipv4 200.55.128.0/18 -exist
+add cu_ipv4 201.220.192.0/19 -exist

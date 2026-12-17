@@ -1,7 +1,7 @@
 # NetAtlas country list: ML
 # Source: https://netatlas.negincloud.com/downloads/ml
 # Data: https://netatlas.negincloud.com/json_lists/ml.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 28 | IPv6 prefixes: 9
 /ip firewall address-list remove [/ip firewall address-list find list=ML]
 /ip firewall address-list

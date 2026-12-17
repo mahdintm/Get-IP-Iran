@@ -1,7 +1,7 @@
 # NetAtlas country list: DE
 # Source: https://netatlas.negincloud.com/downloads/de
 # Data: https://netatlas.negincloud.com/json_lists/de.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 8754 | IPv6 prefixes: 3121
 /ip firewall address-list remove [/ip firewall address-list find list=DE]
 /ip firewall address-list

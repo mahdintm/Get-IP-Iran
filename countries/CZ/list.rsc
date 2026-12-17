@@ -1,7 +1,7 @@
 # NetAtlas country list: CZ
 # Source: https://netatlas.negincloud.com/downloads/cz
 # Data: https://netatlas.negincloud.com/json_lists/cz.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 1585 | IPv6 prefixes: 676
 /ip firewall address-list remove [/ip firewall address-list find list=CZ]
 /ip firewall address-list

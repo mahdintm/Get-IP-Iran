@@ -1,0 +1,23 @@
+# NetAtlas ZW ipv6 | https://netatlas.negincloud.com/downloads/zw
+/ipv6 firewall address-list
+remove [find list="zw_ipv6"]
+add list="zw_ipv6" address=2001:42b0::/32
+add list="zw_ipv6" address=2001:43f0::/32
+add list="zw_ipv6" address=2001:43f8:310::/48
+add list="zw_ipv6" address=2001:43f8:9e0::/48
+add list="zw_ipv6" address=2001:43f8:1020::/48
+add list="zw_ipv6" address=2001:43f8:10b0::/48
+add list="zw_ipv6" address=2001:43fe:8800::/48
+add list="zw_ipv6" address=2001:43fe:d000::/48
+add list="zw_ipv6" address=2c0f:1c0::/32
+add list="zw_ipv6" address=2c0f:45a0::/32
+add list="zw_ipv6" address=2c0f:4a40::/32
+add list="zw_ipv6" address=2c0f:7740::/32
+add list="zw_ipv6" address=2c0f:ec78::/32
+add list="zw_ipv6" address=2c0f:f0b8::/32
+add list="zw_ipv6" address=2c0f:f1b0::/32
+add list="zw_ipv6" address=2c0f:f4a0::/32
+add list="zw_ipv6" address=2c0f:f758::/32
+add list="zw_ipv6" address=2c0f:f7a0::/32
+add list="zw_ipv6" address=2c0f:fa98::/32
+add list="zw_ipv6" address=2c0f:fd48::/32

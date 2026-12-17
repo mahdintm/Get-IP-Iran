@@ -1,7 +1,7 @@
 # NetAtlas country list: KE
 # Source: https://netatlas.negincloud.com/downloads/ke
 # Data: https://netatlas.negincloud.com/json_lists/ke.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 385 | IPv6 prefixes: 187
 /ip firewall address-list remove [/ip firewall address-list find list=KE]
 /ip firewall address-list

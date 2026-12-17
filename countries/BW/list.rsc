@@ -1,7 +1,7 @@
 # NetAtlas country list: BW
 # Source: https://netatlas.negincloud.com/downloads/bw
 # Data: https://netatlas.negincloud.com/json_lists/bw.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 57 | IPv6 prefixes: 23
 /ip firewall address-list remove [/ip firewall address-list find list=BW]
 /ip firewall address-list

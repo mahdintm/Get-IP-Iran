@@ -1,0 +1,5 @@
+# NetAtlas GQ ipv6 | https://netatlas.negincloud.com/downloads/gq
+create gq_ipv6 hash:net family inet6 hashsize 1024 maxelem 262144 -exist
+add gq_ipv6 2c0f:f180::/32 -exist
+add gq_ipv6 2c0f:f840::/32 -exist
+add gq_ipv6 2c0f:f8c0::/32 -exist

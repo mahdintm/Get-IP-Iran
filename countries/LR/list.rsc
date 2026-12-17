@@ -1,7 +1,7 @@
 # NetAtlas country list: LR
 # Source: https://netatlas.negincloud.com/downloads/lr
 # Data: https://netatlas.negincloud.com/json_lists/lr.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 20 | IPv6 prefixes: 7
 /ip firewall address-list remove [/ip firewall address-list find list=LR]
 /ip firewall address-list

@@ -1,7 +1,7 @@
 # NetAtlas country list: UA
 # Source: https://netatlas.negincloud.com/downloads/ua
 # Data: https://netatlas.negincloud.com/json_lists/ua.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 2668 | IPv6 prefixes: 625
 /ip firewall address-list remove [/ip firewall address-list find list=UA]
 /ip firewall address-list

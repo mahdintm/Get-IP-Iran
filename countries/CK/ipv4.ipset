@@ -1,0 +1,4 @@
+# NetAtlas CK ipv4 | https://netatlas.negincloud.com/downloads/ck
+create ck_ipv4 hash:net family inet hashsize 1024 maxelem 262144 -exist
+add ck_ipv4 116.199.200.0/23 -exist
+add ck_ipv4 202.65.32.0/19 -exist

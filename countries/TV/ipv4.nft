@@ -1,0 +1,2 @@
+# NetAtlas TV ipv4 | https://netatlas.negincloud.com/downloads/tv
+define tv_ipv4 = { 202.2.96.0/19 }

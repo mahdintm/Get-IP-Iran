@@ -1,0 +1,12 @@
+# NetAtlas CG ipv6 | https://netatlas.negincloud.com/downloads/cg
+create cg_ipv6 hash:net family inet6 hashsize 1024 maxelem 262144 -exist
+add cg_ipv6 2001:43f8:6a0::/46 -exist
+add cg_ipv6 2001:43fc:f000::/48 -exist
+add cg_ipv6 2c0f:1180::/32 -exist
+add cg_ipv6 2c0f:7600::/32 -exist
+add cg_ipv6 2c0f:ead8::/32 -exist
+add cg_ipv6 2c0f:ef58::/32 -exist
+add cg_ipv6 2c0f:f048::/32 -exist
+add cg_ipv6 2c0f:f220::/32 -exist
+add cg_ipv6 2c0f:f568::/32 -exist
+add cg_ipv6 2c0f:f920::/32 -exist

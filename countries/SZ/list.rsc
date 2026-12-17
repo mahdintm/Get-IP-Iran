@@ -1,7 +1,7 @@
 # NetAtlas country list: SZ
 # Source: https://netatlas.negincloud.com/downloads/sz
 # Data: https://netatlas.negincloud.com/json_lists/sz.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 27 | IPv6 prefixes: 9
 /ip firewall address-list remove [/ip firewall address-list find list=SZ]
 /ip firewall address-list

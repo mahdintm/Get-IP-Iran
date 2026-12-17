@@ -1,0 +1,4 @@
+# NetAtlas CK ipv6 | https://netatlas.negincloud.com/downloads/ck
+create ck_ipv6 hash:net family inet6 hashsize 1024 maxelem 262144 -exist
+add ck_ipv6 2401:4d20::/32 -exist
+add ck_ipv6 2407:5800::/32 -exist

@@ -1,0 +1,8 @@
+# NetAtlas VI ipv6 | https://netatlas.negincloud.com/downloads/vi
+create vi_ipv6 hash:net family inet6 hashsize 1024 maxelem 262144 -exist
+add vi_ipv6 2604:ea40::/32 -exist
+add vi_ipv6 2605:de80::/32 -exist
+add vi_ipv6 2606:5a00::/32 -exist
+add vi_ipv6 2606:fd40::/32 -exist
+add vi_ipv6 2607:8580::/32 -exist
+add vi_ipv6 2607:f838::/32 -exist

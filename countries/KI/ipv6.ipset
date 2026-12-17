@@ -1,0 +1,6 @@
+# NetAtlas KI ipv6 | https://netatlas.negincloud.com/downloads/ki
+create ki_ipv6 hash:net family inet6 hashsize 1024 maxelem 262144 -exist
+add ki_ipv6 2001:df7:b8c0::/48 -exist
+add ki_ipv6 2401:dfc0::/32 -exist
+add ki_ipv6 2402:1de0::/32 -exist
+add ki_ipv6 2406:cd00::/32 -exist

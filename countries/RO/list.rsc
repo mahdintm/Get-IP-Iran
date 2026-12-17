@@ -1,7 +1,7 @@
 # NetAtlas country list: RO
 # Source: https://netatlas.negincloud.com/downloads/ro
 # Data: https://netatlas.negincloud.com/json_lists/ro.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 2467 | IPv6 prefixes: 273
 /ip firewall address-list remove [/ip firewall address-list find list=RO]
 /ip firewall address-list

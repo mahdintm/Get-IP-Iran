@@ -1,7 +1,7 @@
 # NetAtlas country list: MZ
 # Source: https://netatlas.negincloud.com/downloads/mz
 # Data: https://netatlas.negincloud.com/json_lists/mz.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 60 | IPv6 prefixes: 18
 /ip firewall address-list remove [/ip firewall address-list find list=MZ]
 /ip firewall address-list

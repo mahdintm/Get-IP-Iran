@@ -1,7 +1,7 @@
 # NetAtlas country list: GG
 # Source: https://netatlas.negincloud.com/downloads/gg
 # Data: https://netatlas.negincloud.com/json_lists/gg.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 60 | IPv6 prefixes: 9
 /ip firewall address-list remove [/ip firewall address-list find list=GG]
 /ip firewall address-list

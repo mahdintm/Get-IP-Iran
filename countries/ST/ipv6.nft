@@ -1,0 +1,2 @@
+# NetAtlas ST ipv6 | https://netatlas.negincloud.com/downloads/st
+define st_ipv6 = { 2c0f:fa88::/32 }

@@ -1,0 +1,9 @@
+# NetAtlas TC ipv4 | https://netatlas.negincloud.com/downloads/tc
+create tc_ipv4 hash:net family inet hashsize 1024 maxelem 262144 -exist
+add tc_ipv4 65.255.48.0/20 -exist
+add tc_ipv4 142.54.204.0/22 -exist
+add tc_ipv4 192.203.37.0/24 -exist
+add tc_ipv4 199.103.28.0/22 -exist
+add tc_ipv4 199.182.192.0/22 -exist
+add tc_ipv4 204.13.104.0/22 -exist
+add tc_ipv4 204.110.56.0/21 -exist

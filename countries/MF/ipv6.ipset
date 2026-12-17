@@ -1,0 +1,6 @@
+# NetAtlas MF ipv6 | https://netatlas.negincloud.com/downloads/mf
+create mf_ipv6 hash:net family inet6 hashsize 1024 maxelem 262144 -exist
+add mf_ipv6 2602:fb4a::/40 -exist
+add mf_ipv6 2602:fb4b::/40 -exist
+add mf_ipv6 2602:ff07::/36 -exist
+add mf_ipv6 2604:25e0::/32 -exist

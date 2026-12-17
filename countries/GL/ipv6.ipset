@@ -1,0 +1,5 @@
+# NetAtlas GL ipv6 | https://netatlas.negincloud.com/downloads/gl
+create gl_ipv6 hash:net family inet6 hashsize 1024 maxelem 262144 -exist
+add gl_ipv6 2a00:1fa8::/32 -exist
+add gl_ipv6 2a03:fdc0::/32 -exist
+add gl_ipv6 2a0e:3b80::/29 -exist

@@ -1,0 +1,8 @@
+# NetAtlas ET ipv6 | https://netatlas.negincloud.com/downloads/et
+create et_ipv6 hash:net family inet6 hashsize 1024 maxelem 262144 -exist
+add et_ipv6 2001:43f8:1710::/47 -exist
+add et_ipv6 2c0e:c000::/24 -exist
+add et_ipv6 2c0f:36c0::/32 -exist
+add et_ipv6 2c0f:3c40::/32 -exist
+add et_ipv6 2c0f:6f00::/32 -exist
+add et_ipv6 2c0f:f348::/32 -exist

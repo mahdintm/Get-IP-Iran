@@ -1,0 +1,5 @@
+# NetAtlas BL ipv4 | https://netatlas.negincloud.com/downloads/bl
+create bl_ipv4 hash:net family inet hashsize 1024 maxelem 262144 -exist
+add bl_ipv4 23.135.232.0/24 -exist
+add bl_ipv4 149.112.20.0/24 -exist
+add bl_ipv4 206.83.45.0/24 -exist

@@ -1,7 +1,7 @@
 # NetAtlas country list: VN
 # Source: https://netatlas.negincloud.com/downloads/vn
 # Data: https://netatlas.negincloud.com/json_lists/vn.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 1275 | IPv6 prefixes: 961
 /ip firewall address-list remove [/ip firewall address-list find list=VN]
 /ip firewall address-list

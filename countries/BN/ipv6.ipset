@@ -1,0 +1,12 @@
+# NetAtlas BN ipv6 | https://netatlas.negincloud.com/downloads/bn
+create bn_ipv6 hash:net family inet6 hashsize 1024 maxelem 262144 -exist
+add bn_ipv6 2001:df1:ba00::/48 -exist
+add bn_ipv6 2001:df1:f800::/48 -exist
+add bn_ipv6 2001:df2:8000::/48 -exist
+add bn_ipv6 2001:df5:4800::/48 -exist
+add bn_ipv6 2001:df6:1a80::/48 -exist
+add bn_ipv6 2400:9400::/32 -exist
+add bn_ipv6 2402:7d60::/32 -exist
+add bn_ipv6 2404:8980::/32 -exist
+add bn_ipv6 2405:1700::/32 -exist
+add bn_ipv6 2406:7800::/31 -exist

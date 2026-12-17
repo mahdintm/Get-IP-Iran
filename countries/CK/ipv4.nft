@@ -1,0 +1,2 @@
+# NetAtlas CK ipv4 | https://netatlas.negincloud.com/downloads/ck
+define ck_ipv4 = { 116.199.200.0/23, 202.65.32.0/19 }

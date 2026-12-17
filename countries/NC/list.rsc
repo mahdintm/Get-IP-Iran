@@ -1,7 +1,7 @@
 # NetAtlas country list: NC
 # Source: https://netatlas.negincloud.com/downloads/nc
 # Data: https://netatlas.negincloud.com/json_lists/nc.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 42 | IPv6 prefixes: 13
 /ip firewall address-list remove [/ip firewall address-list find list=NC]
 /ip firewall address-list

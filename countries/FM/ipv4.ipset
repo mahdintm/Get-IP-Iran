@@ -1,0 +1,7 @@
+# NetAtlas FM ipv4 | https://netatlas.negincloud.com/downloads/fm
+create fm_ipv4 hash:net family inet hashsize 1024 maxelem 262144 -exist
+add fm_ipv4 43.248.156.0/22 -exist
+add fm_ipv4 103.39.252.0/22 -exist
+add fm_ipv4 103.166.208.0/23 -exist
+add fm_ipv4 119.252.112.0/20 -exist
+add fm_ipv4 124.109.8.0/21 -exist

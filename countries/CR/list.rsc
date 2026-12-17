@@ -1,7 +1,7 @@
 # NetAtlas country list: CR
 # Source: https://netatlas.negincloud.com/downloads/cr
 # Data: https://netatlas.negincloud.com/json_lists/cr.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 173 | IPv6 prefixes: 106
 /ip firewall address-list remove [/ip firewall address-list find list=CR]
 /ip firewall address-list

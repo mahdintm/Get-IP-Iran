@@ -1,0 +1,2 @@
+# NetAtlas TM ipv6 | https://netatlas.negincloud.com/downloads/tm
+define tm_ipv6 = { 2001:7f8:165::/48, 2a05:2180::/29, 2a14:340::/29 }

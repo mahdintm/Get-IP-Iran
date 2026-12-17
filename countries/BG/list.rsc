@@ -1,7 +1,7 @@
 # NetAtlas country list: BG
 # Source: https://netatlas.negincloud.com/downloads/bg
 # Data: https://netatlas.negincloud.com/json_lists/bg.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 1350 | IPv6 prefixes: 265
 /ip firewall address-list remove [/ip firewall address-list find list=BG]
 /ip firewall address-list

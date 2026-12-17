@@ -1,0 +1,2 @@
+# NetAtlas ER ipv4 | https://netatlas.negincloud.com/downloads/er
+define er_ipv4 = { 196.200.96.0/20 }

@@ -1,0 +1,2 @@
+# NetAtlas AW ipv6 | https://netatlas.negincloud.com/downloads/aw
+define aw_ipv6 = { 2800:ad0::/32, 2801:19:5800::/48, 2803:b640::/32 }

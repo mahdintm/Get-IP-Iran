@@ -1,0 +1,2 @@
+# NetAtlas KM ipv6 | https://netatlas.negincloud.com/downloads/km
+define km_ipv6 = { 2c0f:f2c8::/32, 2c0f:f560::/32 }

@@ -1,7 +1,7 @@
 # NetAtlas country list: KG
 # Source: https://netatlas.negincloud.com/downloads/kg
 # Data: https://netatlas.negincloud.com/json_lists/kg.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 118 | IPv6 prefixes: 32
 /ip firewall address-list remove [/ip firewall address-list find list=KG]
 /ip firewall address-list

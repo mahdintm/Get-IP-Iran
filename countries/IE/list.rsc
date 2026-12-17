@@ -1,7 +1,7 @@
 # NetAtlas country list: IE
 # Source: https://netatlas.negincloud.com/downloads/ie
 # Data: https://netatlas.negincloud.com/json_lists/ie.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 721 | IPv6 prefixes: 214
 /ip firewall address-list remove [/ip firewall address-list find list=IE]
 /ip firewall address-list

@@ -1,7 +1,7 @@
 # NetAtlas country list: AE
 # Source: https://netatlas.negincloud.com/downloads/ae
 # Data: https://netatlas.negincloud.com/json_lists/ae.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 1234 | IPv6 prefixes: 599
 /ip firewall address-list remove [/ip firewall address-list find list=AE]
 /ip firewall address-list

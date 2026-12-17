@@ -1,7 +1,7 @@
 # NetAtlas country list: ZW
 # Source: https://netatlas.negincloud.com/downloads/zw
 # Data: https://netatlas.negincloud.com/json_lists/zw.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 42 | IPv6 prefixes: 20
 /ip firewall address-list remove [/ip firewall address-list find list=ZW]
 /ip firewall address-list

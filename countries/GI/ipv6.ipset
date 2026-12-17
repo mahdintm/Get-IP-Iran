@@ -1,0 +1,15 @@
+# NetAtlas GI ipv6 | https://netatlas.negincloud.com/downloads/gi
+create gi_ipv6 hash:net family inet6 hashsize 1024 maxelem 262144 -exist
+add gi_ipv6 2001:67c:1728::/48 -exist
+add gi_ipv6 2a01:8c40::/32 -exist
+add gi_ipv6 2a02:638::/32 -exist
+add gi_ipv6 2a03:50c0::/32 -exist
+add gi_ipv6 2a03:c040::/32 -exist
+add gi_ipv6 2a03:dc40::/32 -exist
+add gi_ipv6 2a05:8c00::/29 -exist
+add gi_ipv6 2a05:b180::/29 -exist
+add gi_ipv6 2a05:dc80::/29 -exist
+add gi_ipv6 2a07:3a40::/32 -exist
+add gi_ipv6 2a09:82c0::/29 -exist
+add gi_ipv6 2a0a:8680::/29 -exist
+add gi_ipv6 2a10:cec0::/32 -exist

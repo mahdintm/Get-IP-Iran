@@ -1,0 +1,25 @@
+# NetAtlas CM ipv6 | https://netatlas.negincloud.com/downloads/cm
+/ipv6 firewall address-list
+remove [find list="cm_ipv6"]
+add list="cm_ipv6" address=2001:4268::/32
+add list="cm_ipv6" address=2001:43f8:d70::/47
+add list="cm_ipv6" address=2001:43f8:1470::/48
+add list="cm_ipv6" address=2001:43fc:a000::/48
+add list="cm_ipv6" address=2001:43fd:c000::/48
+add list="cm_ipv6" address=2001:43fe:6800::/48
+add list="cm_ipv6" address=2001:43fe:c000::/48
+add list="cm_ipv6" address=2001:43ff:8000::/44
+add list="cm_ipv6" address=2001:43ff:b000::/48
+add list="cm_ipv6" address=2c0f:a20::/32
+add list="cm_ipv6" address=2c0f:3640::/32
+add list="cm_ipv6" address=2c0f:3d40::/32
+add list="cm_ipv6" address=2c0f:4e00::/32
+add list="cm_ipv6" address=2c0f:5900::/32
+add list="cm_ipv6" address=2c0f:7c40::/32
+add list="cm_ipv6" address=2c0f:f070::/32
+add list="cm_ipv6" address=2c0f:f3d8::/32
+add list="cm_ipv6" address=2c0f:f4d8::/32
+add list="cm_ipv6" address=2c0f:f660::/32
+add list="cm_ipv6" address=2c0f:f6c8::/32
+add list="cm_ipv6" address=2c0f:f7d0::/32
+add list="cm_ipv6" address=2c0f:fae0::/32

@@ -1,7 +1,7 @@
 # NetAtlas country list: NF
 # Source: https://netatlas.negincloud.com/downloads/nf
 # Data: https://netatlas.negincloud.com/json_lists/nf.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 2 | IPv6 prefixes: 1
 /ip firewall address-list remove [/ip firewall address-list find list=NF]
 /ip firewall address-list

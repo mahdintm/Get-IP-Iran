@@ -1,7 +1,7 @@
 # NetAtlas country list: GI
 # Source: https://netatlas.negincloud.com/downloads/gi
 # Data: https://netatlas.negincloud.com/json_lists/gi.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 74 | IPv6 prefixes: 13
 /ip firewall address-list remove [/ip firewall address-list find list=GI]
 /ip firewall address-list

@@ -1,0 +1,16 @@
+# NetAtlas ZM ipv6 | https://netatlas.negincloud.com/downloads/zm
+create zm_ipv6 hash:net family inet6 hashsize 1024 maxelem 262144 -exist
+add zm_ipv6 2001:43f8:140::/48 -exist
+add zm_ipv6 2001:43f8:aa0::/48 -exist
+add zm_ipv6 2001:43f8:da0::/48 -exist
+add zm_ipv6 2001:43f8:1680::/47 -exist
+add zm_ipv6 2c0f:16c0::/32 -exist
+add zm_ipv6 2c0f:1ba0::/32 -exist
+add zm_ipv6 2c0f:e9c0::/32 -exist
+add zm_ipv6 2c0f:f670::/32 -exist
+add zm_ipv6 2c0f:f938::/32 -exist
+add zm_ipv6 2c0f:fcc8::/32 -exist
+add zm_ipv6 2c0f:fd40::/32 -exist
+add zm_ipv6 2c0f:fd90::/32 -exist
+add zm_ipv6 2c0f:fd98::/32 -exist
+add zm_ipv6 2c0f:feb8::/32 -exist

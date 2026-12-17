@@ -1,0 +1,5 @@
+# NetAtlas AW ipv6 | https://netatlas.negincloud.com/downloads/aw
+create aw_ipv6 hash:net family inet6 hashsize 1024 maxelem 262144 -exist
+add aw_ipv6 2800:ad0::/32 -exist
+add aw_ipv6 2801:19:5800::/48 -exist
+add aw_ipv6 2803:b640::/32 -exist

@@ -1,7 +1,7 @@
 # NetAtlas country list: CN
 # Source: https://netatlas.negincloud.com/downloads/cn
 # Data: https://netatlas.negincloud.com/json_lists/cn.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 5516 | IPv6 prefixes: 2038
 /ip firewall address-list remove [/ip firewall address-list find list=CN]
 /ip firewall address-list

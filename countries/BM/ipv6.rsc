@@ -1,0 +1,14 @@
+# NetAtlas BM ipv6 | https://netatlas.negincloud.com/downloads/bm
+/ipv6 firewall address-list
+remove [find list="bm_ipv6"]
+add list="bm_ipv6" address=2001:508::/32
+add list="bm_ipv6" address=2001:4910::/32
+add list="bm_ipv6" address=2604:140::/32
+add list="bm_ipv6" address=2605:e80::/32
+add list="bm_ipv6" address=2605:5b80::/32
+add list="bm_ipv6" address=2606:480::/32
+add list="bm_ipv6" address=2606:b80::/32
+add list="bm_ipv6" address=2606:1ec0::/32
+add list="bm_ipv6" address=2606:9e00::/32
+add list="bm_ipv6" address=2607:18c0::/32
+add list="bm_ipv6" address=2a0a:1a40::/32

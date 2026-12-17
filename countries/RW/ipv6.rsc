@@ -1,0 +1,24 @@
+# NetAtlas RW ipv6 | https://netatlas.negincloud.com/downloads/rw
+/ipv6 firewall address-list
+remove [find list="rw_ipv6"]
+add list="rw_ipv6" address=2001:43f8:150::/47
+add list="rw_ipv6" address=2001:43f8:d80::/48
+add list="rw_ipv6" address=2001:43f8:11e0::/48
+add list="rw_ipv6" address=2001:43fc:7000::/48
+add list="rw_ipv6" address=2001:43fc:9000::/48
+add list="rw_ipv6" address=2001:43fd:8000::/48
+add list="rw_ipv6" address=2001:43fe:800::/48
+add list="rw_ipv6" address=2001:43ff:8800::/48
+add list="rw_ipv6" address=2001:43ff:a800::/48
+add list="rw_ipv6" address=2001:43ff:c000::/48
+add list="rw_ipv6" address=2c0e:7c00::/24
+add list="rw_ipv6" address=2c0f:580::/32
+add list="rw_ipv6" address=2c0f:9a0::/32
+add list="rw_ipv6" address=2c0f:3880::/32
+add list="rw_ipv6" address=2c0f:56c0::/32
+add list="rw_ipv6" address=2c0f:6100::/32
+add list="rw_ipv6" address=2c0f:6700::/32
+add list="rw_ipv6" address=2c0f:eb68::/32
+add list="rw_ipv6" address=2c0f:f628::/32
+add list="rw_ipv6" address=2c0f:f860::/32
+add list="rw_ipv6" address=2c0f:fe60::/32

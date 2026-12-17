@@ -1,0 +1,8 @@
+# NetAtlas CU ipv6 | https://netatlas.negincloud.com/downloads/cu
+create cu_ipv6 hash:net family inet6 hashsize 1024 maxelem 262144 -exist
+add cu_ipv6 2001:1340::/32 -exist
+add cu_ipv6 2001:1358::/32 -exist
+add cu_ipv6 2001:13c8::/32 -exist
+add cu_ipv6 2800:230::/32 -exist
+add cu_ipv6 2800:360::/32 -exist
+add cu_ipv6 2800:910::/32 -exist

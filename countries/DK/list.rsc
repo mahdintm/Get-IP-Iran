@@ -1,7 +1,7 @@
 # NetAtlas country list: DK
 # Source: https://netatlas.negincloud.com/downloads/dk
 # Data: https://netatlas.negincloud.com/json_lists/dk.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 1296 | IPv6 prefixes: 412
 /ip firewall address-list remove [/ip firewall address-list find list=DK]
 /ip firewall address-list

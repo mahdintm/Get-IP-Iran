@@ -1,0 +1,7 @@
+# NetAtlas GP ipv6 | https://netatlas.negincloud.com/downloads/gp
+create gp_ipv6 hash:net family inet6 hashsize 1024 maxelem 262144 -exist
+add gp_ipv6 2602:faf8::/40 -exist
+add gp_ipv6 2604:1800::/32 -exist
+add gp_ipv6 2605:adc0::/32 -exist
+add gp_ipv6 2606:3180::/32 -exist
+add gp_ipv6 2a02:1390::/29 -exist

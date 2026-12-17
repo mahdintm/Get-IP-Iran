@@ -1,0 +1,2 @@
+# NetAtlas CK ipv6 | https://netatlas.negincloud.com/downloads/ck
+define ck_ipv6 = { 2401:4d20::/32, 2407:5800::/32 }

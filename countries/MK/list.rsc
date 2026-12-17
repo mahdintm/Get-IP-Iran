@@ -1,7 +1,7 @@
 # NetAtlas country list: MK
 # Source: https://netatlas.negincloud.com/downloads/mk
 # Data: https://netatlas.negincloud.com/json_lists/mk.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 109 | IPv6 prefixes: 42
 /ip firewall address-list remove [/ip firewall address-list find list=MK]
 /ip firewall address-list

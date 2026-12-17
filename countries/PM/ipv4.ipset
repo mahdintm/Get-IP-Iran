@@ -1,0 +1,4 @@
+# NetAtlas PM ipv4 | https://netatlas.negincloud.com/downloads/pm
+create pm_ipv4 hash:net family inet hashsize 1024 maxelem 262144 -exist
+add pm_ipv4 70.36.0.0/20 -exist
+add pm_ipv4 142.202.130.0/23 -exist

@@ -1,0 +1,8 @@
+# NetAtlas CV ipv6 | https://netatlas.negincloud.com/downloads/cv
+create cv_ipv6 hash:net family inet6 hashsize 1024 maxelem 262144 -exist
+add cv_ipv6 2001:43f8:16c0::/47 -exist
+add cv_ipv6 2001:43fc:1000::/48 -exist
+add cv_ipv6 2001:43fd:5000::/48 -exist
+add cv_ipv6 2c0f:f420::/32 -exist
+add cv_ipv6 2c0f:f438::/32 -exist
+add cv_ipv6 2c0f:f498::/32 -exist

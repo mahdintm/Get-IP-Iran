@@ -1,7 +1,7 @@
 # NetAtlas country list: JO
 # Source: https://netatlas.negincloud.com/downloads/jo
 # Data: https://netatlas.negincloud.com/json_lists/jo.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 128 | IPv6 prefixes: 40
 /ip firewall address-list remove [/ip firewall address-list find list=JO]
 /ip firewall address-list

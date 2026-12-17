@@ -1,7 +1,7 @@
 # NetAtlas country list: BL
 # Source: https://netatlas.negincloud.com/downloads/bl
 # Data: https://netatlas.negincloud.com/json_lists/bl.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 3 | IPv6 prefixes: 3
 /ip firewall address-list remove [/ip firewall address-list find list=BL]
 /ip firewall address-list

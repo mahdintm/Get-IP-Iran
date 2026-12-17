@@ -1,7 +1,7 @@
 # NetAtlas country list: AT
 # Source: https://netatlas.negincloud.com/downloads/at
 # Data: https://netatlas.negincloud.com/json_lists/at.json
-# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
 # IPv4 prefixes: 1919 | IPv6 prefixes: 602
 /ip firewall address-list remove [/ip firewall address-list find list=AT]
 /ip firewall address-list

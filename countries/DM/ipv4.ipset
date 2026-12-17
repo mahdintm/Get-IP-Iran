@@ -1,0 +1,15 @@
+# NetAtlas DM ipv4 | https://netatlas.negincloud.com/downloads/dm
+create dm_ipv4 hash:net family inet hashsize 1024 maxelem 262144 -exist
+add dm_ipv4 23.186.240.0/24 -exist
+add dm_ipv4 45.9.148.0/22 -exist
+add dm_ipv4 66.118.36.0/22 -exist
+add dm_ipv4 69.12.108.0/22 -exist
+add dm_ipv4 104.153.248.0/22 -exist
+add dm_ipv4 104.245.204.0/22 -exist
+add dm_ipv4 162.213.168.0/22 -exist
+add dm_ipv4 162.253.100.0/22 -exist
+add dm_ipv4 193.169.160.0/23 -exist
+add dm_ipv4 198.101.28.0/22 -exist
+add dm_ipv4 199.127.196.0/22 -exist
+add dm_ipv4 206.53.141.0/24 -exist
+add dm_ipv4 216.162.201.0/24 -exist

@@ -1,28 +1,48 @@
-name: "GET IP Iran"
+name: NetAtlas country IP lists
 
 on:
   push:
-    branches: [ "main" ]
+    branches: [main]
+    paths: ['sync.py', 'get.sh', 'tests/**', '.github/workflows/get.yml']
+  pull_request:
+    branches: [main]
+    paths: ['sync.py', 'get.sh', 'tests/**', '.github/workflows/get.yml']
   schedule:
     - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: netatlas-sync-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
-  runscript:
-    name: GetIP
+  test:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout Code
-        uses: actions/checkout@v2
-
-      - name: Run Bash Script and Commit Changes
+      - uses: actions/checkout@v4
+      - run: bash -n get.sh && python3 -m unittest discover -s tests -v
+  sync:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch and validate all country lists
+        run: bash get.sh --all
+      - name: Commit only changed lists
         run: |
-          bash get.sh > list.rsc
-          git config --global user.email "nematimahdi88@gmail.com"
-          git config --global user.name "Mahdi Nemati"
-          git add -A
-          git diff-index --quiet HEAD || git commit -m "Automatic update"
-
-      - name: Push changes
-        run: |
-          git remote set-url origin https://${{ secrets.GITHUB_TOKEN }}@github.com/mahdintm/Get-IP-Iran.git
-          git push
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add list.rsc countries/
+          if git diff --cached --quiet; then
+            echo 'No country data changes.'
+          else
+            git commit -m 'Update country IP lists from NetAtlas'
+            git push origin HEAD:main
+          fi

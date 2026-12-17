@@ -1,0 +1,103 @@
+# NetAtlas country list: LK
+# Source: https://netatlas.negincloud.com/downloads/lk
+# Data: https://netatlas.negincloud.com/json_lists/lk.json
+# Managed by Get-IP-Iran | NeginCloud / NetAtlas
+# IPv4 prefixes: 69 | IPv6 prefixes: 25
+/ip firewall address-list remove [/ip firewall address-list find list=LK]
+/ip firewall address-list
+:do { add address=43.224.124.0/22 list=LK} on-error={}
+:do { add address=43.228.108.0/22 list=LK} on-error={}
+:do { add address=43.250.240.0/22 list=LK} on-error={}
+:do { add address=43.252.12.0/22 list=LK} on-error={}
+:do { add address=45.121.88.0/22 list=LK} on-error={}
+:do { add address=61.245.160.0/20 list=LK} on-error={}
+:do { add address=101.2.176.0/20 list=LK} on-error={}
+:do { add address=103.1.176.0/22 list=LK} on-error={}
+:do { add address=103.2.148.0/22 list=LK} on-error={}
+:do { add address=103.2.152.0/22 list=LK} on-error={}
+:do { add address=103.11.32.0/22 list=LK} on-error={}
+:do { add address=103.21.164.0/22 list=LK} on-error={}
+:do { add address=103.77.64.0/22 list=LK} on-error={}
+:do { add address=103.84.160.0/22 list=LK} on-error={}
+:do { add address=103.87.12.0/22 list=LK} on-error={}
+:do { add address=103.87.124.0/22 list=LK} on-error={}
+:do { add address=103.96.226.0/23 list=LK} on-error={}
+:do { add address=103.99.100.0/24 list=LK} on-error={}
+:do { add address=103.138.180.0/24 list=LK} on-error={}
+:do { add address=103.140.194.0/23 list=LK} on-error={}
+:do { add address=103.142.50.0/24 list=LK} on-error={}
+:do { add address=103.144.60.0/24 list=LK} on-error={}
+:do { add address=103.210.128.0/23 list=LK} on-error={}
+:do { add address=103.227.244.0/22 list=LK} on-error={}
+:do { add address=103.230.177.0/24 list=LK} on-error={}
+:do { add address=103.241.27.0/24 list=LK} on-error={}
+:do { add address=103.247.48.0/22 list=LK} on-error={}
+:do { add address=111.223.128.0/18 list=LK} on-error={}
+:do { add address=112.134.0.0/15 list=LK} on-error={}
+:do { add address=113.59.192.0/19 list=LK} on-error={}
+:do { add address=116.12.64.0/18 list=LK} on-error={}
+:do { add address=116.204.212.0/22 list=LK} on-error={}
+:do { add address=116.206.20.0/22 list=LK} on-error={}
+:do { add address=116.206.180.0/22 list=LK} on-error={}
+:do { add address=116.206.244.0/22 list=LK} on-error={}
+:do { add address=119.235.0.0/21 list=LK} on-error={}
+:do { add address=119.235.8.0/23 list=LK} on-error={}
+:do { add address=119.235.10.0/24 list=LK} on-error={}
+:do { add address=119.235.12.0/24 list=LK} on-error={}
+:do { add address=119.235.14.0/23 list=LK} on-error={}
+:do { add address=122.255.0.0/18 list=LK} on-error={}
+:do { add address=123.231.0.0/17 list=LK} on-error={}
+:do { add address=124.6.240.0/20 list=LK} on-error={}
+:do { add address=124.43.0.0/16 list=LK} on-error={}
+:do { add address=125.214.160.0/19 list=LK} on-error={}
+:do { add address=157.10.164.0/24 list=LK} on-error={}
+:do { add address=160.30.6.0/24 list=LK} on-error={}
+:do { add address=175.157.0.0/16 list=LK} on-error={}
+:do { add address=182.161.0.0/19 list=LK} on-error={}
+:do { add address=192.248.0.0/17 list=LK} on-error={}
+:do { add address=194.140.200.0/21 list=LK} on-error={}
+:do { add address=202.69.192.0/20 list=LK} on-error={}
+:do { add address=202.124.160.0/19 list=LK} on-error={}
+:do { add address=202.129.232.0/22 list=LK} on-error={}
+:do { add address=203.34.116.0/24 list=LK} on-error={}
+:do { add address=203.81.96.0/20 list=LK} on-error={}
+:do { add address=203.94.64.0/18 list=LK} on-error={}
+:do { add address=203.96.160.0/22 list=LK} on-error={}
+:do { add address=203.115.0.0/18 list=LK} on-error={}
+:do { add address=203.143.0.0/18 list=LK} on-error={}
+:do { add address=203.153.220.0/22 list=LK} on-error={}
+:do { add address=203.189.64.0/20 list=LK} on-error={}
+:do { add address=203.189.184.0/21 list=LK} on-error={}
+:do { add address=212.104.224.0/20 list=LK} on-error={}
+:do { add address=218.100.57.0/24 list=LK} on-error={}
+:do { add address=218.100.61.0/24 list=LK} on-error={}
+:do { add address=220.247.192.0/18 list=LK} on-error={}
+:do { add address=222.165.128.0/18 list=LK} on-error={}
+:do { add address=223.224.0.0/19 list=LK} on-error={}
+/ipv6 firewall address-list remove [/ipv6 firewall address-list find list=LK]
+/ipv6 firewall address-list
+:do { add address=2001:678:638::/48 list=LK} on-error={}
+:do { add address=2001:de9::/48 list=LK} on-error={}
+:do { add address=2001:df0:17::/48 list=LK} on-error={}
+:do { add address=2001:df0:4b80::/48 list=LK} on-error={}
+:do { add address=2001:df1:1600::/48 list=LK} on-error={}
+:do { add address=2001:df1:b380::/48 list=LK} on-error={}
+:do { add address=2001:df2:4ec0::/48 list=LK} on-error={}
+:do { add address=2001:df2:5900::/48 list=LK} on-error={}
+:do { add address=2001:df4:1b00::/48 list=LK} on-error={}
+:do { add address=2400:a240::/32 list=LK} on-error={}
+:do { add address=2400:d040::/32 list=LK} on-error={}
+:do { add address=2400:e2e0::/32 list=LK} on-error={}
+:do { add address=2400:ff00::/32 list=LK} on-error={}
+:do { add address=2401:460::/32 list=LK} on-error={}
+:do { add address=2401:dd00::/32 list=LK} on-error={}
+:do { add address=2402:4000::/32 list=LK} on-error={}
+:do { add address=2402:cb00::/31 list=LK} on-error={}
+:do { add address=2402:d000::/32 list=LK} on-error={}
+:do { add address=2404:8a00::/32 list=LK} on-error={}
+:do { add address=2404:f000::/32 list=LK} on-error={}
+:do { add address=2405:4400::/32 list=LK} on-error={}
+:do { add address=2405:5400::/32 list=LK} on-error={}
+:do { add address=2405:6b00::/32 list=LK} on-error={}
+:do { add address=2406:c00::/32 list=LK} on-error={}
+:do { add address=2407:c00::/32 list=LK} on-error={}

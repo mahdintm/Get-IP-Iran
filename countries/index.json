@@ -1,0 +1,1678 @@
+{
+  "countries": {
+    "AD": {
+      "address_list": "AD",
+      "ipv4": 28,
+      "ipv6": 2,
+      "routeros": "countries/AD/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/ad"
+    },
+    "AE": {
+      "address_list": "AE",
+      "ipv4": 1234,
+      "ipv6": 599,
+      "routeros": "countries/AE/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/ae"
+    },
+    "AF": {
+      "address_list": "AF",
+      "ipv4": 127,
+      "ipv6": 33,
+      "routeros": "countries/AF/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/af"
+    },
+    "AG": {
+      "address_list": "AG",
+      "ipv4": 47,
+      "ipv6": 9,
+      "routeros": "countries/AG/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/ag"
+    },
+    "AI": {
+      "address_list": "AI",
+      "ipv4": 9,
+      "ipv6": 3,
+      "routeros": "countries/AI/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/ai"
+    },
+    "AL": {
+      "address_list": "AL",
+      "ipv4": 237,
+      "ipv6": 102,
+      "routeros": "countries/AL/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/al"
+    },
+    "AM": {
+      "address_list": "AM",
+      "ipv4": 205,
+      "ipv6": 56,
+      "routeros": "countries/AM/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/am"
+    },
+    "AO": {
+      "address_list": "AO",
+      "ipv4": 152,
+      "ipv6": 43,
+      "routeros": "countries/AO/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/ao"
+    },
+    "AQ": {
+      "address_list": "AQ",
+      "ipv4": 3,
+      "ipv6": 1,
+      "routeros": "countries/AQ/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/aq"
+    },
+    "AR": {
+      "address_list": "AR",
+      "ipv4": 1605,
+      "ipv6": 1163,
+      "routeros": "countries/AR/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/ar"
+    },
+    "AS": {
+      "address_list": "AS",
+      "ipv4": 2,
+      "ipv6": 2,
+      "routeros": "countries/AS/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/as"
+    },
+    "AT": {
+      "address_list": "AT",
+      "ipv4": 1919,
+      "ipv6": 602,
+      "routeros": "countries/AT/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/at"
+    },
+    "AU": {
+      "address_list": "AU",
+      "ipv4": 5678,
+      "ipv6": 1669,
+      "routeros": "countries/AU/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/au"
+    },
+    "AW": {
+      "address_list": "AW",
+      "ipv4": 12,
+      "ipv6": 3,
+      "routeros": "countries/AW/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/aw"
+    },
+    "AX": {
+      "address_list": "AX",
+      "ipv4": 3,
+      "ipv6": 2,
+      "routeros": "countries/AX/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/ax"
+    },
+    "AZ": {
+      "address_list": "AZ",
+      "ipv4": 187,
+      "ipv6": 75,
+      "routeros": "countries/AZ/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/az"
+    },
+    "BA": {
+      "address_list": "BA",
+      "ipv4": 160,
+      "ipv6": 39,
+      "routeros": "countries/BA/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/ba"
+    },
+    "BB": {
+      "address_list": "BB",
+      "ipv4": 30,
+      "ipv6": 4,
+      "routeros": "countries/BB/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/bb"
+    },
+    "BD": {
+      "address_list": "BD",
+      "ipv4": 2188,
+      "ipv6": 1688,
+      "routeros": "countries/BD/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/bd"
+    },
+    "BE": {
+      "address_list": "BE",
+      "ipv4": 931,
+      "ipv6": 329,
+      "routeros": "countries/BE/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/be"
+    },
+    "BF": {
+      "address_list": "BF",
+      "ipv4": 51,
+      "ipv6": 28,
+      "routeros": "countries/BF/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/bf"
+    },
+    "BG": {
+      "address_list": "BG",
+      "ipv4": 1350,
+      "ipv6": 265,
+      "routeros": "countries/BG/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/bg"
+    },
+    "BH": {
+      "address_list": "BH",
+      "ipv4": 56,
+      "ipv6": 15,
+      "routeros": "countries/BH/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/bh"
+    },
+    "BI": {
+      "address_list": "BI",
+      "ipv4": 13,
+      "ipv6": 6,
+      "routeros": "countries/BI/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/bi"
+    },
+    "BJ": {
+      "address_list": "BJ",
+      "ipv4": 39,
+      "ipv6": 15,
+      "routeros": "countries/BJ/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/bj"
+    },
+    "BL": {
+      "address_list": "BL",
+      "ipv4": 3,
+      "ipv6": 3,
+      "routeros": "countries/BL/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/bl"
+    },
+    "BM": {
+      "address_list": "BM",
+      "ipv4": 47,
+      "ipv6": 11,
+      "routeros": "countries/BM/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/bm"
+    },
+    "BN": {
+      "address_list": "BN",
+      "ipv4": 36,
+      "ipv6": 10,
+      "routeros": "countries/BN/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/bn"
+    },
+    "BO": {
+      "address_list": "BO",
+      "ipv4": 102,
+      "ipv6": 59,
+      "routeros": "countries/BO/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/bo"
+    },
+    "BQ": {
+      "address_list": "BQ",
+      "ipv4": 13,
+      "ipv6": 6,
+      "routeros": "countries/BQ/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/bq"
+    },
+    "BR": {
+      "address_list": "BR",
+      "ipv4": 5246,
+      "ipv6": 8965,
+      "routeros": "countries/BR/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/br"
+    },
+    "BS": {
+      "address_list": "BS",
+      "ipv4": 27,
+      "ipv6": 6,
+      "routeros": "countries/BS/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/bs"
+    },
+    "BT": {
+      "address_list": "BT",
+      "ipv4": 49,
+      "ipv6": 27,
+      "routeros": "countries/BT/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/bt"
+    },
+    "BW": {
+      "address_list": "BW",
+      "ipv4": 57,
+      "ipv6": 23,
+      "routeros": "countries/BW/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/bw"
+    },
+    "BY": {
+      "address_list": "BY",
+      "ipv4": 107,
+      "ipv6": 32,
+      "routeros": "countries/BY/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/by"
+    },
+    "BZ": {
+      "address_list": "BZ",
+      "ipv4": 61,
+      "ipv6": 27,
+      "routeros": "countries/BZ/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/bz"
+    },
+    "CA": {
+      "address_list": "CA",
+      "ipv4": 6447,
+      "ipv6": 1154,
+      "routeros": "countries/CA/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/ca"
+    },
+    "CD": {
+      "address_list": "CD",
+      "ipv4": 81,
+      "ipv6": 23,
+      "routeros": "countries/CD/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/cd"
+    },
+    "CF": {
+      "address_list": "CF",
+      "ipv4": 6,
+      "ipv6": 0,
+      "routeros": "countries/CF/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/cf"
+    },
+    "CG": {
+      "address_list": "CG",
+      "ipv4": 22,
+      "ipv6": 10,
+      "routeros": "countries/CG/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/cg"
+    },
+    "CH": {
+      "address_list": "CH",
+      "ipv4": 2698,
+      "ipv6": 877,
+      "routeros": "countries/CH/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/ch"
+    },
+    "CI": {
+      "address_list": "CI",
+      "ipv4": 237,
+      "ipv6": 20,
+      "routeros": "countries/CI/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/ci"
+    },
+    "CK": {
+      "address_list": "CK",
+      "ipv4": 2,
+      "ipv6": 2,
+      "routeros": "countries/CK/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/ck"
+    },
+    "CL": {
+      "address_list": "CL",
+      "ipv4": 636,
+      "ipv6": 339,
+      "routeros": "countries/CL/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/cl"
+    },
+    "CM": {
+      "address_list": "CM",
+      "ipv4": 58,
+      "ipv6": 22,
+      "routeros": "countries/CM/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/cm"
+    },
+    "CN": {
+      "address_list": "CN",
+      "ipv4": 5516,
+      "ipv6": 2038,
+      "routeros": "countries/CN/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/cn"
+    },
+    "CO": {
+      "address_list": "CO",
+      "ipv4": 525,
+      "ipv6": 766,
+      "routeros": "countries/CO/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/co"
+    },
+    "CR": {
+      "address_list": "CR",
+      "ipv4": 173,
+      "ipv6": 106,
+      "routeros": "countries/CR/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/cr"
+    },
+    "CU": {
+      "address_list": "CU",
+      "ipv4": 17,
+      "ipv6": 6,
+      "routeros": "countries/CU/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/cu"
+    },
+    "CV": {
+      "address_list": "CV",
+      "ipv4": 23,
+      "ipv6": 6,
+      "routeros": "countries/CV/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/cv"
+    },
+    "CW": {
+      "address_list": "CW",
+      "ipv4": 44,
+      "ipv6": 21,
+      "routeros": "countries/CW/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/cw"
+    },
+    "CY": {
+      "address_list": "CY",
+      "ipv4": 516,
+      "ipv6": 387,
+      "routeros": "countries/CY/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/cy"
+    },
+    "CZ": {
+      "address_list": "CZ",
+      "ipv4": 1585,
+      "ipv6": 676,
+      "routeros": "countries/CZ/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/cz"
+    },
+    "DE": {
+      "address_list": "DE",
+      "ipv4": 8754,
+      "ipv6": 3121,
+      "routeros": "countries/DE/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/de"
+    },
+    "DJ": {
+      "address_list": "DJ",
+      "ipv4": 8,
+      "ipv6": 3,
+      "routeros": "countries/DJ/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/dj"
+    },
+    "DK": {
+      "address_list": "DK",
+      "ipv4": 1296,
+      "ipv6": 412,
+      "routeros": "countries/DK/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/dk"
+    },
+    "DM": {
+      "address_list": "DM",
+      "ipv4": 13,
+      "ipv6": 6,
+      "routeros": "countries/DM/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/dm"
+    },
+    "DO": {
+      "address_list": "DO",
+      "ipv4": 148,
+      "ipv6": 224,
+      "routeros": "countries/DO/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/do"
+    },
+    "DZ": {
+      "address_list": "DZ",
+      "ipv4": 36,
+      "ipv6": 9,
+      "routeros": "countries/DZ/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/dz"
+    },
+    "EC": {
+      "address_list": "EC",
+      "ipv4": 317,
+      "ipv6": 285,
+      "routeros": "countries/EC/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/ec"
+    },
+    "EE": {
+      "address_list": "EE",
+      "ipv4": 473,
+      "ipv6": 169,
+      "routeros": "countries/EE/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/ee"
+    },
+    "EG": {
+      "address_list": "EG",
+      "ipv4": 180,
+      "ipv6": 21,
+      "routeros": "countries/EG/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/eg"
+    },
+    "ER": {
+      "address_list": "ER",
+      "ipv4": 1,
+      "ipv6": 0,
+      "routeros": "countries/ER/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/er"
+    },
+    "ES": {
+      "address_list": "ES",
+      "ipv4": 3444,
+      "ipv6": 885,
+      "routeros": "countries/ES/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/es"
+    },
+    "ET": {
+      "address_list": "ET",
+      "ipv4": 18,
+      "ipv6": 6,
+      "routeros": "countries/ET/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/et"
+    },
+    "EU": {
+      "address_list": "EU",
+      "ipv4": 8,
+      "ipv6": 0,
+      "routeros": "countries/EU/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/eu"
+    },
+    "FI": {
+      "address_list": "FI",
+      "ipv4": 990,
+      "ipv6": 311,
+      "routeros": "countries/FI/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/fi"
+    },
+    "FJ": {
+      "address_list": "FJ",
+      "ipv4": 39,
+      "ipv6": 18,
+      "routeros": "countries/FJ/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/fj"
+    },
+    "FK": {
+      "address_list": "FK",
+      "ipv4": 7,
+      "ipv6": 0,
+      "routeros": "countries/FK/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/fk"
+    },
+    "FM": {
+      "address_list": "FM",
+      "ipv4": 5,
+      "ipv6": 2,
+      "routeros": "countries/FM/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/fm"
+    },
+    "FO": {
+      "address_list": "FO",
+      "ipv4": 14,
+      "ipv6": 4,
+      "routeros": "countries/FO/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/fo"
+    },
+    "FR": {
+      "address_list": "FR",
+      "ipv4": 4196,
+      "ipv6": 1402,
+      "routeros": "countries/FR/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/fr"
+    },
+    "GA": {
+      "address_list": "GA",
+      "ipv4": 25,
+      "ipv6": 8,
+      "routeros": "countries/GA/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/ga"
+    },
+    "GB": {
+      "address_list": "GB",
+      "ipv4": 8287,
+      "ipv6": 2022,
+      "routeros": "countries/GB/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/gb"
+    },
+    "GD": {
+      "address_list": "GD",
+      "ipv4": 15,
+      "ipv6": 10,
+      "routeros": "countries/GD/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/gd"
+    },
+    "GE": {
+      "address_list": "GE",
+      "ipv4": 315,
+      "ipv6": 81,
+      "routeros": "countries/GE/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/ge"
+    },
+    "GF": {
+      "address_list": "GF",
+      "ipv4": 6,
+      "ipv6": 6,
+      "routeros": "countries/GF/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/gf"
+    },
+    "GG": {
+      "address_list": "GG",
+      "ipv4": 60,
+      "ipv6": 9,
+      "routeros": "countries/GG/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/gg"
+    },
+    "GH": {
+      "address_list": "GH",
+      "ipv4": 153,
+      "ipv6": 56,
+      "routeros": "countries/GH/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/gh"
+    },
+    "GI": {
+      "address_list": "GI",
+      "ipv4": 74,
+      "ipv6": 13,
+      "routeros": "countries/GI/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/gi"
+    },
+    "GL": {
+      "address_list": "GL",
+      "ipv4": 25,
+      "ipv6": 3,
+      "routeros": "countries/GL/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/gl"
+    },
+    "GM": {
+      "address_list": "GM",
+      "ipv4": 24,
+      "ipv6": 10,
+      "routeros": "countries/GM/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/gm"
+    },
+    "GN": {
+      "address_list": "GN",
+      "ipv4": 24,
+      "ipv6": 12,
+      "routeros": "countries/GN/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/gn"
+    },
+    "GP": {
+      "address_list": "GP",
+      "ipv4": 16,
+      "ipv6": 5,
+      "routeros": "countries/GP/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/gp"
+    },
+    "GQ": {
+      "address_list": "GQ",
+      "ipv4": 11,
+      "ipv6": 3,
+      "routeros": "countries/GQ/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/gq"
+    },
+    "GR": {
+      "address_list": "GR",
+      "ipv4": 446,
+      "ipv6": 107,
+      "routeros": "countries/GR/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/gr"
+    },
+    "GT": {
+      "address_list": "GT",
+      "ipv4": 141,
+      "ipv6": 83,
+      "routeros": "countries/GT/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/gt"
+    },
+    "GU": {
+      "address_list": "GU",
+      "ipv4": 27,
+      "ipv6": 11,
+      "routeros": "countries/GU/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/gu"
+    },
+    "GW": {
+      "address_list": "GW",
+      "ipv4": 6,
+      "ipv6": 3,
+      "routeros": "countries/GW/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/gw"
+    },
+    "GY": {
+      "address_list": "GY",
+      "ipv4": 13,
+      "ipv6": 8,
+      "routeros": "countries/GY/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/gy"
+    },
+    "HK": {
+      "address_list": "HK",
+      "ipv4": 3079,
+      "ipv6": 929,
+      "routeros": "countries/HK/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/hk"
+    },
+    "HN": {
+      "address_list": "HN",
+      "ipv4": 188,
+      "ipv6": 116,
+      "routeros": "countries/HN/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/hn"
+    },
+    "HR": {
+      "address_list": "HR",
+      "ipv4": 271,
+      "ipv6": 76,
+      "routeros": "countries/HR/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/hr"
+    },
+    "HT": {
+      "address_list": "HT",
+      "ipv4": 21,
+      "ipv6": 10,
+      "routeros": "countries/HT/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/ht"
+    },
+    "HU": {
+      "address_list": "HU",
+      "ipv4": 656,
+      "ipv6": 173,
+      "routeros": "countries/HU/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/hu"
+    },
+    "ID": {
+      "address_list": "ID",
+      "ipv4": 4888,
+      "ipv6": 2888,
+      "routeros": "countries/ID/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/id"
+    },
+    "IE": {
+      "address_list": "IE",
+      "ipv4": 721,
+      "ipv6": 214,
+      "routeros": "countries/IE/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/ie"
+    },
+    "IL": {
+      "address_list": "IL",
+      "ipv4": 782,
+      "ipv6": 161,
+      "routeros": "countries/IL/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/il"
+    },
+    "IM": {
+      "address_list": "IM",
+      "ipv4": 75,
+      "ipv6": 17,
+      "routeros": "countries/IM/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/im"
+    },
+    "IN": {
+      "address_list": "IN",
+      "ipv4": 7255,
+      "ipv6": 2904,
+      "routeros": "countries/IN/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/in"
+    },
+    "IO": {
+      "address_list": "IO",
+      "ipv4": 2,
+      "ipv6": 1,
+      "routeros": "countries/IO/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/io"
+    },
+    "IQ": {
+      "address_list": "IQ",
+      "ipv4": 288,
+      "ipv6": 121,
+      "routeros": "countries/IQ/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/iq"
+    },
+    "IR": {
+      "address_list": "Iran",
+      "ipv4": 1752,
+      "ipv6": 578,
+      "routeros": "countries/IR/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/ir"
+    },
+    "IS": {
+      "address_list": "IS",
+      "ipv4": 171,
+      "ipv6": 72,
+      "routeros": "countries/IS/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/is"
+    },
+    "IT": {
+      "address_list": "IT",
+      "ipv4": 3396,
+      "ipv6": 1061,
+      "routeros": "countries/IT/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/it"
+    },
+    "JE": {
+      "address_list": "JE",
+      "ipv4": 47,
+      "ipv6": 11,
+      "routeros": "countries/JE/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/je"
+    },
+    "JM": {
+      "address_list": "JM",
+      "ipv4": 54,
+      "ipv6": 10,
+      "routeros": "countries/JM/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/jm"
+    },
+    "JO": {
+      "address_list": "JO",
+      "ipv4": 128,
+      "ipv6": 40,
+      "routeros": "countries/JO/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/jo"
+    },
+    "JP": {
+      "address_list": "JP",
+      "ipv4": 3208,
+      "ipv6": 669,
+      "routeros": "countries/JP/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/jp"
+    },
+    "KE": {
+      "address_list": "KE",
+      "ipv4": 385,
+      "ipv6": 187,
+      "routeros": "countries/KE/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/ke"
+    },
+    "KG": {
+      "address_list": "KG",
+      "ipv4": 118,
+      "ipv6": 32,
+      "routeros": "countries/KG/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/kg"
+    },
+    "KH": {
+      "address_list": "KH",
+      "ipv4": 270,
+      "ipv6": 91,
+      "routeros": "countries/KH/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/kh"
+    },
+    "KI": {
+      "address_list": "KI",
+      "ipv4": 6,
+      "ipv6": 4,
+      "routeros": "countries/KI/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/ki"
+    },
+    "KM": {
+      "address_list": "KM",
+      "ipv4": 6,
+      "ipv6": 2,
+      "routeros": "countries/KM/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/km"
+    },
+    "KN": {
+      "address_list": "KN",
+      "ipv4": 23,
+      "ipv6": 5,
+      "routeros": "countries/KN/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/kn"
+    },
+    "KP": {
+      "address_list": "KP",
+      "ipv4": 1,
+      "ipv6": 0,
+      "routeros": "countries/KP/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/kp"
+    },
+    "KR": {
+      "address_list": "KR",
+      "ipv4": 1001,
+      "ipv6": 142,
+      "routeros": "countries/KR/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/kr"
+    },
+    "KW": {
+      "address_list": "KW",
+      "ipv4": 133,
+      "ipv6": 36,
+      "routeros": "countries/KW/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/kw"
+    },
+    "KY": {
+      "address_list": "KY",
+      "ipv4": 37,
+      "ipv6": 5,
+      "routeros": "countries/KY/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/ky"
+    },
+    "KZ": {
+      "address_list": "KZ",
+      "ipv4": 619,
+      "ipv6": 96,
+      "routeros": "countries/KZ/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/kz"
+    },
+    "LA": {
+      "address_list": "LA",
+      "ipv4": 62,
+      "ipv6": 28,
+      "routeros": "countries/LA/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/la"
+    },
+    "LB": {
+      "address_list": "LB",
+      "ipv4": 230,
+      "ipv6": 110,
+      "routeros": "countries/LB/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/lb"
+    },
+    "LC": {
+      "address_list": "LC",
+      "ipv4": 21,
+      "ipv6": 4,
+      "routeros": "countries/LC/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/lc"
+    },
+    "LI": {
+      "address_list": "LI",
+      "ipv4": 61,
+      "ipv6": 29,
+      "routeros": "countries/LI/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/li"
+    },
+    "LK": {
+      "address_list": "LK",
+      "ipv4": 69,
+      "ipv6": 25,
+      "routeros": "countries/LK/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/lk"
+    },
+    "LR": {
+      "address_list": "LR",
+      "ipv4": 20,
+      "ipv6": 7,
+      "routeros": "countries/LR/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/lr"
+    },
+    "LS": {
+      "address_list": "LS",
+      "ipv4": 20,
+      "ipv6": 8,
+      "routeros": "countries/LS/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/ls"
+    },
+    "LT": {
+      "address_list": "LT",
+      "ipv4": 974,
+      "ipv6": 357,
+      "routeros": "countries/LT/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/lt"
+    },
+    "LU": {
+      "address_list": "LU",
+      "ipv4": 540,
+      "ipv6": 108,
+      "routeros": "countries/LU/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/lu"
+    },
+    "LV": {
+      "address_list": "LV",
+      "ipv4": 435,
+      "ipv6": 92,
+      "routeros": "countries/LV/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/lv"
+    },
+    "LY": {
+      "address_list": "LY",
+      "ipv4": 74,
+      "ipv6": 18,
+      "routeros": "countries/LY/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/ly"
+    },
+    "MA": {
+      "address_list": "MA",
+      "ipv4": 78,
+      "ipv6": 28,
+      "routeros": "countries/MA/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/ma"
+    },
+    "MC": {
+      "address_list": "MC",
+      "ipv4": 28,
+      "ipv6": 6,
+      "routeros": "countries/MC/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/mc"
+    },
+    "MD": {
+      "address_list": "MD",
+      "ipv4": 346,
+      "ipv6": 197,
+      "routeros": "countries/MD/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/md"
+    },
+    "ME": {
+      "address_list": "ME",
+      "ipv4": 41,
+      "ipv6": 19,
+      "routeros": "countries/ME/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/me"
+    },
+    "MF": {
+      "address_list": "MF",
+      "ipv4": 7,
+      "ipv6": 4,
+      "routeros": "countries/MF/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/mf"
+    },
+    "MG": {
+      "address_list": "MG",
+      "ipv4": 27,
+      "ipv6": 8,
+      "routeros": "countries/MG/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/mg"
+    },
+    "MH": {
+      "address_list": "MH",
+      "ipv4": 8,
+      "ipv6": 4,
+      "routeros": "countries/MH/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/mh"
+    },
+    "MK": {
+      "address_list": "MK",
+      "ipv4": 109,
+      "ipv6": 42,
+      "routeros": "countries/MK/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/mk"
+    },
+    "ML": {
+      "address_list": "ML",
+      "ipv4": 28,
+      "ipv6": 9,
+      "routeros": "countries/ML/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/ml"
+    },
+    "MM": {
+      "address_list": "MM",
+      "ipv4": 237,
+      "ipv6": 133,
+      "routeros": "countries/MM/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/mm"
+    },
+    "MN": {
+      "address_list": "MN",
+      "ipv4": 135,
+      "ipv6": 55,
+      "routeros": "countries/MN/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/mn"
+    },
+    "MO": {
+      "address_list": "MO",
+      "ipv4": 31,
+      "ipv6": 11,
+      "routeros": "countries/MO/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/mo"
+    },
+    "MP": {
+      "address_list": "MP",
+      "ipv4": 7,
+      "ipv6": 1,
+      "routeros": "countries/MP/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/mp"
+    },
+    "MQ": {
+      "address_list": "MQ",
+      "ipv4": 21,
+      "ipv6": 6,
+      "routeros": "countries/MQ/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/mq"
+    },
+    "MR": {
+      "address_list": "MR",
+      "ipv4": 19,
+      "ipv6": 6,
+      "routeros": "countries/MR/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/mr"
+    },
+    "MS": {
+      "address_list": "MS",
+      "ipv4": 2,
+      "ipv6": 0,
+      "routeros": "countries/MS/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/ms"
+    },
+    "MT": {
+      "address_list": "MT",
+      "ipv4": 121,
+      "ipv6": 26,
+      "routeros": "countries/MT/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/mt"
+    },
+    "MU": {
+      "address_list": "MU",
+      "ipv4": 118,
+      "ipv6": 35,
+      "routeros": "countries/MU/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/mu"
+    },
+    "MV": {
+      "address_list": "MV",
+      "ipv4": 44,
+      "ipv6": 14,
+      "routeros": "countries/MV/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/mv"
+    },
+    "MW": {
+      "address_list": "MW",
+      "ipv4": 51,
+      "ipv6": 32,
+      "routeros": "countries/MW/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/mw"
+    },
+    "MX": {
+      "address_list": "MX",
+      "ipv4": 811,
+      "ipv6": 219,
+      "routeros": "countries/MX/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/mx"
+    },
+    "MY": {
+      "address_list": "MY",
+      "ipv4": 793,
+      "ipv6": 339,
+      "routeros": "countries/MY/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/my"
+    },
+    "MZ": {
+      "address_list": "MZ",
+      "ipv4": 60,
+      "ipv6": 18,
+      "routeros": "countries/MZ/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/mz"
+    },
+    "NA": {
+      "address_list": "NA",
+      "ipv4": 38,
+      "ipv6": 9,
+      "routeros": "countries/NA/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/na"
+    },
+    "NC": {
+      "address_list": "NC",
+      "ipv4": 42,
+      "ipv6": 13,
+      "routeros": "countries/NC/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/nc"
+    },
+    "NE": {
+      "address_list": "NE",
+      "ipv4": 15,
+      "ipv6": 8,
+      "routeros": "countries/NE/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/ne"
+    },
+    "NF": {
+      "address_list": "NF",
+      "ipv4": 2,
+      "ipv6": 1,
+      "routeros": "countries/NF/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/nf"
+    },
+    "NG": {
+      "address_list": "NG",
+      "ipv4": 402,
+      "ipv6": 135,
+      "routeros": "countries/NG/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/ng"
+    },
+    "NI": {
+      "address_list": "NI",
+      "ipv4": 49,
+      "ipv6": 24,
+      "routeros": "countries/NI/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/ni"
+    },
+    "NL": {
+      "address_list": "NL",
+      "ipv4": 5797,
+      "ipv6": 1955,
+      "routeros": "countries/NL/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/nl"
+    },
+    "NO": {
+      "address_list": "NO",
+      "ipv4": 1270,
+      "ipv6": 460,
+      "routeros": "countries/NO/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/no"
+    },
+    "NP": {
+      "address_list": "NP",
+      "ipv4": 273,
+      "ipv6": 169,
+      "routeros": "countries/NP/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/np"
+    },
+    "NR": {
+      "address_list": "NR",
+      "ipv4": 7,
+      "ipv6": 2,
+      "routeros": "countries/NR/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/nr"
+    },
+    "NU": {
+      "address_list": "NU",
+      "ipv4": 2,
+      "ipv6": 2,
+      "routeros": "countries/NU/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/nu"
+    },
+    "NZ": {
+      "address_list": "NZ",
+      "ipv4": 1273,
+      "ipv6": 422,
+      "routeros": "countries/NZ/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/nz"
+    },
+    "OM": {
+      "address_list": "OM",
+      "ipv4": 78,
+      "ipv6": 24,
+      "routeros": "countries/OM/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/om"
+    },
+    "PA": {
+      "address_list": "PA",
+      "ipv4": 159,
+      "ipv6": 83,
+      "routeros": "countries/PA/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/pa"
+    },
+    "PE": {
+      "address_list": "PE",
+      "ipv4": 233,
+      "ipv6": 231,
+      "routeros": "countries/PE/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/pe"
+    },
+    "PF": {
+      "address_list": "PF",
+      "ipv4": 19,
+      "ipv6": 7,
+      "routeros": "countries/PF/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/pf"
+    },
+    "PG": {
+      "address_list": "PG",
+      "ipv4": 65,
+      "ipv6": 26,
+      "routeros": "countries/PG/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/pg"
+    },
+    "PH": {
+      "address_list": "PH",
+      "ipv4": 847,
+      "ipv6": 386,
+      "routeros": "countries/PH/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/ph"
+    },
+    "PK": {
+      "address_list": "PK",
+      "ipv4": 783,
+      "ipv6": 358,
+      "routeros": "countries/PK/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/pk"
+    },
+    "PL": {
+      "address_list": "PL",
+      "ipv4": 3964,
+      "ipv6": 985,
+      "routeros": "countries/PL/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/pl"
+    },
+    "PM": {
+      "address_list": "PM",
+      "ipv4": 2,
+      "ipv6": 1,
+      "routeros": "countries/PM/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/pm"
+    },
+    "PR": {
+      "address_list": "PR",
+      "ipv4": 288,
+      "ipv6": 74,
+      "routeros": "countries/PR/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/pr"
+    },
+    "PS": {
+      "address_list": "PS",
+      "ipv4": 244,
+      "ipv6": 46,
+      "routeros": "countries/PS/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/ps"
+    },
+    "PT": {
+      "address_list": "PT",
+      "ipv4": 406,
+      "ipv6": 120,
+      "routeros": "countries/PT/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/pt"
+    },
+    "PW": {
+      "address_list": "PW",
+      "ipv4": 4,
+      "ipv6": 3,
+      "routeros": "countries/PW/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/pw"
+    },
+    "PY": {
+      "address_list": "PY",
+      "ipv4": 142,
+      "ipv6": 109,
+      "routeros": "countries/PY/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/py"
+    },
+    "QA": {
+      "address_list": "QA",
+      "ipv4": 50,
+      "ipv6": 22,
+      "routeros": "countries/QA/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/qa"
+    },
+    "RE": {
+      "address_list": "RE",
+      "ipv4": 24,
+      "ipv6": 6,
+      "routeros": "countries/RE/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/re"
+    },
+    "RO": {
+      "address_list": "RO",
+      "ipv4": 2467,
+      "ipv6": 273,
+      "routeros": "countries/RO/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/ro"
+    },
+    "RS": {
+      "address_list": "RS",
+      "ipv4": 387,
+      "ipv6": 92,
+      "routeros": "countries/RS/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/rs"
+    },
+    "RU": {
+      "address_list": "RU",
+      "ipv4": 8705,
+      "ipv6": 2160,
+      "routeros": "countries/RU/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/ru"
+    },
+    "RW": {
+      "address_list": "RW",
+      "ipv4": 32,
+      "ipv6": 21,
+      "routeros": "countries/RW/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/rw"
+    },
+    "SA": {
+      "address_list": "SA",
+      "ipv4": 592,
+      "ipv6": 126,
+      "routeros": "countries/SA/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/sa"
+    },
+    "SB": {
+      "address_list": "SB",
+      "ipv4": 12,
+      "ipv6": 8,
+      "routeros": "countries/SB/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/sb"
+    },
+    "SC": {
+      "address_list": "SC",
+      "ipv4": 812,
+      "ipv6": 727,
+      "routeros": "countries/SC/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/sc"
+    },
+    "SD": {
+      "address_list": "SD",
+      "ipv4": 34,
+      "ipv6": 10,
+      "routeros": "countries/SD/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/sd"
+    },
+    "SE": {
+      "address_list": "SE",
+      "ipv4": 2064,
+      "ipv6": 862,
+      "routeros": "countries/SE/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/se"
+    },
+    "SG": {
+      "address_list": "SG",
+      "ipv4": 1765,
+      "ipv6": 486,
+      "routeros": "countries/SG/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/sg"
+    },
+    "SI": {
+      "address_list": "SI",
+      "ipv4": 538,
+      "ipv6": 149,
+      "routeros": "countries/SI/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/si"
+    },
+    "SK": {
+      "address_list": "SK",
+      "ipv4": 413,
+      "ipv6": 146,
+      "routeros": "countries/SK/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/sk"
+    },
+    "SL": {
+      "address_list": "SL",
+      "ipv4": 30,
+      "ipv6": 9,
+      "routeros": "countries/SL/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/sl"
+    },
+    "SM": {
+      "address_list": "SM",
+      "ipv4": 26,
+      "ipv6": 14,
+      "routeros": "countries/SM/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/sm"
+    },
+    "SN": {
+      "address_list": "SN",
+      "ipv4": 35,
+      "ipv6": 12,
+      "routeros": "countries/SN/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/sn"
+    },
+    "SO": {
+      "address_list": "SO",
+      "ipv4": 30,
+      "ipv6": 14,
+      "routeros": "countries/SO/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/so"
+    },
+    "SR": {
+      "address_list": "SR",
+      "ipv4": 12,
+      "ipv6": 5,
+      "routeros": "countries/SR/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/sr"
+    },
+    "SS": {
+      "address_list": "SS",
+      "ipv4": 29,
+      "ipv6": 8,
+      "routeros": "countries/SS/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/ss"
+    },
+    "ST": {
+      "address_list": "ST",
+      "ipv4": 5,
+      "ipv6": 1,
+      "routeros": "countries/ST/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/st"
+    },
+    "SV": {
+      "address_list": "SV",
+      "ipv4": 76,
+      "ipv6": 47,
+      "routeros": "countries/SV/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/sv"
+    },
+    "SX": {
+      "address_list": "SX",
+      "ipv4": 10,
+      "ipv6": 7,
+      "routeros": "countries/SX/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/sx"
+    },
+    "SY": {
+      "address_list": "SY",
+      "ipv4": 191,
+      "ipv6": 37,
+      "routeros": "countries/SY/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/sy"
+    },
+    "SZ": {
+      "address_list": "SZ",
+      "ipv4": 27,
+      "ipv6": 9,
+      "routeros": "countries/SZ/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/sz"
+    },
+    "TC": {
+      "address_list": "TC",
+      "ipv4": 7,
+      "ipv6": 1,
+      "routeros": "countries/TC/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/tc"
+    },
+    "TD": {
+      "address_list": "TD",
+      "ipv4": 19,
+      "ipv6": 5,
+      "routeros": "countries/TD/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/td"
+    },
+    "TG": {
+      "address_list": "TG",
+      "ipv4": 17,
+      "ipv6": 8,
+      "routeros": "countries/TG/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/tg"
+    },
+    "TH": {
+      "address_list": "TH",
+      "ipv4": 674,
+      "ipv6": 230,
+      "routeros": "countries/TH/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/th"
+    },
+    "TJ": {
+      "address_list": "TJ",
+      "ipv4": 62,
+      "ipv6": 25,
+      "routeros": "countries/TJ/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/tj"
+    },
+    "TK": {
+      "address_list": "TK",
+      "ipv4": 3,
+      "ipv6": 5,
+      "routeros": "countries/TK/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/tk"
+    },
+    "TL": {
+      "address_list": "TL",
+      "ipv4": 38,
+      "ipv6": 15,
+      "routeros": "countries/TL/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/tl"
+    },
+    "TM": {
+      "address_list": "TM",
+      "ipv4": 11,
+      "ipv6": 3,
+      "routeros": "countries/TM/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/tm"
+    },
+    "TN": {
+      "address_list": "TN",
+      "ipv4": 44,
+      "ipv6": 12,
+      "routeros": "countries/TN/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/tn"
+    },
+    "TO": {
+      "address_list": "TO",
+      "ipv4": 11,
+      "ipv6": 5,
+      "routeros": "countries/TO/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/to"
+    },
+    "TR": {
+      "address_list": "TR",
+      "ipv4": 1637,
+      "ipv6": 670,
+      "routeros": "countries/TR/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/tr"
+    },
+    "TT": {
+      "address_list": "TT",
+      "ipv4": 53,
+      "ipv6": 16,
+      "routeros": "countries/TT/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/tt"
+    },
+    "TV": {
+      "address_list": "TV",
+      "ipv4": 1,
+      "ipv6": 2,
+      "routeros": "countries/TV/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/tv"
+    },
+    "TW": {
+      "address_list": "TW",
+      "ipv4": 739,
+      "ipv6": 321,
+      "routeros": "countries/TW/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/tw"
+    },
+    "TZ": {
+      "address_list": "TZ",
+      "ipv4": 197,
+      "ipv6": 81,
+      "routeros": "countries/TZ/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/tz"
+    },
+    "UA": {
+      "address_list": "UA",
+      "ipv4": 2668,
+      "ipv6": 625,
+      "routeros": "countries/UA/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/ua"
+    },
+    "UG": {
+      "address_list": "UG",
+      "ipv4": 110,
+      "ipv6": 38,
+      "routeros": "countries/UG/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/ug"
+    },
+    "US": {
+      "address_list": "US",
+      "ipv4": 30269,
+      "ipv6": 10827,
+      "routeros": "countries/US/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/us"
+    },
+    "UY": {
+      "address_list": "UY",
+      "ipv4": 59,
+      "ipv6": 41,
+      "routeros": "countries/UY/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/uy"
+    },
+    "UZ": {
+      "address_list": "UZ",
+      "ipv4": 184,
+      "ipv6": 49,
+      "routeros": "countries/UZ/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/uz"
+    },
+    "VA": {
+      "address_list": "VA",
+      "ipv4": 4,
+      "ipv6": 3,
+      "routeros": "countries/VA/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/va"
+    },
+    "VC": {
+      "address_list": "VC",
+      "ipv4": 12,
+      "ipv6": 3,
+      "routeros": "countries/VC/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/vc"
+    },
+    "VE": {
+      "address_list": "VE",
+      "ipv4": 222,
+      "ipv6": 246,
+      "routeros": "countries/VE/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/ve"
+    },
+    "VG": {
+      "address_list": "VG",
+      "ipv4": 202,
+      "ipv6": 48,
+      "routeros": "countries/VG/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/vg"
+    },
+    "VI": {
+      "address_list": "VI",
+      "ipv4": 24,
+      "ipv6": 6,
+      "routeros": "countries/VI/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/vi"
+    },
+    "VN": {
+      "address_list": "VN",
+      "ipv4": 1275,
+      "ipv6": 961,
+      "routeros": "countries/VN/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/vn"
+    },
+    "VU": {
+      "address_list": "VU",
+      "ipv4": 22,
+      "ipv6": 12,
+      "routeros": "countries/VU/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/vu"
+    },
+    "WF": {
+      "address_list": "WF",
+      "ipv4": 3,
+      "ipv6": 1,
+      "routeros": "countries/WF/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/wf"
+    },
+    "WS": {
+      "address_list": "WS",
+      "ipv4": 16,
+      "ipv6": 8,
+      "routeros": "countries/WS/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/ws"
+    },
+    "YE": {
+      "address_list": "YE",
+      "ipv4": 29,
+      "ipv6": 6,
+      "routeros": "countries/YE/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/ye"
+    },
+    "YT": {
+      "address_list": "YT",
+      "ipv4": 1,
+      "ipv6": 0,
+      "routeros": "countries/YT/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/yt"
+    },
+    "ZA": {
+      "address_list": "ZA",
+      "ipv4": 1595,
+      "ipv6": 542,
+      "routeros": "countries/ZA/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/za"
+    },
+    "ZM": {
+      "address_list": "ZM",
+      "ipv4": 41,
+      "ipv6": 14,
+      "routeros": "countries/ZM/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/zm"
+    },
+    "ZW": {
+      "address_list": "ZW",
+      "ipv4": 42,
+      "ipv6": 20,
+      "routeros": "countries/ZW/list.rsc",
+      "source": "https://netatlas.negincloud.com/downloads/zw"
+    }
+  },
+  "source": "https://netatlas.negincloud.com/downloads"
+}

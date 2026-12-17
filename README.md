@@ -1,67 +1,68 @@
-# 🌐 NetAtlas Country IP Lists for MikroTik
+# 🌐 NetAtlas Country IP Lists — IPv4 & IPv6
 
+[![Download Portal](https://img.shields.io/badge/Download-All%20countries-089f94?style=for-the-badge)](https://mahdintm.github.io/netatlas-country-ip-lists/)
 [![Source](https://img.shields.io/badge/Data%20source-NetAtlas-0c8b9b?style=for-the-badge)](https://netatlas.negincloud.com/downloads)
 [![NeginCloud](https://img.shields.io/badge/Powered%20by-NeginCloud-15283A?style=for-the-badge)](https://negincloud.com/)
-[![MikroTik](https://img.shields.io/badge/RouterOS-IPv4%20%2B%20IPv6-334155?style=for-the-badge&logo=mikrotik)](https://mikrotik.com/)
-[![Update](https://github.com/mahdintm/Get-IP-Iran/actions/workflows/get.yml/badge.svg)](https://github.com/mahdintm/Get-IP-Iran/actions/workflows/get.yml)
+[![Auto update](https://github.com/mahdintm/netatlas-country-ip-lists/actions/workflows/get.yml/badge.svg)](https://github.com/mahdintm/netatlas-country-ip-lists/actions/workflows/get.yml)
 
-Country-specific RouterOS address lists, synchronized directly from **[NetAtlas](https://netatlas.negincloud.com/downloads)** by **[NeginCloud](https://negincloud.com/)**. The source catalog includes countries, territories and special region codes; coverage is whatever NetAtlas publishes, not a claim that every address belongs to a physical location.
+**Free country IP ranges for network engineers, firewalls, MikroTik, Linux and automation.** The country catalog and prefixes come from [NetAtlas by NeginCloud](https://netatlas.negincloud.com/downloads), with deterministic exports for all formats available from that source. Countries, territories and special region codes are included as published by NetAtlas.
 
-## Download
+## ⬇️ Download
 
-Every source code is discovered automatically. Each country has its own folder and a combined IPv4/IPv6 RouterOS script:
+**[Open the searchable download portal](https://mahdintm.github.io/netatlas-country-ip-lists/)** — select a country, IP family and format.
 
-| Country | List name | RouterOS file | Source |
+Alternatively, browse [all country directories](countries/) or read the [machine-readable manifest](countries/index.json). Each country folder contains:
+
+| Format | IPv4 (Iran example) | IPv6 (Iran example) | Use |
 |---|---|---|---|
-| Iran | `Iran` (legacy compatible) | [IR/list.rsc](countries/IR/list.rsc) | [NetAtlas IR](https://netatlas.negincloud.com/downloads/ir) |
-| Germany | `DE` | [DE/list.rsc](countries/DE/list.rsc) | [NetAtlas DE](https://netatlas.negincloud.com/downloads/de) |
-| United States | `US` | [US/list.rsc](countries/US/list.rsc) | [NetAtlas US](https://netatlas.negincloud.com/downloads/us) |
-| United Kingdom | `GB` | [GB/list.rsc](countries/GB/list.rsc) | [NetAtlas GB](https://netatlas.negincloud.com/downloads/gb) |
-| Türkiye | `TR` | [TR/list.rsc](countries/TR/list.rsc) | [NetAtlas TR](https://netatlas.negincloud.com/downloads/tr) |
+| CIDR | [ipv4.cidr](countries/IR/ipv4.cidr) | [ipv6.cidr](countries/IR/ipv6.cidr) | Generic firewalls, scripts, ACLs |
+| RouterOS | [ipv4.rsc](countries/IR/ipv4.rsc) | [ipv6.rsc](countries/IR/ipv6.rsc) | MikroTik |
+| FortiOS | [ipv4.conf](countries/IR/ipv4.conf) | [ipv6.conf](countries/IR/ipv6.conf) | FortiGate address objects and groups |
+| nftables | [ipv4.nft](countries/IR/ipv4.nft) | [ipv6.nft](countries/IR/ipv6.nft) | Linux set definitions |
+| ipset | [ipv4.ipset](countries/IR/ipv4.ipset) | [ipv6.ipset](countries/IR/ipv6.ipset) | Linux iptables/ip6tables sets |
+| JSON | [country.json](countries/IR/country.json) | Same file | IPv4 + IPv6, programmatic access |
+| RouterOS combined | [list.rsc](countries/IR/list.rsc) | Same file | Both families; legacy list names |
 
-- Browse [all generated country directories](countries/).
-- See the [JSON country manifest](countries/index.json) for prefix counts, address-list names and individual source URLs.
-- The original [list.rsc](list.rsc) path continues to represent Iran with list name `Iran` on both IP families.
+Replace IR with the desired uppercase country code, e.g. [DE](countries/DE/), [US](countries/US/), [GB](countries/GB/), [TR](countries/TR/), [FR](countries/FR/). Original data and download options are also available directly from [NetAtlas](https://netatlas.negincloud.com/downloads).
 
-### MikroTik RouterOS example: Iran
+## 🔧 Examples
+
+Raw CIDR download for Germany:
+
+```bash
+curl -fL https://raw.githubusercontent.com/mahdintm/netatlas-country-ip-lists/main/countries/DE/ipv4.cidr -o de-ipv4.cidr
+```
+
+MikroTik (legacy Iran file — list name Iran in both families):
 
 ```routeros
-/tool fetch url="https://raw.githubusercontent.com/mahdintm/Get-IP-Iran/main/list.rsc" dst-path="Iran.rsc"
+/tool fetch url="https://raw.githubusercontent.com/mahdintm/netatlas-country-ip-lists/main/list.rsc" dst-path="Iran.rsc"
 /import file-name="Iran.rsc"
 /file remove "Iran.rsc"
 ```
 
-### Example: Germany
+RouterOS combined country files preserve existing uppercase country list names (Iran for IR); separate files use names such as de_ipv4 and de_ipv6. RouterOS imports replace the named list; inspect and back up the router first.
 
-```routeros
-/tool fetch url="https://raw.githubusercontent.com/mahdintm/Get-IP-Iran/main/countries/DE/list.rsc" dst-path="DE.rsc"
-/import file-name="DE.rsc"
-/file remove "DE.rsc"
-```
+For Linux, ipset exports are additive (not an exact replacement of an existing set); review old entries and manage replacement explicitly. nftables exports define variables, not firewall rules. FortiOS scripts create/update address objects and a group; hardware, software versions and object/group size limits vary. Test all vendor exports in a lab before production. An empty address family has an empty CIDR file and comment-only CLI files, never a destructive removal.
 
-Replace `DE` with an available uppercase code. **Review and test scripts in a lab before importing on a production router.** Each script replaces the entries in its named address list for each nonempty family. An empty family emits only a comment and never issues a remove command. RouterOS imports are not transactional; an interrupted import can leave a partly updated list.
+## ♻️ Automated synchronization
 
-## Automation
-
-GitHub Actions runs every 15 minutes (best-effort GitHub scheduling), on a generator update to `main`, or manually. Each run discovers codes from NetAtlas, downloads the per-country JSON, validates schema and CIDR prefixes, and generates deterministic files. All downloads must pass before any generated file is published. A failed run leaves the last committed lists intact. No commit is created if the generated content is unchanged.
-
-The source snapshot timestamps are deliberately not copied into generated files, so an unchanged dataset does not cause artificial commits. Each file identifies its NetAtlas source URL.
-
-## Local usage
-
-Requires Python 3 and Bash; no third-party packages.
+The workflow checks NetAtlas every 15 minutes (GitHub Actions scheduling is best effort), on generator changes, or by manual dispatch. It discovers all available country codes, validates each JSON source and CIDR prefix, exports all file formats, and commits only when content actually changes. If a download or validation fails, the last committed dataset remains intact. GitHub Pages serves the same generated snapshot.
 
 ```bash
-# Validate and show a single country without modifying files
-bash get.sh --country DE
-
-# Sync all countries to the repository (updates generated files)
-bash get.sh --all
-
-# Run offline tests
+bash get.sh --country DE   # Single combined RouterOS output
+bash get.sh --all          # All countries, all formats
 python3 -m unittest discover -s tests -v
+python3 build_site.py      # Static download portal in _site/
 ```
 
-For data provenance or original CIDR, RouterOS, FortiOS, nftables and ipset downloads, visit **[netatlas.negincloud.com/downloads](https://netatlas.negincloud.com/downloads)**.
+No external Python libraries required. Generated files normalize addresses and do not copy volatile source timestamps; CIDR files intentionally contain only prefixes. The manifest and JSON files link back to NetAtlas. The data describes network allocations, not guaranteed physical geography.
 
-Maintained by [Mahdi Nemati](https://github.com/mahdintm). Data source: NetAtlas / NeginCloud.
+## Source and credits
+
+- [NetAtlas official download catalog](https://netatlas.negincloud.com/downloads)
+- [NetAtlas website](https://netatlas.negincloud.com/)
+- [NeginCloud](https://negincloud.com/)
+- [Maintainer](https://github.com/mahdintm)
+
+Formerly Get-IP-Iran; the original root list.rsc continues to provide Iran's combined RouterOS list.

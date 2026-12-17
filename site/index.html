@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NetAtlas — Free Country IP Lists | IPv4, IPv6, MikroTik, FortiOS & Linux</title>
+<meta name="description" content="Download country IP ranges in CIDR, MikroTik RouterOS, FortiOS, nftables, ipset and JSON. Free IPv4 and IPv6 files synchronized from NetAtlas by NeginCloud.">
+<link rel="canonical" href="https://mahdintm.github.io/netatlas-country-ip-lists/">
+<meta property="og:title" content="NetAtlas Country IP Lists">
+<meta property="og:description" content="Free country IP lists for network engineers and automation.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mahdintm.github.io/netatlas-country-ip-lists/">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header><nav><a class="brand" href="https://netatlas.negincloud.com/"><span class="mark">N</span> NetAtlas <small>by NeginCloud</small></a><div class="navlinks"><a href="https://netatlas.negincloud.com/downloads">Original data source ↗</a><a href="https://github.com/mahdintm/netatlas-country-ip-lists">GitHub ↗</a></div></nav></header>
+<main>
+<section class="hero"><p class="eyebrow"><span class="dot"></span> OPEN NETWORK DATA</p><h1>Country IP lists.<br><em>Ready to deploy.</em></h1><p class="intro">Download IPv4 and IPv6 network prefixes for firewalls, routers and infrastructure automation. Powered by the NetAtlas country catalog.</p><div class="hero-actions"><a class="primary" href="#downloads">Browse downloads ↓</a><a class="secondary" href="https://netatlas.negincloud.com/downloads">Explore NetAtlas ↗</a></div><div class="stats">{{STATS}}</div></section>
+<section id="downloads"><div class="section-head"><div><h2>Country downloads</h2><p>Choose a country, address family and file format.</p></div><a href="countries/index.json">JSON manifest ↗</a></div>
+<div class="filters"><label>Search countries<input id="search" type="search" placeholder="Country name or code…"></label><label>Address family<select id="family"><option value="ipv4">IPv4</option><option value="ipv6">IPv6</option><option value="both">Both families</option></select></label><label>Format<select id="format"><option value="cidr">CIDR · plain text</option><option value="rsc">MikroTik · RouterOS</option><option value="conf">FortiOS · CLI</option><option value="nft">Linux · nftables</option><option value="ipset">Linux · ipset</option><option value="json">JSON · both families</option></select></label></div>
+<p class="status" id="status" aria-live="polite">{{COUNT}} regions · IPv4 CIDR</p>
+<div class="table-wrap"><table><thead><tr><th>Country / region</th><th>IPv4 prefixes</th><th>IPv6 prefixes</th><th>Download</th><th>Source</th></tr></thead><tbody>{{ROWS}}</tbody></table></div>
+</section>
+<section class="note"><h2>Designed for network automation</h2><p>Use raw CIDR files for generic firewalls and custom scripts; RouterOS for MikroTik, FortiOS CLI for FortiGate, and nftables or ipset for Linux. JSON contains both address families. Review generated configurations and test in a lab before deploying.</p><p>Data is derived from the <a href="https://netatlas.negincloud.com/downloads">official NetAtlas downloads</a>. GitHub Actions checks for changes every 15 minutes on a best-effort schedule. IP allocation data is not a guarantee of geographic location.</p></section>
+</main><footer><span>NetAtlas · <a href="https://negincloud.com/">NeginCloud</a></span><a href="https://github.com/mahdintm/netatlas-country-ip-lists">Repository & documentation ↗</a></footer>
+</body></html>

@@ -3,10 +3,10 @@ name: NetAtlas country IP lists
 on:
   push:
     branches: [main]
-    paths: ['sync.py', 'get.sh', 'tests/**', '.github/workflows/get.yml']
+    paths: ['sync.py', 'get.sh', 'build_site.py', 'site/**', 'tests/**', '.github/workflows/get.yml']
   pull_request:
     branches: [main]
-    paths: ['sync.py', 'get.sh', 'tests/**', '.github/workflows/get.yml']
+    paths: ['sync.py', 'get.sh', 'build_site.py', 'site/**', 'tests/**', '.github/workflows/get.yml']
   schedule:
     - cron: '*/15 * * * *'
   workflow_dispatch:
@@ -46,3 +46,22 @@ jobs:
             git commit -m 'Update country IP lists from NetAtlas'
             git push origin HEAD:main
           fi
+      - name: Build download portal
+        run: python3 build_site.py
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: sync
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish download portal
+        id: deployment
+        uses: actions/deploy-pages@v4

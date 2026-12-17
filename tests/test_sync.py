@@ -81,12 +81,33 @@ class SyncTests(unittest.TestCase):
                     sync.sync_all(root, 1)
                 download.assert_not_called()
 
+    def test_all_formats(self):
+        a,b = sync.country_data('de', payload('de'))
+        files = sync.render_formats('de', a,b)
+        self.assertEqual(len(files), 11)
+        self.assertEqual(files['ipv4.cidr'], '192.0.2.0/24\n')
+        self.assertEqual(files['ipv6.cidr'], '2001:db8::/32\n')
+        self.assertIn('set subnet 192.0.2.0 255.255.255.0', files['ipv4.conf'])
+        self.assertIn('config firewall addrgrp6', files['ipv6.conf'])
+        self.assertIn('set ip6 2001:db8::/32', files['ipv6.conf'])
+        self.assertIn('define de_ipv6', files['ipv6.nft'])
+        self.assertIn('family inet6', files['ipv6.ipset'])
+        self.assertIn('list="de_ipv4"', files['ipv4.rsc'])
+        self.assertEqual(json.loads(files['country.json'])['ipv6'], ['2001:db8::/32'])
+
+    def test_empty_formats_safe(self):
+        a,b = sync.country_data('de', payload('de', v6=[]))
+        files = sync.render_formats('de', a,b)
+        self.assertEqual(files['ipv6.cidr'], '')
+        for ext in ('rsc', 'conf', 'nft', 'ipset'):
+            self.assertTrue(all(x.startswith('#') for x in files[f'ipv6.{ext}'].splitlines()))
+
     def test_all_build_legacy_alias(self):
         with tempfile.TemporaryDirectory() as d:
             root = Path(d)
             def fake(code):
                 a,b = sync.country_data(code, payload(code))
-                return code, sync.render(code,a,b), len(a),len(b)
+                return code, sync.render(code,a,b), len(a),len(b), sync.render_formats(code,a,b)
             with patch('sync.fetch', return_value=''), patch('sync.discover', return_value=['de', 'ir']), patch('sync.download', side_effect=fake):
                 sync.sync_all(root, 2)
             self.assertEqual((root/'list.rsc').read_bytes(), (root/'countries/IR/list.rsc').read_bytes())

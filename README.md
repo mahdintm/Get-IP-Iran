@@ -47,7 +47,7 @@ For Linux, ipset exports are additive (not an exact replacement of an existing s
 
 ## ♻️ Automated synchronization
 
-The workflow checks NetAtlas every 15 minutes (GitHub Actions scheduling is best effort), on generator changes, or by manual dispatch. It discovers all available country codes, validates each JSON source and CIDR prefix, exports all file formats, and commits only when content actually changes. If a download or validation fails, the last committed dataset remains intact. GitHub Pages serves the same generated snapshot.
+The workflow checks NetAtlas every 15 minutes (GitHub Actions scheduling is best effort), on generator changes, or by manual dispatch. It discovers all available country codes, validates each JSON source and CIDR prefix, exports all file formats, and commits only when content actually changes. Automated data commits identify Mahdi Nemati as the project maintainer/author identity and GitHub Actions as the automated committer; these are not manual edits. If a download or validation fails, the last committed dataset remains intact. GitHub Pages serves the same generated snapshot.
 
 ```bash
 bash get.sh --country DE   # Single combined RouterOS output

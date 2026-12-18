@@ -2,9 +2,10 @@
 # Source: https://netatlas.negincloud.com/downloads/mm
 # Data: https://netatlas.negincloud.com/json_lists/mm.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 237 | IPv6 prefixes: 133
+# IPv4 prefixes: 238 | IPv6 prefixes: 133
 /ip firewall address-list remove [/ip firewall address-list find list=MM]
 /ip firewall address-list
+:do { add address=5.28.36.0/23 list=MM} on-error={}
 :do { add address=27.109.116.0/22 list=MM} on-error={}
 :do { add address=37.111.0.0/17 list=MM} on-error={}
 :do { add address=42.156.32.0/22 list=MM} on-error={}

@@ -1,6 +1,7 @@
 # NetAtlas MM ipv4 | https://netatlas.negincloud.com/downloads/mm
 /ip firewall address-list
 remove [find list="mm_ipv4"]
+add list="mm_ipv4" address=5.28.36.0/23
 add list="mm_ipv4" address=27.109.116.0/22
 add list="mm_ipv4" address=37.111.0.0/17
 add list="mm_ipv4" address=42.156.32.0/22

@@ -78,6 +78,7 @@ add list="it_ipv6" address=2001:4bb0::/32
 add list="it_ipv6" address=2001:4c90::/29
 add list="it_ipv6" address=2001:4d38::/32
 add list="it_ipv6" address=2407:6640::/32
+add list="it_ipv6" address=2602:f256::/40
 add list="it_ipv6" address=2602:f29e::/40
 add list="it_ipv6" address=2605:2e00::/36
 add list="it_ipv6" address=2620:28:8000::/48

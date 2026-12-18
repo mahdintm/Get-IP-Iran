@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/af
 # Data: https://netatlas.negincloud.com/json_lists/af.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 127 | IPv6 prefixes: 33
+# IPv4 prefixes: 128 | IPv6 prefixes: 34
 /ip firewall address-list remove [/ip firewall address-list find list=AF]
 /ip firewall address-list
 :do { add address=23.88.192.0/19 list=AF} on-error={}
@@ -105,6 +105,7 @@
 :do { add address=121.100.48.0/21 list=AF} on-error={}
 :do { add address=125.213.192.0/19 list=AF} on-error={}
 :do { add address=137.59.120.0/22 list=AF} on-error={}
+:do { add address=141.229.220.0/23 list=AF} on-error={}
 :do { add address=149.54.0.0/17 list=AF} on-error={}
 :do { add address=152.36.192.0/19 list=AF} on-error={}
 :do { add address=157.10.229.0/24 list=AF} on-error={}
@@ -134,6 +135,7 @@
 :do { add address=223.26.20.0/22 list=AF} on-error={}
 /ipv6 firewall address-list remove [/ipv6 firewall address-list find list=AF]
 /ipv6 firewall address-list
+:do { add address=2001:df0:c20::/48 list=AF} on-error={}
 :do { add address=2001:df0:d500::/48 list=AF} on-error={}
 :do { add address=2001:df2:6380::/48 list=AF} on-error={}
 :do { add address=2001:df2:7440::/48 list=AF} on-error={}

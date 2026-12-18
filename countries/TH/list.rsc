@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/th
 # Data: https://netatlas.negincloud.com/json_lists/th.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 674 | IPv6 prefixes: 230
+# IPv4 prefixes: 676 | IPv6 prefixes: 231
 /ip firewall address-list remove [/ip firewall address-list find list=TH]
 /ip firewall address-list
 :do { add address=1.0.128.0/17 list=TH} on-error={}
@@ -21,6 +21,7 @@
 :do { add address=23.139.84.0/24 list=TH} on-error={}
 :do { add address=23.140.40.0/24 list=TH} on-error={}
 :do { add address=23.141.92.0/24 list=TH} on-error={}
+:do { add address=23.143.140.0/24 list=TH} on-error={}
 :do { add address=23.154.180.0/24 list=TH} on-error={}
 :do { add address=23.155.20.0/24 list=TH} on-error={}
 :do { add address=23.156.196.0/24 list=TH} on-error={}
@@ -664,6 +665,7 @@
 :do { add address=203.207.63.0/24 list=TH} on-error={}
 :do { add address=203.209.0.0/17 list=TH} on-error={}
 :do { add address=203.209.191.0/24 list=TH} on-error={}
+:do { add address=207.174.112.0/24 list=TH} on-error={}
 :do { add address=209.15.96.0/19 list=TH} on-error={}
 :do { add address=210.1.0.0/18 list=TH} on-error={}
 :do { add address=210.4.128.0/19 list=TH} on-error={}
@@ -903,6 +905,7 @@
 :do { add address=2602:f3f8::/40 list=TH} on-error={}
 :do { add address=2602:f41d::/40 list=TH} on-error={}
 :do { add address=2602:f42c::/40 list=TH} on-error={}
+:do { add address=2602:f5ab::/40 list=TH} on-error={}
 :do { add address=2602:f5f3::/40 list=TH} on-error={}
 :do { add address=2602:f63b::/40 list=TH} on-error={}
 :do { add address=2602:f671::/40 list=TH} on-error={}

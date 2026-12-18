@@ -1,5 +1,6 @@
 # NetAtlas BR ipv4 | https://netatlas.negincloud.com/downloads/br
 create br_ipv4 hash:net family inet hashsize 1024 maxelem 262144 -exist
+add br_ipv4 23.143.252.0/24 -exist
 add br_ipv4 23.167.244.0/24 -exist
 add br_ipv4 23.168.164.0/24 -exist
 add br_ipv4 23.168.188.0/24 -exist

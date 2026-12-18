@@ -223,6 +223,7 @@ add list="th_ipv6" address=2602:f3ee::/40
 add list="th_ipv6" address=2602:f3f8::/40
 add list="th_ipv6" address=2602:f41d::/40
 add list="th_ipv6" address=2602:f42c::/40
+add list="th_ipv6" address=2602:f5ab::/40
 add list="th_ipv6" address=2602:f5f3::/40
 add list="th_ipv6" address=2602:f63b::/40
 add list="th_ipv6" address=2602:f671::/40

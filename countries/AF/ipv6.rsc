@@ -1,6 +1,7 @@
 # NetAtlas AF ipv6 | https://netatlas.negincloud.com/downloads/af
 /ipv6 firewall address-list
 remove [find list="af_ipv6"]
+add list="af_ipv6" address=2001:df0:c20::/48
 add list="af_ipv6" address=2001:df0:d500::/48
 add list="af_ipv6" address=2001:df2:6380::/48
 add list="af_ipv6" address=2001:df2:7440::/48

@@ -2,9 +2,10 @@
 # Source: https://netatlas.negincloud.com/downloads/br
 # Data: https://netatlas.negincloud.com/json_lists/br.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 5247 | IPv6 prefixes: 8968
+# IPv4 prefixes: 5248 | IPv6 prefixes: 8969
 /ip firewall address-list remove [/ip firewall address-list find list=BR]
 /ip firewall address-list
+:do { add address=23.143.252.0/24 list=BR} on-error={}
 :do { add address=23.167.244.0/24 list=BR} on-error={}
 :do { add address=23.168.164.0/24 list=BR} on-error={}
 :do { add address=23.168.188.0/24 list=BR} on-error={}
@@ -5284,6 +5285,7 @@
 :do { add address=2602:f245::/40 list=BR} on-error={}
 :do { add address=2602:f246::/40 list=BR} on-error={}
 :do { add address=2602:f266::/40 list=BR} on-error={}
+:do { add address=2602:f59b::/40 list=BR} on-error={}
 :do { add address=2801:80::/48 list=BR} on-error={}
 :do { add address=2801:80:10::/48 list=BR} on-error={}
 :do { add address=2801:80:30::/48 list=BR} on-error={}

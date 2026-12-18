@@ -1,7 +1,8 @@
 # NetAtlas KH ipv4 | https://netatlas.negincloud.com/downloads/kh
 /ip firewall address-list
 remove [find list="kh_ipv4"]
-add list="kh_ipv4" address=5.28.32.0/21
+add list="kh_ipv4" address=5.28.32.0/22
+add list="kh_ipv4" address=5.28.38.0/23
 add list="kh_ipv4" address=27.0.88.0/22
 add list="kh_ipv4" address=27.96.84.0/22
 add list="kh_ipv4" address=27.109.112.0/22

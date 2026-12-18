@@ -1,6 +1,7 @@
 # NetAtlas KH ipv4 | https://netatlas.negincloud.com/downloads/kh
 create kh_ipv4 hash:net family inet hashsize 1024 maxelem 262144 -exist
-add kh_ipv4 5.28.32.0/21 -exist
+add kh_ipv4 5.28.32.0/22 -exist
+add kh_ipv4 5.28.38.0/23 -exist
 add kh_ipv4 27.0.88.0/22 -exist
 add kh_ipv4 27.96.84.0/22 -exist
 add kh_ipv4 27.109.112.0/22 -exist

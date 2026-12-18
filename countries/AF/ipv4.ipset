@@ -100,6 +100,7 @@ add af_ipv4 119.59.80.0/21 -exist
 add af_ipv4 121.100.48.0/21 -exist
 add af_ipv4 125.213.192.0/19 -exist
 add af_ipv4 137.59.120.0/22 -exist
+add af_ipv4 141.229.220.0/23 -exist
 add af_ipv4 149.54.0.0/17 -exist
 add af_ipv4 152.36.192.0/19 -exist
 add af_ipv4 157.10.229.0/24 -exist

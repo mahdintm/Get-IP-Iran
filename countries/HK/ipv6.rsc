@@ -511,6 +511,7 @@ add list="hk_ipv6" address=2402:8360::/32
 add list="hk_ipv6" address=2402:8560::/32
 add list="hk_ipv6" address=2402:8720::/32
 add list="hk_ipv6" address=2402:88e0::/32
+add list="hk_ipv6" address=2402:89a0::/32
 add list="hk_ipv6" address=2402:8a40::/32
 add list="hk_ipv6" address=2402:90c0::/32
 add list="hk_ipv6" address=2402:9880::/32
@@ -731,6 +732,7 @@ add list="hk_ipv6" address=2407:e100::/32
 add list="hk_ipv6" address=2407:e300::/31
 add list="hk_ipv6" address=2407:ea00::/32
 add list="hk_ipv6" address=2407:fa00::/32
+add list="hk_ipv6" address=2602:f24e::/40
 add list="hk_ipv6" address=2602:f5f1::/40
 add list="hk_ipv6" address=2a01:9c0::/29
 add list="hk_ipv6" address=2a01:4240::/29

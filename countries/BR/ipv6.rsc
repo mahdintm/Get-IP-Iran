@@ -31,6 +31,7 @@ add list="br_ipv6" address=2001:12fe::/31
 add list="br_ipv6" address=2602:f245::/40
 add list="br_ipv6" address=2602:f246::/40
 add list="br_ipv6" address=2602:f266::/40
+add list="br_ipv6" address=2602:f59b::/40
 add list="br_ipv6" address=2801:80::/48
 add list="br_ipv6" address=2801:80:10::/48
 add list="br_ipv6" address=2801:80:30::/48

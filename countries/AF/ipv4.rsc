@@ -101,6 +101,7 @@ add list="af_ipv4" address=119.59.80.0/21
 add list="af_ipv4" address=121.100.48.0/21
 add list="af_ipv4" address=125.213.192.0/19
 add list="af_ipv4" address=137.59.120.0/22
+add list="af_ipv4" address=141.229.220.0/23
 add list="af_ipv4" address=149.54.0.0/17
 add list="af_ipv4" address=152.36.192.0/19
 add list="af_ipv4" address=157.10.229.0/24

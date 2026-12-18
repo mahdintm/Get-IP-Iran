@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/hk
 # Data: https://netatlas.negincloud.com/json_lists/hk.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 3079 | IPv6 prefixes: 929
+# IPv4 prefixes: 3081 | IPv6 prefixes: 931
 /ip firewall address-list remove [/ip firewall address-list find list=HK]
 /ip firewall address-list
 :do { add address=1.36.0.0/16 list=HK} on-error={}
@@ -33,6 +33,7 @@
 :do { add address=14.192.160.0/19 list=HK} on-error={}
 :do { add address=14.198.0.0/15 list=HK} on-error={}
 :do { add address=23.141.68.0/24 list=HK} on-error={}
+:do { add address=23.168.116.0/24 list=HK} on-error={}
 :do { add address=23.226.0.0/20 list=HK} on-error={}
 :do { add address=27.0.92.0/22 list=HK} on-error={}
 :do { add address=27.0.156.0/22 list=HK} on-error={}
@@ -1906,6 +1907,7 @@
 :do { add address=141.229.42.0/23 list=HK} on-error={}
 :do { add address=141.229.98.0/23 list=HK} on-error={}
 :do { add address=141.229.208.0/23 list=HK} on-error={}
+:do { add address=141.229.218.0/23 list=HK} on-error={}
 :do { add address=143.89.0.0/16 list=HK} on-error={}
 :do { add address=144.48.4.0/22 list=HK} on-error={}
 :do { add address=144.48.32.0/22 list=HK} on-error={}
@@ -3596,6 +3598,7 @@
 :do { add address=2402:8560::/32 list=HK} on-error={}
 :do { add address=2402:8720::/32 list=HK} on-error={}
 :do { add address=2402:88e0::/32 list=HK} on-error={}
+:do { add address=2402:89a0::/32 list=HK} on-error={}
 :do { add address=2402:8a40::/32 list=HK} on-error={}
 :do { add address=2402:90c0::/32 list=HK} on-error={}
 :do { add address=2402:9880::/32 list=HK} on-error={}
@@ -3816,6 +3819,7 @@
 :do { add address=2407:e300::/31 list=HK} on-error={}
 :do { add address=2407:ea00::/32 list=HK} on-error={}
 :do { add address=2407:fa00::/32 list=HK} on-error={}
+:do { add address=2602:f24e::/40 list=HK} on-error={}
 :do { add address=2602:f5f1::/40 list=HK} on-error={}
 :do { add address=2a01:9c0::/29 list=HK} on-error={}
 :do { add address=2a01:4240::/29 list=HK} on-error={}

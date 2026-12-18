@@ -30,6 +30,7 @@ add br_ipv6 2001:12fe::/31 -exist
 add br_ipv6 2602:f245::/40 -exist
 add br_ipv6 2602:f246::/40 -exist
 add br_ipv6 2602:f266::/40 -exist
+add br_ipv6 2602:f59b::/40 -exist
 add br_ipv6 2801:80::/48 -exist
 add br_ipv6 2801:80:10::/48 -exist
 add br_ipv6 2801:80:30::/48 -exist

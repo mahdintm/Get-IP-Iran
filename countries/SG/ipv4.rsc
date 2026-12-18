@@ -470,6 +470,7 @@ add list="sg_ipv4" address=103.99.96.0/22
 add list="sg_ipv4" address=103.99.115.0/24
 add list="sg_ipv4" address=103.99.178.0/23
 add list="sg_ipv4" address=103.101.238.0/24
+add list="sg_ipv4" address=103.102.218.0/23
 add list="sg_ipv4" address=103.102.235.0/24
 add list="sg_ipv4" address=103.103.60.0/22
 add list="sg_ipv4" address=103.103.152.0/22

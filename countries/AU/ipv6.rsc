@@ -1191,6 +1191,7 @@ add list="au_ipv6" address=2402:8020::/32
 add list="au_ipv6" address=2402:8480::/32
 add list="au_ipv6" address=2402:8700::/32
 add list="au_ipv6" address=2402:8860::/32
+add list="au_ipv6" address=2402:89e0::/32
 add list="au_ipv6" address=2402:8e40::/32
 add list="au_ipv6" address=2402:9100::/32
 add list="au_ipv6" address=2402:9180::/32

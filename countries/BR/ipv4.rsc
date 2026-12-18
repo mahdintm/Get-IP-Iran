@@ -1,6 +1,7 @@
 # NetAtlas BR ipv4 | https://netatlas.negincloud.com/downloads/br
 /ip firewall address-list
 remove [find list="br_ipv4"]
+add list="br_ipv4" address=23.143.252.0/24
 add list="br_ipv4" address=23.167.244.0/24
 add list="br_ipv4" address=23.168.164.0/24
 add list="br_ipv4" address=23.168.188.0/24

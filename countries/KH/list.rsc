@@ -2,10 +2,11 @@
 # Source: https://netatlas.negincloud.com/downloads/kh
 # Data: https://netatlas.negincloud.com/json_lists/kh.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 270 | IPv6 prefixes: 91
+# IPv4 prefixes: 271 | IPv6 prefixes: 91
 /ip firewall address-list remove [/ip firewall address-list find list=KH]
 /ip firewall address-list
-:do { add address=5.28.32.0/21 list=KH} on-error={}
+:do { add address=5.28.32.0/22 list=KH} on-error={}
+:do { add address=5.28.38.0/23 list=KH} on-error={}
 :do { add address=27.0.88.0/22 list=KH} on-error={}
 :do { add address=27.96.84.0/22 list=KH} on-error={}
 :do { add address=27.109.112.0/22 list=KH} on-error={}

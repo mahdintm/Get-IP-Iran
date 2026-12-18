@@ -510,6 +510,7 @@ add hk_ipv6 2402:8360::/32 -exist
 add hk_ipv6 2402:8560::/32 -exist
 add hk_ipv6 2402:8720::/32 -exist
 add hk_ipv6 2402:88e0::/32 -exist
+add hk_ipv6 2402:89a0::/32 -exist
 add hk_ipv6 2402:8a40::/32 -exist
 add hk_ipv6 2402:90c0::/32 -exist
 add hk_ipv6 2402:9880::/32 -exist
@@ -730,6 +731,7 @@ add hk_ipv6 2407:e100::/32 -exist
 add hk_ipv6 2407:e300::/31 -exist
 add hk_ipv6 2407:ea00::/32 -exist
 add hk_ipv6 2407:fa00::/32 -exist
+add hk_ipv6 2602:f24e::/40 -exist
 add hk_ipv6 2602:f5f1::/40 -exist
 add hk_ipv6 2a01:9c0::/29 -exist
 add hk_ipv6 2a01:4240::/29 -exist

@@ -17,6 +17,7 @@ add list="th_ipv4" address=23.138.44.0/24
 add list="th_ipv4" address=23.139.84.0/24
 add list="th_ipv4" address=23.140.40.0/24
 add list="th_ipv4" address=23.141.92.0/24
+add list="th_ipv4" address=23.143.140.0/24
 add list="th_ipv4" address=23.154.180.0/24
 add list="th_ipv4" address=23.155.20.0/24
 add list="th_ipv4" address=23.156.196.0/24
@@ -660,6 +661,7 @@ add list="th_ipv4" address=203.195.96.0/20
 add list="th_ipv4" address=203.207.63.0/24
 add list="th_ipv4" address=203.209.0.0/17
 add list="th_ipv4" address=203.209.191.0/24
+add list="th_ipv4" address=207.174.112.0/24
 add list="th_ipv4" address=209.15.96.0/19
 add list="th_ipv4" address=210.1.0.0/18
 add list="th_ipv4" address=210.4.128.0/19

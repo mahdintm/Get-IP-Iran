@@ -105,6 +105,7 @@ add list="it_ipv4" address=5.253.48.0/22
 add list="it_ipv4" address=5.253.196.0/22
 add list="it_ipv4" address=5.253.212.0/22
 add list="it_ipv4" address=23.166.52.0/24
+add list="it_ipv4" address=23.168.108.0/24
 add list="it_ipv4" address=31.3.160.0/19
 add list="it_ipv4" address=31.6.80.0/20
 add list="it_ipv4" address=31.7.144.0/20

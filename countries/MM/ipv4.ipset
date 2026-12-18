@@ -1,5 +1,6 @@
 # NetAtlas MM ipv4 | https://netatlas.negincloud.com/downloads/mm
 create mm_ipv4 hash:net family inet hashsize 1024 maxelem 262144 -exist
+add mm_ipv4 5.28.36.0/23 -exist
 add mm_ipv4 27.109.116.0/22 -exist
 add mm_ipv4 37.111.0.0/17 -exist
 add mm_ipv4 42.156.32.0/22 -exist

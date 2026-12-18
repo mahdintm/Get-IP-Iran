@@ -29,6 +29,7 @@ add list="hk_ipv4" address=14.192.8.0/22
 add list="hk_ipv4" address=14.192.160.0/19
 add list="hk_ipv4" address=14.198.0.0/15
 add list="hk_ipv4" address=23.141.68.0/24
+add list="hk_ipv4" address=23.168.116.0/24
 add list="hk_ipv4" address=23.226.0.0/20
 add list="hk_ipv4" address=27.0.92.0/22
 add list="hk_ipv4" address=27.0.156.0/22
@@ -1902,6 +1903,7 @@ add list="hk_ipv4" address=141.229.28.0/23
 add list="hk_ipv4" address=141.229.42.0/23
 add list="hk_ipv4" address=141.229.98.0/23
 add list="hk_ipv4" address=141.229.208.0/23
+add list="hk_ipv4" address=141.229.218.0/23
 add list="hk_ipv4" address=143.89.0.0/16
 add list="hk_ipv4" address=144.48.4.0/22
 add list="hk_ipv4" address=144.48.32.0/22

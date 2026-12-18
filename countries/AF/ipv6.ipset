@@ -1,5 +1,6 @@
 # NetAtlas AF ipv6 | https://netatlas.negincloud.com/downloads/af
 create af_ipv6 hash:net family inet6 hashsize 1024 maxelem 262144 -exist
+add af_ipv6 2001:df0:c20::/48 -exist
 add af_ipv6 2001:df0:d500::/48 -exist
 add af_ipv6 2001:df2:6380::/48 -exist
 add af_ipv6 2001:df2:7440::/48 -exist

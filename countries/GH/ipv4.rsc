@@ -38,6 +38,7 @@ add list="gh_ipv4" address=102.135.188.0/24
 add list="gh_ipv4" address=102.164.123.0/24
 add list="gh_ipv4" address=102.176.0.0/17
 add list="gh_ipv4" address=102.177.100.0/22
+add list="gh_ipv4" address=102.200.88.0/22
 add list="gh_ipv4" address=102.200.236.0/24
 add list="gh_ipv4" address=102.201.170.0/24
 add list="gh_ipv4" address=102.201.176.0/22

@@ -156,6 +156,7 @@ add list="za_ipv6" address=2c0f:1b80::/32
 add list="za_ipv6" address=2c0f:1ca0::/32
 add list="za_ipv6" address=2c0f:1d00::/32
 add list="za_ipv6" address=2c0f:1d40::/32
+add list="za_ipv6" address=2c0f:2020::/32
 add list="za_ipv6" address=2c0f:2040::/32
 add list="za_ipv6" address=2c0f:20c0::/32
 add list="za_ipv6" address=2c0f:2100::/32

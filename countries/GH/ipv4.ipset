@@ -37,6 +37,7 @@ add gh_ipv4 102.135.188.0/24 -exist
 add gh_ipv4 102.164.123.0/24 -exist
 add gh_ipv4 102.176.0.0/17 -exist
 add gh_ipv4 102.177.100.0/22 -exist
+add gh_ipv4 102.200.88.0/22 -exist
 add gh_ipv4 102.200.236.0/24 -exist
 add gh_ipv4 102.201.170.0/24 -exist
 add gh_ipv4 102.201.176.0/22 -exist

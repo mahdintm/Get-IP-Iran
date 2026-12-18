@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/ke
 # Data: https://netatlas.negincloud.com/json_lists/ke.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 385 | IPv6 prefixes: 187
+# IPv4 prefixes: 386 | IPv6 prefixes: 188
 /ip firewall address-list remove [/ip firewall address-list find list=KE]
 /ip firewall address-list
 :do { add address=41.57.96.0/20 list=KE} on-error={}
@@ -65,6 +65,7 @@
 :do { add address=102.200.8.0/22 list=KE} on-error={}
 :do { add address=102.200.12.0/24 list=KE} on-error={}
 :do { add address=102.200.14.0/24 list=KE} on-error={}
+:do { add address=102.200.92.0/22 list=KE} on-error={}
 :do { add address=102.200.108.0/22 list=KE} on-error={}
 :do { add address=102.200.112.0/21 list=KE} on-error={}
 :do { add address=102.200.132.0/22 list=KE} on-error={}
@@ -527,6 +528,7 @@
 :do { add address=2c0f:5ea0::/32 list=KE} on-error={}
 :do { add address=2c0f:5f20::/32 list=KE} on-error={}
 :do { add address=2c0f:5fc0::/32 list=KE} on-error={}
+:do { add address=2c0f:6020::/32 list=KE} on-error={}
 :do { add address=2c0f:6300::/32 list=KE} on-error={}
 :do { add address=2c0f:64c0::/32 list=KE} on-error={}
 :do { add address=2c0f:6980::/32 list=KE} on-error={}

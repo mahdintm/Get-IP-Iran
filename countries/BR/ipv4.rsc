@@ -1758,6 +1758,7 @@ add list="br_ipv4" address=138.121.204.0/22
 add list="br_ipv4" address=138.121.208.0/20
 add list="br_ipv4" address=138.121.224.0/22
 add list="br_ipv4" address=138.121.232.0/21
+add list="br_ipv4" address=138.121.244.0/22
 add list="br_ipv4" address=138.121.248.0/21
 add list="br_ipv4" address=138.122.0.0/22
 add list="br_ipv4" address=138.122.8.0/21

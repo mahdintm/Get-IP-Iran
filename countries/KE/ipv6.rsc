@@ -136,6 +136,7 @@ add list="ke_ipv6" address=2c0f:5e80::/32
 add list="ke_ipv6" address=2c0f:5ea0::/32
 add list="ke_ipv6" address=2c0f:5f20::/32
 add list="ke_ipv6" address=2c0f:5fc0::/32
+add list="ke_ipv6" address=2c0f:6020::/32
 add list="ke_ipv6" address=2c0f:6300::/32
 add list="ke_ipv6" address=2c0f:64c0::/32
 add list="ke_ipv6" address=2c0f:6980::/32

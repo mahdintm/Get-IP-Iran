@@ -318,6 +318,7 @@ add list="za_ipv4" address=102.182.0.0/16
 add list="za_ipv4" address=102.200.4.0/22
 add list="za_ipv4" address=102.200.20.0/22
 add list="za_ipv4" address=102.200.24.0/22
+add list="za_ipv4" address=102.200.96.0/22
 add list="za_ipv4" address=102.200.104.0/22
 add list="za_ipv4" address=102.200.124.0/23
 add list="za_ipv4" address=102.200.148.0/22

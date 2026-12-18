@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/za
 # Data: https://netatlas.negincloud.com/json_lists/za.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 1595 | IPv6 prefixes: 542
+# IPv4 prefixes: 1596 | IPv6 prefixes: 543
 /ip firewall address-list remove [/ip firewall address-list find list=ZA]
 /ip firewall address-list
 :do { add address=2.59.96.0/22 list=ZA} on-error={}
@@ -322,6 +322,7 @@
 :do { add address=102.200.4.0/22 list=ZA} on-error={}
 :do { add address=102.200.20.0/22 list=ZA} on-error={}
 :do { add address=102.200.24.0/22 list=ZA} on-error={}
+:do { add address=102.200.96.0/22 list=ZA} on-error={}
 :do { add address=102.200.104.0/22 list=ZA} on-error={}
 :do { add address=102.200.124.0/23 list=ZA} on-error={}
 :do { add address=102.200.148.0/22 list=ZA} on-error={}
@@ -1757,6 +1758,7 @@
 :do { add address=2c0f:1ca0::/32 list=ZA} on-error={}
 :do { add address=2c0f:1d00::/32 list=ZA} on-error={}
 :do { add address=2c0f:1d40::/32 list=ZA} on-error={}
+:do { add address=2c0f:2020::/32 list=ZA} on-error={}
 :do { add address=2c0f:2040::/32 list=ZA} on-error={}
 :do { add address=2c0f:20c0::/32 list=ZA} on-error={}
 :do { add address=2c0f:2100::/32 list=ZA} on-error={}

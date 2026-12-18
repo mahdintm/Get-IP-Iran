@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/gh
 # Data: https://netatlas.negincloud.com/json_lists/gh.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 153 | IPv6 prefixes: 56
+# IPv4 prefixes: 154 | IPv6 prefixes: 56
 /ip firewall address-list remove [/ip firewall address-list find list=GH]
 /ip firewall address-list
 :do { add address=41.66.192.0/18 list=GH} on-error={}
@@ -42,6 +42,7 @@
 :do { add address=102.164.123.0/24 list=GH} on-error={}
 :do { add address=102.176.0.0/17 list=GH} on-error={}
 :do { add address=102.177.100.0/22 list=GH} on-error={}
+:do { add address=102.200.88.0/22 list=GH} on-error={}
 :do { add address=102.200.236.0/24 list=GH} on-error={}
 :do { add address=102.201.170.0/24 list=GH} on-error={}
 :do { add address=102.201.176.0/22 list=GH} on-error={}

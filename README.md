@@ -1,5 +1,7 @@
 # 🌐 NetAtlas Country IP Lists — IPv4 & IPv6
 
+![NetAtlas — Global IP & ASN Atlas](docs/netatlas-hero-banner.jpg)
+
 [![Download Portal](https://img.shields.io/badge/Download-All%20countries-089f94?style=for-the-badge)](https://mahdintm.github.io/netatlas-country-ip-lists/)
 [![Source](https://img.shields.io/badge/Data%20source-NetAtlas-0c8b9b?style=for-the-badge)](https://netatlas.negincloud.com/downloads)
 [![NeginCloud](https://img.shields.io/badge/Powered%20by-NeginCloud-15283A?style=for-the-badge)](https://negincloud.com/)
@@ -60,9 +62,23 @@ No external Python libraries required. Generated files normalize addresses and d
 
 ## Source and credits
 
+![NetAtlas Daily Auto-Sync Architecture](docs/netatlas-architecture-flow.jpg)
+
 - [NetAtlas official download catalog](https://netatlas.negincloud.com/downloads)
-- [NetAtlas website](https://netatlas.negincloud.com/)
-- [NeginCloud](https://negincloud.com/)
+- [NetAtlas Iran IP ranges for MikroTik (فارسی)](https://netatlas.negincloud.com/fa/downloads/ir)
+- [Global ASN & BGP Lookup (123,000+ ASNs)](https://netatlas.negincloud.com/asn-lookup)
+- [IP Address Lookup](https://netatlas.negincloud.com/lookup) · [What Is My IP](https://netatlas.negincloud.com/my-ip)
+- [NeginCloud (AS218724)](https://netatlas.negincloud.com/lookup/as/218724) · [negincloud.com](https://negincloud.com/)
 - [Maintainer](https://github.com/mahdintm)
+
+## 🇮🇷 راهنمای فارسی (دانلود رنج آی‌پی ایران برای میکروتیک، فورتی‌گیت و لینوکس)
+
+تمام لیست‌های این ریپو هر روز به‌صورت خودکار از سرویس رایگان **[نت‌اطلس (NetAtlas)](https://netatlas.negincloud.com/fa)** همگام‌سازی می‌شوند (داده مستقیم از RIPE NCC، APNIC، ARIN، AFRINIC و LACNIC):
+
+- **[دانلود رنج آی‌پی ایران برای میکروتیک (RouterOS / FortiGate / ipset / nftables)](https://netatlas.negincloud.com/fa/downloads/ir)**
+- **[فهرست کامل شبکه‌های ایران (۸۶۳ شماره AS)](https://netatlas.negincloud.com/fa/asn-lookup/ir/1)**
+- **[ابزار جستجوی آی‌پی و شماره AS (بیش از ۱۲۳ هزار شبکه)](https://netatlas.negincloud.com/fa/asn-lookup)**
+- **[پروفایل شبکه نگین‌کلاد — AS218724](https://netatlas.negincloud.com/fa/lookup/as/218724)**
+- **[آی‌پی من چیست؟](https://netatlas.negincloud.com/fa/my-ip)**
 
 Formerly Get-IP-Iran; the original root list.rsc continues to provide Iran's combined RouterOS list.

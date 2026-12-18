@@ -115,7 +115,7 @@ add am_ipv4 146.19.140.0/24 -exist
 add am_ipv4 148.52.128.0/19 -exist
 add am_ipv4 150.251.46.0/23 -exist
 add am_ipv4 157.228.64.0/21 -exist
-add am_ipv4 157.228.100.0/22 -exist
+add am_ipv4 157.228.102.0/23 -exist
 add am_ipv4 157.228.104.0/21 -exist
 add am_ipv4 159.200.96.0/19 -exist
 add am_ipv4 159.200.203.0/24 -exist

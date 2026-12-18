@@ -649,6 +649,7 @@ add list="nz_ipv4" address=157.10.165.0/24
 add list="nz_ipv4" address=157.20.64.0/24
 add list="nz_ipv4" address=157.85.112.0/20
 add list="nz_ipv4" address=157.119.60.0/22
+add list="nz_ipv4" address=157.173.64.0/23
 add list="nz_ipv4" address=158.120.80.0/21
 add list="nz_ipv4" address=158.140.224.0/20
 add list="nz_ipv4" address=158.140.240.0/21

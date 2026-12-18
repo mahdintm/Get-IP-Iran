@@ -784,7 +784,6 @@ add list="ua_ipv4" address=91.223.103.0/24
 add list="ua_ipv4" address=91.223.110.0/24
 add list="ua_ipv4" address=91.223.112.0/24
 add list="ua_ipv4" address=91.223.122.0/24
-add list="ua_ipv4" address=91.223.127.0/24
 add list="ua_ipv4" address=91.223.136.0/24
 add list="ua_ipv4" address=91.223.149.0/24
 add list="ua_ipv4" address=91.223.152.0/24

@@ -402,6 +402,7 @@ add list="ch_ipv4" address=87.58.64.0/18
 add list="ch_ipv4" address=87.102.128.0/17
 add list="ch_ipv4" address=87.117.70.0/23
 add list="ch_ipv4" address=87.117.120.0/21
+add list="ch_ipv4" address=87.232.192.0/24
 add list="ch_ipv4" address=87.236.178.0/23
 add list="ch_ipv4" address=87.236.200.0/21
 add list="ch_ipv4" address=87.237.168.0/21

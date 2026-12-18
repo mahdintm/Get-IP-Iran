@@ -569,6 +569,7 @@ add list="pl_ipv4" address=87.101.32.0/20
 add list="pl_ipv4" address=87.101.64.0/20
 add list="pl_ipv4" address=87.105.0.0/16
 add list="pl_ipv4" address=87.116.192.0/18
+add list="pl_ipv4" address=87.192.222.0/23
 add list="pl_ipv4" address=87.199.0.0/18
 add list="pl_ipv4" address=87.199.64.0/19
 add list="pl_ipv4" address=87.199.108.0/22

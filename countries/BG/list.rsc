@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/bg
 # Data: https://netatlas.negincloud.com/json_lists/bg.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 1350 | IPv6 prefixes: 265
+# IPv4 prefixes: 1350 | IPv6 prefixes: 266
 /ip firewall address-list remove [/ip firewall address-list find list=BG]
 /ip firewall address-list
 :do { add address=2.56.12.0/22 list=BG} on-error={}
@@ -1618,6 +1618,7 @@
 :do { add address=2a14:2980::/29 list=BG} on-error={}
 :do { add address=2a14:3200::/32 list=BG} on-error={}
 :do { add address=2a14:44c0::/29 list=BG} on-error={}
+:do { add address=2a14:5600::/29 list=BG} on-error={}
 :do { add address=2a14:6600::/29 list=BG} on-error={}
 :do { add address=2a14:cd00::/29 list=BG} on-error={}
 :do { add address=2a14:e100::/30 list=BG} on-error={}

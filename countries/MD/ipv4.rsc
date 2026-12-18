@@ -337,6 +337,7 @@ add list="md_ipv4" address=195.216.156.0/22
 add list="md_ipv4" address=195.216.248.0/24
 add list="md_ipv4" address=195.226.210.0/24
 add list="md_ipv4" address=206.15.48.0/20
+add list="md_ipv4" address=206.187.128.0/18
 add list="md_ipv4" address=212.0.192.0/19
 add list="md_ipv4" address=212.6.48.0/24
 add list="md_ipv4" address=212.28.64.0/19

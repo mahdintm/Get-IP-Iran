@@ -99,7 +99,6 @@ add list="sk_ipv6" address=2a07:3f80::/29
 add list="sk_ipv6" address=2a07:7d40::/29
 add list="sk_ipv6" address=2a07:83c0::/29
 add list="sk_ipv6" address=2a07:9140::/29
-add list="sk_ipv6" address=2a07:9e40::/29
 add list="sk_ipv6" address=2a07:c380::/29
 add list="sk_ipv6" address=2a07:db40::/29
 add list="sk_ipv6" address=2a09:6c0::/29

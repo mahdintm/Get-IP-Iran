@@ -3049,7 +3049,6 @@ add list="nl_ipv4" address=185.58.56.0/22
 add list="nl_ipv4" address=185.58.148.0/22
 add list="nl_ipv4" address=185.58.236.0/22
 add list="nl_ipv4" address=185.59.36.0/22
-add list="nl_ipv4" address=185.60.60.0/22
 add list="nl_ipv4" address=185.60.156.0/22
 add list="nl_ipv4" address=185.60.252.0/22
 add list="nl_ipv4" address=185.61.52.0/22

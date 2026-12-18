@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/pl
 # Data: https://netatlas.negincloud.com/json_lists/pl.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 3964 | IPv6 prefixes: 985
+# IPv4 prefixes: 3965 | IPv6 prefixes: 985
 /ip firewall address-list remove [/ip firewall address-list find list=PL]
 /ip firewall address-list
 :do { add address=2.56.68.0/22 list=PL} on-error={}
@@ -573,6 +573,7 @@
 :do { add address=87.101.64.0/20 list=PL} on-error={}
 :do { add address=87.105.0.0/16 list=PL} on-error={}
 :do { add address=87.116.192.0/18 list=PL} on-error={}
+:do { add address=87.192.222.0/23 list=PL} on-error={}
 :do { add address=87.199.0.0/18 list=PL} on-error={}
 :do { add address=87.199.64.0/19 list=PL} on-error={}
 :do { add address=87.199.108.0/22 list=PL} on-error={}

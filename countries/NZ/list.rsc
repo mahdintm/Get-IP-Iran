@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/nz
 # Data: https://netatlas.negincloud.com/json_lists/nz.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 1273 | IPv6 prefixes: 422
+# IPv4 prefixes: 1274 | IPv6 prefixes: 422
 /ip firewall address-list remove [/ip firewall address-list find list=NZ]
 /ip firewall address-list
 :do { add address=14.1.32.0/19 list=NZ} on-error={}
@@ -653,6 +653,7 @@
 :do { add address=157.20.64.0/24 list=NZ} on-error={}
 :do { add address=157.85.112.0/20 list=NZ} on-error={}
 :do { add address=157.119.60.0/22 list=NZ} on-error={}
+:do { add address=157.173.64.0/23 list=NZ} on-error={}
 :do { add address=158.120.80.0/21 list=NZ} on-error={}
 :do { add address=158.140.224.0/20 list=NZ} on-error={}
 :do { add address=158.140.240.0/21 list=NZ} on-error={}

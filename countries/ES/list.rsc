@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/es
 # Data: https://netatlas.negincloud.com/json_lists/es.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 3444 | IPv6 prefixes: 885
+# IPv4 prefixes: 3444 | IPv6 prefixes: 884
 /ip firewall address-list remove [/ip firewall address-list find list=ES]
 /ip firewall address-list
 :do { add address=2.56.64.0/22 list=ES} on-error={}
@@ -3483,7 +3483,6 @@
 :do { add address=2001:67c:f20::/48 list=ES} on-error={}
 :do { add address=2001:67c:1148::/48 list=ES} on-error={}
 :do { add address=2001:67c:11b4::/48 list=ES} on-error={}
-:do { add address=2001:67c:11e0::/48 list=ES} on-error={}
 :do { add address=2001:67c:137c::/48 list=ES} on-error={}
 :do { add address=2001:67c:1714::/48 list=ES} on-error={}
 :do { add address=2001:67c:195c::/48 list=ES} on-error={}

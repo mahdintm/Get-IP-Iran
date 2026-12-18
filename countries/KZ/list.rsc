@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/kz
 # Data: https://netatlas.negincloud.com/json_lists/kz.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 619 | IPv6 prefixes: 96
+# IPv4 prefixes: 621 | IPv6 prefixes: 96
 /ip firewall address-list remove [/ip firewall address-list find list=KZ]
 /ip firewall address-list
 :do { add address=2.57.96.0/22 list=KZ} on-error={}
@@ -82,6 +82,7 @@
 :do { add address=77.73.128.0/21 list=KZ} on-error={}
 :do { add address=77.74.64.0/21 list=KZ} on-error={}
 :do { add address=77.81.177.0/24 list=KZ} on-error={}
+:do { add address=77.92.64.0/19 list=KZ} on-error={}
 :do { add address=77.94.3.0/24 list=KZ} on-error={}
 :do { add address=77.94.4.0/22 list=KZ} on-error={}
 :do { add address=77.94.8.0/21 list=KZ} on-error={}
@@ -345,6 +346,7 @@
 :do { add address=164.40.234.0/24 list=KZ} on-error={}
 :do { add address=164.138.40.0/21 list=KZ} on-error={}
 :do { add address=173.244.144.0/20 list=KZ} on-error={}
+:do { add address=174.128.220.0/22 list=KZ} on-error={}
 :do { add address=176.64.0.0/16 list=KZ} on-error={}
 :do { add address=176.98.192.0/20 list=KZ} on-error={}
 :do { add address=176.98.224.0/20 list=KZ} on-error={}

@@ -869,6 +869,7 @@ add ch_ipv6 2a14:4fc0::/32 -exist
 add ch_ipv6 2a14:5040::/29 -exist
 add ch_ipv6 2a14:5300::/32 -exist
 add ch_ipv6 2a14:5440::/29 -exist
+add ch_ipv6 2a14:5a00::/29 -exist
 add ch_ipv6 2a14:6640::/29 -exist
 add ch_ipv6 2a14:6d40::/29 -exist
 add ch_ipv6 2a14:8080::/29 -exist

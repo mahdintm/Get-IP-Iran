@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/md
 # Data: https://netatlas.negincloud.com/json_lists/md.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 346 | IPv6 prefixes: 197
+# IPv4 prefixes: 347 | IPv6 prefixes: 197
 /ip firewall address-list remove [/ip firewall address-list find list=MD]
 /ip firewall address-list
 :do { add address=2.57.152.0/22 list=MD} on-error={}
@@ -341,6 +341,7 @@
 :do { add address=195.216.248.0/24 list=MD} on-error={}
 :do { add address=195.226.210.0/24 list=MD} on-error={}
 :do { add address=206.15.48.0/20 list=MD} on-error={}
+:do { add address=206.187.128.0/18 list=MD} on-error={}
 :do { add address=212.0.192.0/19 list=MD} on-error={}
 :do { add address=212.6.48.0/24 list=MD} on-error={}
 :do { add address=212.28.64.0/19 list=MD} on-error={}

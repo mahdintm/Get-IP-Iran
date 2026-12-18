@@ -249,7 +249,6 @@ add list="sk_ipv4" address=185.152.28.0/22
 add list="sk_ipv4" address=185.152.112.0/22
 add list="sk_ipv4" address=185.152.196.0/22
 add list="sk_ipv4" address=185.155.48.0/22
-add list="sk_ipv4" address=185.156.128.0/22
 add list="sk_ipv4" address=185.160.108.0/22
 add list="sk_ipv4" address=185.161.172.0/22
 add list="sk_ipv4" address=185.162.76.0/22

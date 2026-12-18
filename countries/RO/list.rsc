@@ -1234,7 +1234,7 @@
 :do { add address=93.113.156.0/23 list=RO} on-error={}
 :do { add address=93.113.158.0/24 list=RO} on-error={}
 :do { add address=93.113.168.0/23 list=RO} on-error={}
-:do { add address=93.113.172.0/23 list=RO} on-error={}
+:do { add address=93.113.173.0/24 list=RO} on-error={}
 :do { add address=93.113.174.0/24 list=RO} on-error={}
 :do { add address=93.113.176.0/21 list=RO} on-error={}
 :do { add address=93.113.192.0/21 list=RO} on-error={}

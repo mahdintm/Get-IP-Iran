@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/sk
 # Data: https://netatlas.negincloud.com/json_lists/sk.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 413 | IPv6 prefixes: 146
+# IPv4 prefixes: 412 | IPv6 prefixes: 145
 /ip firewall address-list remove [/ip firewall address-list find list=SK]
 /ip firewall address-list
 :do { add address=2.57.64.0/22 list=SK} on-error={}
@@ -253,7 +253,6 @@
 :do { add address=185.152.112.0/22 list=SK} on-error={}
 :do { add address=185.152.196.0/22 list=SK} on-error={}
 :do { add address=185.155.48.0/22 list=SK} on-error={}
-:do { add address=185.156.128.0/22 list=SK} on-error={}
 :do { add address=185.160.108.0/22 list=SK} on-error={}
 :do { add address=185.161.172.0/22 list=SK} on-error={}
 :do { add address=185.162.76.0/22 list=SK} on-error={}
@@ -518,7 +517,6 @@
 :do { add address=2a07:7d40::/29 list=SK} on-error={}
 :do { add address=2a07:83c0::/29 list=SK} on-error={}
 :do { add address=2a07:9140::/29 list=SK} on-error={}
-:do { add address=2a07:9e40::/29 list=SK} on-error={}
 :do { add address=2a07:c380::/29 list=SK} on-error={}
 :do { add address=2a07:db40::/29 list=SK} on-error={}
 :do { add address=2a09:6c0::/29 list=SK} on-error={}

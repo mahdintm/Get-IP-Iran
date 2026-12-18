@@ -4607,6 +4607,7 @@ add list="ru_ipv4" address=157.228.73.0/24
 add list="ru_ipv4" address=157.228.76.0/22
 add list="ru_ipv4" address=157.228.80.0/22
 add list="ru_ipv4" address=157.228.96.0/22
+add list="ru_ipv4" address=157.228.100.0/23
 add list="ru_ipv4" address=158.46.0.0/16
 add list="ru_ipv4" address=158.58.128.0/21
 add list="ru_ipv4" address=158.160.0.0/16

@@ -33,7 +33,6 @@ add list="es_ipv6" address=2001:67c:c40::/48
 add list="es_ipv6" address=2001:67c:f20::/48
 add list="es_ipv6" address=2001:67c:1148::/48
 add list="es_ipv6" address=2001:67c:11b4::/48
-add list="es_ipv6" address=2001:67c:11e0::/48
 add list="es_ipv6" address=2001:67c:137c::/48
 add list="es_ipv6" address=2001:67c:1714::/48
 add list="es_ipv6" address=2001:67c:195c::/48

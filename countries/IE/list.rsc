@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/ie
 # Data: https://netatlas.negincloud.com/json_lists/ie.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 721 | IPv6 prefixes: 214
+# IPv4 prefixes: 724 | IPv6 prefixes: 214
 /ip firewall address-list remove [/ip firewall address-list find list=IE]
 /ip firewall address-list
 :do { add address=2.57.24.0/22 list=IE} on-error={}
@@ -185,11 +185,14 @@
 :do { add address=87.192.80.0/24 list=IE} on-error={}
 :do { add address=87.192.82.0/23 list=IE} on-error={}
 :do { add address=87.192.84.0/22 list=IE} on-error={}
-:do { add address=87.192.216.0/21 list=IE} on-error={}
+:do { add address=87.192.216.0/22 list=IE} on-error={}
+:do { add address=87.192.220.0/23 list=IE} on-error={}
 :do { add address=87.198.0.0/16 list=IE} on-error={}
 :do { add address=87.232.0.0/18 list=IE} on-error={}
 :do { add address=87.232.128.0/21 list=IE} on-error={}
-:do { add address=87.232.192.0/21 list=IE} on-error={}
+:do { add address=87.232.193.0/24 list=IE} on-error={}
+:do { add address=87.232.194.0/23 list=IE} on-error={}
+:do { add address=87.232.196.0/22 list=IE} on-error={}
 :do { add address=87.232.224.0/24 list=IE} on-error={}
 :do { add address=87.232.228.0/22 list=IE} on-error={}
 :do { add address=87.232.250.0/23 list=IE} on-error={}

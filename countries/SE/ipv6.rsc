@@ -72,6 +72,7 @@ add list="se_ipv6" address=2001:678:1400::/48
 add list="se_ipv6" address=2001:678:1428::/48
 add list="se_ipv6" address=2001:678:142c::/48
 add list="se_ipv6" address=2001:678:1430::/48
+add list="se_ipv6" address=2001:678:1488::/48
 add list="se_ipv6" address=2001:67c:1c::/48
 add list="se_ipv6" address=2001:67c:3c::/48
 add list="se_ipv6" address=2001:67c:d8::/48

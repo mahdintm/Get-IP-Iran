@@ -181,11 +181,14 @@ add list="ie_ipv4" address=87.192.64.0/20
 add list="ie_ipv4" address=87.192.80.0/24
 add list="ie_ipv4" address=87.192.82.0/23
 add list="ie_ipv4" address=87.192.84.0/22
-add list="ie_ipv4" address=87.192.216.0/21
+add list="ie_ipv4" address=87.192.216.0/22
+add list="ie_ipv4" address=87.192.220.0/23
 add list="ie_ipv4" address=87.198.0.0/16
 add list="ie_ipv4" address=87.232.0.0/18
 add list="ie_ipv4" address=87.232.128.0/21
-add list="ie_ipv4" address=87.232.192.0/21
+add list="ie_ipv4" address=87.232.193.0/24
+add list="ie_ipv4" address=87.232.194.0/23
+add list="ie_ipv4" address=87.232.196.0/22
 add list="ie_ipv4" address=87.232.224.0/24
 add list="ie_ipv4" address=87.232.228.0/22
 add list="ie_ipv4" address=87.232.250.0/23

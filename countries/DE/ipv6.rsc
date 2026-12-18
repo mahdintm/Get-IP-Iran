@@ -1789,7 +1789,7 @@ add list="de_ipv6" address=2a05:cc00::/29
 add list="de_ipv6" address=2a05:cec0::/29
 add list="de_ipv6" address=2a05:cf00::/29
 add list="de_ipv6" address=2a05:cf40::/29
-add list="de_ipv6" address=2a05:d4c0::/32
+add list="de_ipv6" address=2a05:d4c0::/29
 add list="de_ipv6" address=2a05:d500::/29
 add list="de_ipv6" address=2a05:d580::/29
 add list="de_ipv6" address=2a05:d880::/29
@@ -1992,6 +1992,7 @@ add list="de_ipv6" address=2a07:9b40::/29
 add list="de_ipv6" address=2a07:9c40::/29
 add list="de_ipv6" address=2a07:9d80::/29
 add list="de_ipv6" address=2a07:9e00::/29
+add list="de_ipv6" address=2a07:9e40::/29
 add list="de_ipv6" address=2a07:9f40::/29
 add list="de_ipv6" address=2a07:9f80::/29
 add list="de_ipv6" address=2a07:a100::/29

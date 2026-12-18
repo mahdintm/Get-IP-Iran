@@ -655,6 +655,7 @@ add list="cz_ipv4" address=147.228.0.0/14
 add list="cz_ipv4" address=147.251.0.0/16
 add list="cz_ipv4" address=148.59.93.0/24
 add list="cz_ipv4" address=149.62.144.0/21
+add list="cz_ipv4" address=149.170.152.0/21
 add list="cz_ipv4" address=149.255.64.0/19
 add list="cz_ipv4" address=150.237.92.0/23
 add list="cz_ipv4" address=150.251.48.0/24

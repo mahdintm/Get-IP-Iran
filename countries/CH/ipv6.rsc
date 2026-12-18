@@ -870,6 +870,7 @@ add list="ch_ipv6" address=2a14:4fc0::/32
 add list="ch_ipv6" address=2a14:5040::/29
 add list="ch_ipv6" address=2a14:5300::/32
 add list="ch_ipv6" address=2a14:5440::/29
+add list="ch_ipv6" address=2a14:5a00::/29
 add list="ch_ipv6" address=2a14:6640::/29
 add list="ch_ipv6" address=2a14:6d40::/29
 add list="ch_ipv6" address=2a14:8080::/29

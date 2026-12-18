@@ -32,7 +32,6 @@ add es_ipv6 2001:67c:c40::/48 -exist
 add es_ipv6 2001:67c:f20::/48 -exist
 add es_ipv6 2001:67c:1148::/48 -exist
 add es_ipv6 2001:67c:11b4::/48 -exist
-add es_ipv6 2001:67c:11e0::/48 -exist
 add es_ipv6 2001:67c:137c::/48 -exist
 add es_ipv6 2001:67c:1714::/48 -exist
 add es_ipv6 2001:67c:195c::/48 -exist

@@ -641,7 +641,6 @@ add list="nl_ipv6" address=2a02:5aa0::/32
 add list="nl_ipv6" address=2a02:5ec0::/32
 add list="nl_ipv6" address=2a02:6460::/32
 add list="nl_ipv6" address=2a02:6a60::/32
-add list="nl_ipv6" address=2a02:7220::/32
 add list="nl_ipv6" address=2a02:7820::/32
 add list="nl_ipv6" address=2a02:7840::/29
 add list="nl_ipv6" address=2a02:7c20::/32

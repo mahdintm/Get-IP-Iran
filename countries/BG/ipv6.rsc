@@ -262,6 +262,7 @@ add list="bg_ipv6" address=2a13:f200::/29
 add list="bg_ipv6" address=2a14:2980::/29
 add list="bg_ipv6" address=2a14:3200::/32
 add list="bg_ipv6" address=2a14:44c0::/29
+add list="bg_ipv6" address=2a14:5600::/29
 add list="bg_ipv6" address=2a14:6600::/29
 add list="bg_ipv6" address=2a14:cd00::/29
 add list="bg_ipv6" address=2a14:e100::/30

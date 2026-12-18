@@ -1230,7 +1230,7 @@ add list="ro_ipv4" address=93.113.152.0/22
 add list="ro_ipv4" address=93.113.156.0/23
 add list="ro_ipv4" address=93.113.158.0/24
 add list="ro_ipv4" address=93.113.168.0/23
-add list="ro_ipv4" address=93.113.172.0/23
+add list="ro_ipv4" address=93.113.173.0/24
 add list="ro_ipv4" address=93.113.174.0/24
 add list="ro_ipv4" address=93.113.176.0/21
 add list="ro_ipv4" address=93.113.192.0/21

@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/pt
 # Data: https://netatlas.negincloud.com/json_lists/pt.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 406 | IPv6 prefixes: 120
+# IPv4 prefixes: 406 | IPv6 prefixes: 119
 /ip firewall address-list remove [/ip firewall address-list find list=PT]
 /ip firewall address-list
 :do { add address=2.80.0.0/14 list=PT} on-error={}
@@ -519,7 +519,6 @@
 :do { add address=2a10:ee40::/29 list=PT} on-error={}
 :do { add address=2a11:c00::/29 list=PT} on-error={}
 :do { add address=2a11:6740::/29 list=PT} on-error={}
-:do { add address=2a11:9ec0::/29 list=PT} on-error={}
 :do { add address=2a11:bd80::/30 list=PT} on-error={}
 :do { add address=2a11:e740::/32 list=PT} on-error={}
 :do { add address=2a12:26c0::/29 list=PT} on-error={}

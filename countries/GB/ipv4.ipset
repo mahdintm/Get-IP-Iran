@@ -1142,7 +1142,6 @@ add gb_ipv4 77.86.0.0/17 -exist
 add gb_ipv4 77.87.144.0/21 -exist
 add gb_ipv4 77.89.128.0/18 -exist
 add gb_ipv4 77.91.248.0/21 -exist
-add gb_ipv4 77.92.64.0/19 -exist
 add gb_ipv4 77.93.128.0/19 -exist
 add gb_ipv4 77.95.32.0/21 -exist
 add gb_ipv4 77.95.112.0/22 -exist
@@ -3249,7 +3248,6 @@ add gb_ipv4 136.148.32.0/19 -exist
 add gb_ipv4 136.148.96.0/19 -exist
 add gb_ipv4 136.148.144.0/20 -exist
 add gb_ipv4 136.148.164.0/22 -exist
-add gb_ipv4 136.148.168.0/22 -exist
 add gb_ipv4 136.148.177.0/24 -exist
 add gb_ipv4 136.148.178.0/23 -exist
 add gb_ipv4 136.148.180.0/22 -exist
@@ -3490,7 +3488,6 @@ add gb_ipv4 149.170.128.0/20 -exist
 add gb_ipv4 149.170.147.0/24 -exist
 add gb_ipv4 149.170.149.0/24 -exist
 add gb_ipv4 149.170.150.0/24 -exist
-add gb_ipv4 149.170.152.0/21 -exist
 add gb_ipv4 149.170.160.0/20 -exist
 add gb_ipv4 149.170.184.0/21 -exist
 add gb_ipv4 149.170.192.0/21 -exist
@@ -3637,7 +3634,7 @@ add gb_ipv4 157.172.0.0/16 -exist
 add gb_ipv4 157.173.34.0/23 -exist
 add gb_ipv4 157.173.40.0/21 -exist
 add gb_ipv4 157.173.48.0/20 -exist
-add gb_ipv4 157.173.64.0/22 -exist
+add gb_ipv4 157.173.66.0/23 -exist
 add gb_ipv4 157.173.224.0/19 -exist
 add gb_ipv4 157.176.0.0/16 -exist
 add gb_ipv4 157.203.0.0/16 -exist

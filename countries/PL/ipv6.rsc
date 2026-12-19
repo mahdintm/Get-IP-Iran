@@ -678,7 +678,6 @@ add list="pl_ipv6" address=2a0a:4ac0::/29
 add list="pl_ipv6" address=2a0a:6340::/29
 add list="pl_ipv6" address=2a0a:6e80::/29
 add list="pl_ipv6" address=2a0a:7080::/29
-add list="pl_ipv6" address=2a0a:7b80::/29
 add list="pl_ipv6" address=2a0a:8140::/32
 add list="pl_ipv6" address=2a0a:8240::/29
 add list="pl_ipv6" address=2a0a:a080::/29

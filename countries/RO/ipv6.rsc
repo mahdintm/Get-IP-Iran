@@ -127,7 +127,6 @@ add list="ro_ipv6" address=2a03:fa80::/32
 add list="ro_ipv6" address=2a04:12c0::/29
 add list="ro_ipv6" address=2a04:2040::/29
 add list="ro_ipv6" address=2a04:2400::/27
-add list="ro_ipv6" address=2a04:2b80::/29
 add list="ro_ipv6" address=2a04:5280::/29
 add list="ro_ipv6" address=2a04:6c80::/29
 add list="ro_ipv6" address=2a04:9dc0::/29
@@ -172,7 +171,6 @@ add list="ro_ipv6" address=2a09:b80::/29
 add list="ro_ipv6" address=2a09:1340::/29
 add list="ro_ipv6" address=2a09:1400::/29
 add list="ro_ipv6" address=2a09:4080::/29
-add list="ro_ipv6" address=2a09:4200::/29
 add list="ro_ipv6" address=2a09:5c40::/29
 add list="ro_ipv6" address=2a09:7740::/29
 add list="ro_ipv6" address=2a09:aec0::/29
@@ -224,7 +222,6 @@ add list="ro_ipv6" address=2a0e:51c0::/29
 add list="ro_ipv6" address=2a0e:8100::/29
 add list="ro_ipv6" address=2a0e:8180::/29
 add list="ro_ipv6" address=2a0e:8e00::/29
-add list="ro_ipv6" address=2a0e:9140::/29
 add list="ro_ipv6" address=2a0e:9300::/29
 add list="ro_ipv6" address=2a0e:d000::/29
 add list="ro_ipv6" address=2a0e:d480::/29

@@ -50,6 +50,7 @@ add be_ipv4 45.138.168.0/22 -exist
 add be_ipv4 45.148.49.0/24 -exist
 add be_ipv4 45.149.64.0/23 -exist
 add be_ipv4 45.149.96.0/22 -exist
+add be_ipv4 45.149.240.0/24 -exist
 add be_ipv4 45.152.68.0/22 -exist
 add be_ipv4 45.152.80.0/22 -exist
 add be_ipv4 45.153.152.0/22 -exist
@@ -553,6 +554,7 @@ add be_ipv4 185.213.64.0/22 -exist
 add be_ipv4 185.213.121.0/24 -exist
 add be_ipv4 185.214.4.0/22 -exist
 add be_ipv4 185.217.63.0/24 -exist
+add be_ipv4 185.218.136.0/24 -exist
 add be_ipv4 185.219.96.0/22 -exist
 add be_ipv4 185.221.184.0/22 -exist
 add be_ipv4 185.223.224.0/22 -exist

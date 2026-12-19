@@ -750,7 +750,6 @@ add list="ch_ipv6" address=2a0e:8f00::/29
 add list="ch_ipv6" address=2a0e:97c0::/29
 add list="ch_ipv6" address=2a0e:9e00::/29
 add list="ch_ipv6" address=2a0e:a400::/29
-add list="ch_ipv6" address=2a0e:af00::/29
 add list="ch_ipv6" address=2a0e:b100::/29
 add list="ch_ipv6" address=2a0e:b580::/29
 add list="ch_ipv6" address=2a0e:b8c0::/29
@@ -763,7 +762,6 @@ add list="ch_ipv6" address=2a0e:f0c0::/29
 add list="ch_ipv6" address=2a0e:f680::/29
 add list="ch_ipv6" address=2a0f:680::/29
 add list="ch_ipv6" address=2a0f:1b00::/29
-add list="ch_ipv6" address=2a0f:3d00::/29
 add list="ch_ipv6" address=2a0f:4c40::/29
 add list="ch_ipv6" address=2a0f:4c80::/29
 add list="ch_ipv6" address=2a0f:5440::/29

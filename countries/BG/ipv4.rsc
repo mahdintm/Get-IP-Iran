@@ -109,7 +109,6 @@ add list="bg_ipv4" address=45.142.128.0/22
 add list="bg_ipv4" address=45.144.154.0/23
 add list="bg_ipv4" address=45.146.140.0/22
 add list="bg_ipv4" address=45.149.234.0/23
-add list="bg_ipv4" address=45.149.240.0/24
 add list="bg_ipv4" address=45.149.242.0/23
 add list="bg_ipv4" address=45.151.89.0/24
 add list="bg_ipv4" address=45.151.91.0/24
@@ -948,7 +947,8 @@ add list="bg_ipv4" address=185.217.38.0/24
 add list="bg_ipv4" address=185.217.240.0/22
 add list="bg_ipv4" address=185.218.64.0/22
 add list="bg_ipv4" address=185.218.84.0/22
-add list="bg_ipv4" address=185.218.136.0/22
+add list="bg_ipv4" address=185.218.137.0/24
+add list="bg_ipv4" address=185.218.138.0/23
 add list="bg_ipv4" address=185.219.68.0/22
 add list="bg_ipv4" address=185.219.124.0/24
 add list="bg_ipv4" address=185.221.32.0/22

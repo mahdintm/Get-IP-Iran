@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/be
 # Data: https://netatlas.negincloud.com/json_lists/be.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 931 | IPv6 prefixes: 329
+# IPv4 prefixes: 933 | IPv6 prefixes: 329
 /ip firewall address-list remove [/ip firewall address-list find list=BE]
 /ip firewall address-list
 :do { add address=2.56.171.0/24 list=BE} on-error={}
@@ -55,6 +55,7 @@
 :do { add address=45.148.49.0/24 list=BE} on-error={}
 :do { add address=45.149.64.0/23 list=BE} on-error={}
 :do { add address=45.149.96.0/22 list=BE} on-error={}
+:do { add address=45.149.240.0/24 list=BE} on-error={}
 :do { add address=45.152.68.0/22 list=BE} on-error={}
 :do { add address=45.152.80.0/22 list=BE} on-error={}
 :do { add address=45.153.152.0/22 list=BE} on-error={}
@@ -558,6 +559,7 @@
 :do { add address=185.213.121.0/24 list=BE} on-error={}
 :do { add address=185.214.4.0/22 list=BE} on-error={}
 :do { add address=185.217.63.0/24 list=BE} on-error={}
+:do { add address=185.218.136.0/24 list=BE} on-error={}
 :do { add address=185.219.96.0/22 list=BE} on-error={}
 :do { add address=185.221.184.0/22 list=BE} on-error={}
 :do { add address=185.223.224.0/22 list=BE} on-error={}

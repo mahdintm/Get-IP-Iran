@@ -17,7 +17,6 @@ add list="li_ipv4" address=85.31.152.0/21
 add list="li_ipv4" address=88.82.96.0/19
 add list="li_ipv4" address=89.248.144.0/20
 add list="li_ipv4" address=91.207.130.0/23
-add list="li_ipv4" address=91.217.207.0/24
 add list="li_ipv4" address=91.232.229.0/24
 add list="li_ipv4" address=130.43.168.0/24
 add list="li_ipv4" address=149.255.176.0/21

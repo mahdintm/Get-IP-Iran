@@ -3603,14 +3603,13 @@ add us_ipv4 51.128.0.0/15 -exist
 add us_ipv4 51.131.0.0/16 -exist
 add us_ipv4 51.134.0.0/16 -exist
 add us_ipv4 51.139.0.0/16 -exist
-add us_ipv4 51.150.0.0/15 -exist
+add us_ipv4 51.150.0.0/16 -exist
 add us_ipv4 51.152.0.0/15 -exist
 add us_ipv4 51.156.0.0/15 -exist
 add us_ipv4 51.160.0.0/16 -exist
 add us_ipv4 51.164.0.0/14 -exist
 add us_ipv4 51.168.0.0/15 -exist
 add us_ipv4 51.176.0.0/15 -exist
-add us_ipv4 51.180.0.0/15 -exist
 add us_ipv4 51.184.0.0/15 -exist
 add us_ipv4 51.188.0.0/15 -exist
 add us_ipv4 51.192.0.0/15 -exist
@@ -12540,7 +12539,6 @@ add us_ipv4 159.188.0.0/15 -exist
 add us_ipv4 159.191.0.0/16 -exist
 add us_ipv4 159.197.128.0/17 -exist
 add us_ipv4 159.198.0.0/15 -exist
-add us_ipv4 159.200.0.0/18 -exist
 add us_ipv4 159.200.64.0/22 -exist
 add us_ipv4 159.200.254.0/24 -exist
 add us_ipv4 159.201.0.0/16 -exist

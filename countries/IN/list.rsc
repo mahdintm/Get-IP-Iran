@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/in
 # Data: https://netatlas.negincloud.com/json_lists/in.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 7256 | IPv6 prefixes: 2905
+# IPv4 prefixes: 7257 | IPv6 prefixes: 2905
 /ip firewall address-list remove [/ip firewall address-list find list=IN]
 /ip firewall address-list
 :do { add address=1.6.0.0/15 list=IN} on-error={}
@@ -6587,6 +6587,7 @@
 :do { add address=185.46.116.0/22 list=IN} on-error={}
 :do { add address=185.46.240.0/22 list=IN} on-error={}
 :do { add address=185.49.173.0/24 list=IN} on-error={}
+:do { add address=185.72.240.0/22 list=IN} on-error={}
 :do { add address=185.75.208.0/22 list=IN} on-error={}
 :do { add address=185.92.210.0/24 list=IN} on-error={}
 :do { add address=185.96.162.0/24 list=IN} on-error={}

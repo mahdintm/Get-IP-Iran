@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/li
 # Data: https://netatlas.negincloud.com/json_lists/li.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 61 | IPv6 prefixes: 29
+# IPv4 prefixes: 60 | IPv6 prefixes: 28
 /ip firewall address-list remove [/ip firewall address-list find list=LI]
 /ip firewall address-list
 :do { add address=5.34.248.0/21 list=LI} on-error={}
@@ -21,7 +21,6 @@
 :do { add address=88.82.96.0/19 list=LI} on-error={}
 :do { add address=89.248.144.0/20 list=LI} on-error={}
 :do { add address=91.207.130.0/23 list=LI} on-error={}
-:do { add address=91.217.207.0/24 list=LI} on-error={}
 :do { add address=91.232.229.0/24 list=LI} on-error={}
 :do { add address=130.43.168.0/24 list=LI} on-error={}
 :do { add address=149.255.176.0/21 list=LI} on-error={}
@@ -95,5 +94,4 @@
 :do { add address=2a10:d2c0::/32 list=LI} on-error={}
 :do { add address=2a13:3480::/32 list=LI} on-error={}
 :do { add address=2a13:7c40::/32 list=LI} on-error={}
-:do { add address=2a13:8500::/29 list=LI} on-error={}
 :do { add address=2a13:a880::/29 list=LI} on-error={}

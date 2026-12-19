@@ -130,7 +130,6 @@ add list="ro_ipv4" address=45.134.48.0/22
 add list="ro_ipv4" address=45.134.160.0/22
 add list="ro_ipv4" address=45.134.242.0/24
 add list="ro_ipv4" address=45.135.224.0/22
-add list="ro_ipv4" address=45.136.40.0/22
 add list="ro_ipv4" address=45.137.0.0/22
 add list="ro_ipv4" address=45.138.64.0/22
 add list="ro_ipv4" address=45.138.96.0/22
@@ -1542,7 +1541,6 @@ add list="ro_ipv4" address=185.63.4.0/22
 add list="ro_ipv4" address=185.63.136.0/22
 add list="ro_ipv4" address=185.64.92.0/22
 add list="ro_ipv4" address=185.69.240.0/22
-add list="ro_ipv4" address=185.72.240.0/22
 add list="ro_ipv4" address=185.75.52.0/22
 add list="ro_ipv4" address=185.75.240.0/22
 add list="ro_ipv4" address=185.76.52.0/22

@@ -28,5 +28,4 @@ add list="li_ipv6" address=2a10:4140::/29
 add list="li_ipv6" address=2a10:d2c0::/32
 add list="li_ipv6" address=2a13:3480::/32
 add list="li_ipv6" address=2a13:7c40::/32
-add list="li_ipv6" address=2a13:8500::/29
 add list="li_ipv6" address=2a13:a880::/29

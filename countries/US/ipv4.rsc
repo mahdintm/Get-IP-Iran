@@ -3604,14 +3604,13 @@ add list="us_ipv4" address=51.128.0.0/15
 add list="us_ipv4" address=51.131.0.0/16
 add list="us_ipv4" address=51.134.0.0/16
 add list="us_ipv4" address=51.139.0.0/16
-add list="us_ipv4" address=51.150.0.0/15
+add list="us_ipv4" address=51.150.0.0/16
 add list="us_ipv4" address=51.152.0.0/15
 add list="us_ipv4" address=51.156.0.0/15
 add list="us_ipv4" address=51.160.0.0/16
 add list="us_ipv4" address=51.164.0.0/14
 add list="us_ipv4" address=51.168.0.0/15
 add list="us_ipv4" address=51.176.0.0/15
-add list="us_ipv4" address=51.180.0.0/15
 add list="us_ipv4" address=51.184.0.0/15
 add list="us_ipv4" address=51.188.0.0/15
 add list="us_ipv4" address=51.192.0.0/15
@@ -12541,7 +12540,6 @@ add list="us_ipv4" address=159.188.0.0/15
 add list="us_ipv4" address=159.191.0.0/16
 add list="us_ipv4" address=159.197.128.0/17
 add list="us_ipv4" address=159.198.0.0/15
-add list="us_ipv4" address=159.200.0.0/18
 add list="us_ipv4" address=159.200.64.0/22
 add list="us_ipv4" address=159.200.254.0/24
 add list="us_ipv4" address=159.201.0.0/16

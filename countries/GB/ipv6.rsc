@@ -337,7 +337,6 @@ add list="gb_ipv6" address=2620:0:2290::/48
 add list="gb_ipv6" address=2a00:c08::/32
 add list="gb_ipv6" address=2a00:c20::/32
 add list="gb_ipv6" address=2a00:c60::/32
-add list="gb_ipv6" address=2a00:ce0::/32
 add list="gb_ipv6" address=2a00:d68::/32
 add list="gb_ipv6" address=2a00:e20::/29
 add list="gb_ipv6" address=2a00:ed0::/32
@@ -1662,7 +1661,6 @@ add list="gb_ipv6" address=2a0d:c600::/29
 add list="gb_ipv6" address=2a0d:c700::/29
 add list="gb_ipv6" address=2a0d:cc80::/29
 add list="gb_ipv6" address=2a0d:d340::/29
-add list="gb_ipv6" address=2a0d:d5c0::/29
 add list="gb_ipv6" address=2a0d:da00::/29
 add list="gb_ipv6" address=2a0d:dc80::/29
 add list="gb_ipv6" address=2a0d:de40::/29

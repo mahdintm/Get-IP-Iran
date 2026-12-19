@@ -797,6 +797,7 @@ add se_ipv6 2a0f:8e80::/32 -exist
 add se_ipv6 2a0f:9280::/29 -exist
 add se_ipv6 2a0f:95c0::/32 -exist
 add se_ipv6 2a0f:9740::/32 -exist
+add se_ipv6 2a0f:aac0::/29 -exist
 add se_ipv6 2a0f:af00::/29 -exist
 add se_ipv6 2a0f:c140::/29 -exist
 add se_ipv6 2a0f:d100::/31 -exist

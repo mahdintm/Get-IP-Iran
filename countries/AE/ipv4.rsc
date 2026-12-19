@@ -677,7 +677,7 @@ add list="ae_ipv4" address=153.56.216.0/21
 add list="ae_ipv4" address=153.56.232.0/21
 add list="ae_ipv4" address=153.56.240.0/24
 add list="ae_ipv4" address=153.56.245.0/24
-add list="ae_ipv4" address=153.56.248.0/23
+add list="ae_ipv4" address=153.56.249.0/24
 add list="ae_ipv4" address=153.75.80.0/20
 add list="ae_ipv4" address=153.76.192.0/19
 add list="ae_ipv4" address=157.228.112.0/20

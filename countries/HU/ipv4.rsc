@@ -197,6 +197,7 @@ add list="hu_ipv4" address=89.147.112.0/21
 add list="hu_ipv4" address=89.147.124.0/22
 add list="hu_ipv4" address=89.148.64.0/18
 add list="hu_ipv4" address=89.186.96.0/19
+add list="hu_ipv4" address=89.213.136.0/23
 add list="hu_ipv4" address=89.223.128.0/17
 add list="hu_ipv4" address=89.251.32.0/20
 add list="hu_ipv4" address=91.82.0.0/15

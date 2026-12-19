@@ -16,7 +16,6 @@ add li_ipv4 85.31.152.0/21 -exist
 add li_ipv4 88.82.96.0/19 -exist
 add li_ipv4 89.248.144.0/20 -exist
 add li_ipv4 91.207.130.0/23 -exist
-add li_ipv4 91.217.207.0/24 -exist
 add li_ipv4 91.232.229.0/24 -exist
 add li_ipv4 130.43.168.0/24 -exist
 add li_ipv4 149.255.176.0/21 -exist

@@ -27,5 +27,4 @@ add li_ipv6 2a10:4140::/29 -exist
 add li_ipv6 2a10:d2c0::/32 -exist
 add li_ipv6 2a13:3480::/32 -exist
 add li_ipv6 2a13:7c40::/32 -exist
-add li_ipv6 2a13:8500::/29 -exist
 add li_ipv6 2a13:a880::/29 -exist

@@ -677,7 +677,6 @@ add pl_ipv6 2a0a:4ac0::/29 -exist
 add pl_ipv6 2a0a:6340::/29 -exist
 add pl_ipv6 2a0a:6e80::/29 -exist
 add pl_ipv6 2a0a:7080::/29 -exist
-add pl_ipv6 2a0a:7b80::/29 -exist
 add pl_ipv6 2a0a:8140::/32 -exist
 add pl_ipv6 2a0a:8240::/29 -exist
 add pl_ipv6 2a0a:a080::/29 -exist

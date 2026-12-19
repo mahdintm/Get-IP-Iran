@@ -798,6 +798,7 @@ add list="se_ipv6" address=2a0f:8e80::/32
 add list="se_ipv6" address=2a0f:9280::/29
 add list="se_ipv6" address=2a0f:95c0::/32
 add list="se_ipv6" address=2a0f:9740::/32
+add list="se_ipv6" address=2a0f:aac0::/29
 add list="se_ipv6" address=2a0f:af00::/29
 add list="se_ipv6" address=2a0f:c140::/29
 add list="se_ipv6" address=2a0f:d100::/31

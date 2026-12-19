@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/ru
 # Data: https://netatlas.negincloud.com/json_lists/ru.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 8706 | IPv6 prefixes: 2160
+# IPv4 prefixes: 8707 | IPv6 prefixes: 2160
 /ip firewall address-list remove [/ip firewall address-list find list=RU]
 /ip firewall address-list
 :do { add address=2.56.24.0/22 list=RU} on-error={}
@@ -4628,6 +4628,7 @@
 :do { add address=159.194.200.0/21 list=RU} on-error={}
 :do { add address=159.194.208.0/20 list=RU} on-error={}
 :do { add address=159.194.224.0/19 list=RU} on-error={}
+:do { add address=159.200.0.0/18 list=RU} on-error={}
 :do { add address=159.200.80.0/20 list=RU} on-error={}
 :do { add address=159.200.128.0/18 list=RU} on-error={}
 :do { add address=159.200.200.0/23 list=RU} on-error={}

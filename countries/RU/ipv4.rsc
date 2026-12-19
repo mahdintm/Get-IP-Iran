@@ -4624,6 +4624,7 @@ add list="ru_ipv4" address=159.194.196.0/22
 add list="ru_ipv4" address=159.194.200.0/21
 add list="ru_ipv4" address=159.194.208.0/20
 add list="ru_ipv4" address=159.194.224.0/19
+add list="ru_ipv4" address=159.200.0.0/18
 add list="ru_ipv4" address=159.200.80.0/20
 add list="ru_ipv4" address=159.200.128.0/18
 add list="ru_ipv4" address=159.200.200.0/23

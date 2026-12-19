@@ -142,7 +142,6 @@ add bg_ipv6 2a06:fcc0::/29 -exist
 add bg_ipv6 2a07:300::/29 -exist
 add bg_ipv6 2a07:5740::/29 -exist
 add bg_ipv6 2a07:5d80::/29 -exist
-add bg_ipv6 2a07:6740::/29 -exist
 add bg_ipv6 2a07:c880::/29 -exist
 add bg_ipv6 2a09:1b00::/29 -exist
 add bg_ipv6 2a09:2cc0::/29 -exist

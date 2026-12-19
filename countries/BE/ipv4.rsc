@@ -51,6 +51,7 @@ add list="be_ipv4" address=45.138.168.0/22
 add list="be_ipv4" address=45.148.49.0/24
 add list="be_ipv4" address=45.149.64.0/23
 add list="be_ipv4" address=45.149.96.0/22
+add list="be_ipv4" address=45.149.240.0/24
 add list="be_ipv4" address=45.152.68.0/22
 add list="be_ipv4" address=45.152.80.0/22
 add list="be_ipv4" address=45.153.152.0/22
@@ -554,6 +555,7 @@ add list="be_ipv4" address=185.213.64.0/22
 add list="be_ipv4" address=185.213.121.0/24
 add list="be_ipv4" address=185.214.4.0/22
 add list="be_ipv4" address=185.217.63.0/24
+add list="be_ipv4" address=185.218.136.0/24
 add list="be_ipv4" address=185.219.96.0/22
 add list="be_ipv4" address=185.221.184.0/22
 add list="be_ipv4" address=185.223.224.0/22

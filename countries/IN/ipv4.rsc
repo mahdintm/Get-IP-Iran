@@ -6583,6 +6583,7 @@ add list="in_ipv4" address=185.39.8.0/24
 add list="in_ipv4" address=185.46.116.0/22
 add list="in_ipv4" address=185.46.240.0/22
 add list="in_ipv4" address=185.49.173.0/24
+add list="in_ipv4" address=185.72.240.0/22
 add list="in_ipv4" address=185.75.208.0/22
 add list="in_ipv4" address=185.92.210.0/24
 add list="in_ipv4" address=185.96.162.0/24

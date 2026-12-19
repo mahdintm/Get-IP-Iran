@@ -296,6 +296,7 @@ add list="de_ipv6" address=2001:678:1478::/48
 add list="de_ipv6" address=2001:678:147c::/48
 add list="de_ipv6" address=2001:678:1480::/48
 add list="de_ipv6" address=2001:678:1484::/48
+add list="de_ipv6" address=2001:678:148c::/48
 add list="de_ipv6" address=2001:67c:4::/48
 add list="de_ipv6" address=2001:67c:14::/48
 add list="de_ipv6" address=2001:67c:24::/48
@@ -1623,7 +1624,6 @@ add list="de_ipv6" address=2a04:1c40::/29
 add list="de_ipv6" address=2a04:1e40::/29
 add list="de_ipv6" address=2a04:2100::/29
 add list="de_ipv6" address=2a04:2200::/29
-add list="de_ipv6" address=2a04:2900::/29
 add list="de_ipv6" address=2a04:29c0::/29
 add list="de_ipv6" address=2a04:2e00::/29
 add list="de_ipv6" address=2a04:2f80::/29

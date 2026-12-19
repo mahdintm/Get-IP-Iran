@@ -196,6 +196,7 @@ add hu_ipv4 89.147.112.0/21 -exist
 add hu_ipv4 89.147.124.0/22 -exist
 add hu_ipv4 89.148.64.0/18 -exist
 add hu_ipv4 89.186.96.0/19 -exist
+add hu_ipv4 89.213.136.0/23 -exist
 add hu_ipv4 89.223.128.0/17 -exist
 add hu_ipv4 89.251.32.0/20 -exist
 add hu_ipv4 91.82.0.0/15 -exist

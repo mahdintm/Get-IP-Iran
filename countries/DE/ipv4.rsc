@@ -1032,7 +1032,9 @@ add list="de_ipv4" address=51.8.0.0/16
 add list="de_ipv4" address=51.18.0.0/16
 add list="de_ipv4" address=51.72.0.0/15
 add list="de_ipv4" address=51.74.0.0/16
+add list="de_ipv4" address=51.151.0.0/16
 add list="de_ipv4" address=51.172.0.0/15
+add list="de_ipv4" address=51.180.0.0/15
 add list="de_ipv4" address=51.224.0.0/15
 add list="de_ipv4" address=53.0.0.0/8
 add list="de_ipv4" address=61.8.128.0/19
@@ -3035,6 +3037,7 @@ add list="de_ipv4" address=144.145.0.0/16
 add list="de_ipv4" address=145.11.64.0/18
 add list="de_ipv4" address=145.11.128.0/22
 add list="de_ipv4" address=145.11.136.0/24
+add list="de_ipv4" address=145.11.158.0/23
 add list="de_ipv4" address=145.14.128.0/19
 add list="de_ipv4" address=145.14.192.0/20
 add list="de_ipv4" address=145.14.224.0/20
@@ -3186,6 +3189,7 @@ add list="de_ipv4" address=149.245.192.0/20
 add list="de_ipv4" address=149.245.208.0/24
 add list="de_ipv4" address=149.245.221.0/24
 add list="de_ipv4" address=149.245.222.0/24
+add list="de_ipv4" address=149.245.226.0/23
 add list="de_ipv4" address=149.245.238.0/24
 add list="de_ipv4" address=149.245.243.0/24
 add list="de_ipv4" address=149.246.0.0/15
@@ -3220,6 +3224,7 @@ add list="de_ipv4" address=153.17.0.0/16
 add list="de_ipv4" address=153.52.64.0/18
 add list="de_ipv4" address=153.56.143.0/24
 add list="de_ipv4" address=153.56.228.0/22
+add list="de_ipv4" address=153.56.248.0/24
 add list="de_ipv4" address=153.60.32.0/19
 add list="de_ipv4" address=153.60.192.0/18
 add list="de_ipv4" address=153.76.32.0/19

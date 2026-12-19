@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/hu
 # Data: https://netatlas.negincloud.com/json_lists/hu.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 656 | IPv6 prefixes: 173
+# IPv4 prefixes: 657 | IPv6 prefixes: 173
 /ip firewall address-list remove [/ip firewall address-list find list=HU]
 /ip firewall address-list
 :do { add address=2.58.168.0/22 list=HU} on-error={}
@@ -201,6 +201,7 @@
 :do { add address=89.147.124.0/22 list=HU} on-error={}
 :do { add address=89.148.64.0/18 list=HU} on-error={}
 :do { add address=89.186.96.0/19 list=HU} on-error={}
+:do { add address=89.213.136.0/23 list=HU} on-error={}
 :do { add address=89.223.128.0/17 list=HU} on-error={}
 :do { add address=89.251.32.0/20 list=HU} on-error={}
 :do { add address=91.82.0.0/15 list=HU} on-error={}

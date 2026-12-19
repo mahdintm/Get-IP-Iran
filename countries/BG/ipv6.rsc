@@ -143,7 +143,6 @@ add list="bg_ipv6" address=2a06:fcc0::/29
 add list="bg_ipv6" address=2a07:300::/29
 add list="bg_ipv6" address=2a07:5740::/29
 add list="bg_ipv6" address=2a07:5d80::/29
-add list="bg_ipv6" address=2a07:6740::/29
 add list="bg_ipv6" address=2a07:c880::/29
 add list="bg_ipv6" address=2a09:1b00::/29
 add list="bg_ipv6" address=2a09:2cc0::/29
